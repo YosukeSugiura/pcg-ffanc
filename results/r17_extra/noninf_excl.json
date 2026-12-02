@@ -1,0 +1,421 @@
+{
+  "source": "results/r17/summary.json (margin rule: 95% bootstrap CI upper bound < 1 dB for A1, < 0.5 dB for A2; the summary code is reproduced exactly, see README)",
+  "baselines": [
+    "RLS + det",
+    "SFTF-H + det"
+  ],
+  "all_conditions": {
+    "total": "252/260",
+    "A1": "128/130",
+    "A2": "124/130",
+    "not_within_margin": [
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.3883093741427812,
+        "ci95": [
+          0.37276806088920367,
+          1.630456639706984
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.3772915074872776,
+        "ci95": [
+          0.3772780744018117,
+          1.7607084984468673
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.6181561057611744,
+        "ci95": [
+          0.49478847926359926,
+          2.071610268844683
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.6925125880359269,
+        "ci95": [
+          0.5051938442931263,
+          2.073990194311524
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A1",
+        "median": 2.975422730327841,
+        "ci95": [
+          2.0308677108021693,
+          3.8184264810724655
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 3.3461940522768456,
+        "ci95": [
+          2.488630766810534,
+          4.434977429910067
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A1",
+        "median": 2.9755100082601444,
+        "ci95": [
+          2.0309503688223782,
+          3.818594686063525
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 3.3347137908840887,
+        "ci95": [
+          2.483251542762745,
+          4.436482526258711
+        ]
+      }
+    ]
+  },
+  "variant1_excluding_proposed_all_failed": {
+    "excluded": [
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "runs": 40,
+        "failures": {
+          "proposed": 40,
+          "FD-FxNLMS": 40,
+          "MFBLMS": 35,
+          "convex FD-FxNLMS": 40,
+          "FDKF": 40,
+          "D1 FD-FxNLMS + det": 40,
+          "D2 switching FD-FxNLMS + det": 40,
+          "D3 FDKF + det": 40,
+          "RLS": 40,
+          "VFF-RLS": 40,
+          "RLS + CUSUM": 40,
+          "RLS + det": 35,
+          "SFTF-H + det": 35,
+          "abl_old_apcg": 40,
+          "abl_tailgain": 40,
+          "abl_restart": 40,
+          "abl_no_detector": 40
+        }
+      }
+    ],
+    "total": "248/256",
+    "A1": "126/128",
+    "A2": "122/128",
+    "not_within_margin": [
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.3883093741427812,
+        "ci95": [
+          0.37276806088920367,
+          1.630456639706984
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.3772915074872776,
+        "ci95": [
+          0.3772780744018117,
+          1.7607084984468673
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.6181561057611744,
+        "ci95": [
+          0.49478847926359926,
+          2.071610268844683
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.6925125880359269,
+        "ci95": [
+          0.5051938442931263,
+          2.073990194311524
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A1",
+        "median": 2.975422730327841,
+        "ci95": [
+          2.0308677108021693,
+          3.8184264810724655
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 3.3461940522768456,
+        "ci95": [
+          2.488630766810534,
+          4.434977429910067
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A1",
+        "median": 2.9755100082601444,
+        "ci95": [
+          2.0309503688223782,
+          3.818594686063525
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 3.3347137908840887,
+        "ci95": [
+          2.483251542762745,
+          4.436482526258711
+        ]
+      }
+    ]
+  },
+  "variant2_excluding_proposed_and_baseline_all_failed": {
+    "excluded": [],
+    "total": "252/260",
+    "A1": "128/130",
+    "A2": "124/130",
+    "not_within_margin": [
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.3883093741427812,
+        "ci95": [
+          0.37276806088920367,
+          1.630456639706984
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.3772915074872776,
+        "ci95": [
+          0.3772780744018117,
+          1.7607084984468673
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 0.6181561057611744,
+        "ci95": [
+          0.49478847926359926,
+          2.071610268844683
+        ]
+      },
+      {
+        "set": "E-B",
+        "cell": [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 0.6925125880359269,
+        "ci95": [
+          0.5051938442931263,
+          2.073990194311524
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A1",
+        "median": 2.975422730327841,
+        "ci95": [
+          2.0308677108021693,
+          3.8184264810724655
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "RLS + det",
+        "metric": "A2",
+        "median": 3.3461940522768456,
+        "ci95": [
+          2.488630766810534,
+          4.434977429910067
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A1",
+        "median": 2.9755100082601444,
+        "ci95": [
+          2.0309503688223782,
+          3.818594686063525
+        ]
+      },
+      {
+        "set": "E-C",
+        "cell": [
+          "C",
+          "ar1",
+          "R2 rig 30cm"
+        ],
+        "method": "SFTF-H + det",
+        "metric": "A2",
+        "median": 3.3347137908840887,
+        "ci95": [
+          2.483251542762745,
+          4.436482526258711
+        ]
+      }
+    ],
+    "note": "empty: no condition has every run failed for both RLS + det and SFTF-H + det; the all-failed condition has 35/40 for each"
+  },
+  "conditions_where_both_baselines_all_failed": []
+}

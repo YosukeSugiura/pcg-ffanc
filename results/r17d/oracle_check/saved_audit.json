@@ -1,0 +1,1825 @@
+{
+  "case": [
+    "E-A",
+    [
+      "A",
+      "ar1",
+      "S2 src 30cm"
+    ],
+    1000
+  ],
+  "pair": {
+    "own": {
+      "events": [
+        [
+          8064,
+          7996
+        ]
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -13.096504599250105,
+          "A2": -14.981414391653932,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "k": 8,
+            "L_hops": 48,
+            "ridge": 0.001,
+            "detect": true,
+            "J": 6,
+            "localize": true,
+            "loc_step": 12,
+            "k_first": 16,
+            "k_first_hops": 6,
+            "k_steady": 4,
+            "k_hops": 24,
+            "det_stat": "sandwich",
+            "kd": 16,
+            "det_fa": 1e-07,
+            "branch_hops": 0,
+            "adapt": "nested",
+            "screen_fa": 0.01,
+            "score_unreg": true,
+            "steady_every": 1,
+            "cg_stat_tol": 0.1,
+            "cg_stat_mindof": "M",
+            "grow_len": "half",
+            "pre_window": "bartlett_s",
+            "cg_stat_exactJ": true,
+            "weight_consistent": true,
+            "fixes_1028": true,
+            "det_C_pre": true,
+            "ns_var": "B",
+            "ns_bstart": "tau",
+            "ns_target": "A",
+            "sw_cv_short": true,
+            "fft_reuse": true
+          },
+          "replay": null
+        },
+        "RLS + det": {
+          "A1": -9.479645822783317,
+          "A2": -15.156948042105942,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false
+          },
+          "replay": [
+            {
+              "stop": 8064,
+              "tau": 7996,
+              "warm_as_of": 7936,
+              "replay_samples": 68,
+              "hybrid_end": null
+            }
+          ]
+        },
+        "SFTF-H + det": {
+          "A1": -9.476624918059567,
+          "A2": -15.153936781600583,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "replay": [
+            {
+              "stop": 8064,
+              "tau": 7996,
+              "warm_as_of": 7936,
+              "replay_samples": 68,
+              "hybrid_end": 10044
+            }
+          ]
+        }
+      }
+    },
+    "oracle": {
+      "events": [
+        [
+          8064,
+          8000
+        ]
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -12.585612122021715,
+          "A2": -14.985733039546353,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "k": 8,
+            "L_hops": 48,
+            "ridge": 0.001,
+            "detect": false,
+            "J": 6,
+            "localize": true,
+            "loc_step": 12,
+            "k_first": 16,
+            "k_first_hops": 6,
+            "k_steady": 4,
+            "k_hops": 24,
+            "det_stat": "sandwich",
+            "kd": 16,
+            "det_fa": 1e-07,
+            "branch_hops": 0,
+            "adapt": "nested",
+            "screen_fa": 0.01,
+            "score_unreg": true,
+            "steady_every": 1,
+            "cg_stat_tol": 0.1,
+            "cg_stat_mindof": "M",
+            "grow_len": "half",
+            "pre_window": "bartlett_s",
+            "cg_stat_exactJ": true,
+            "weight_consistent": true,
+            "fixes_1028": true,
+            "det_C_pre": true,
+            "ns_var": "B",
+            "ns_bstart": "tau",
+            "ns_target": "A",
+            "sw_cv_short": true,
+            "fft_reuse": true,
+            "oracle_event": [
+              8064,
+              8000
+            ]
+          },
+          "replay": null
+        },
+        "RLS + det": {
+          "A1": -9.466582872570754,
+          "A2": -15.156953191533866,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false
+          },
+          "replay": [
+            {
+              "stop": 8064,
+              "tau": 8000,
+              "warm_as_of": 7936,
+              "replay_samples": 64,
+              "hybrid_end": null
+            }
+          ]
+        },
+        "SFTF-H + det": {
+          "A1": -9.464050157184499,
+          "A2": -15.153883342354169,
+          "fail": 0,
+          "restart_hops": [
+            62
+          ],
+          "parameters": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "replay": [
+            {
+              "stop": 8064,
+              "tau": 8000,
+              "warm_as_of": 7936,
+              "replay_samples": 64,
+              "hybrid_end": 10048
+            }
+          ]
+        }
+      }
+    }
+  },
+  "failure_counts": [
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "own": 7,
+      "oracle": 6,
+      "added": 0,
+      "recovered": 1
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 2,
+      "oracle": 4,
+      "added": 2,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 2,
+      "oracle": 4,
+      "added": 2,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 5,
+      "oracle": 4,
+      "added": 0,
+      "recovered": 1
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 6,
+      "oracle": 5,
+      "added": 0,
+      "recovered": 1
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "own": 15,
+      "oracle": 16,
+      "added": 1,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 9,
+      "oracle": 9,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 9,
+      "oracle": 9,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 36,
+      "oracle": 36,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 36,
+      "oracle": 37,
+      "added": 1,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "own": 32,
+      "oracle": 32,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 7,
+      "oracle": 19,
+      "added": 12,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 7,
+      "oracle": 20,
+      "added": 13,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 27,
+      "oracle": 30,
+      "added": 3,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 29,
+      "oracle": 34,
+      "added": 5,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "own": 40,
+      "oracle": 40,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 35,
+      "oracle": 37,
+      "added": 2,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 35,
+      "oracle": 37,
+      "added": 2,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 40,
+      "oracle": 40,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 40,
+      "oracle": 40,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "own": 1,
+      "oracle": 1,
+      "added": 0,
+      "recovered": 0
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 0,
+      "added": 0,
+      "recovered": 0
+    }
+  ],
+  "failure_transitions": [
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1005,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1005,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "D1 FD-FxNLMS + det",
+      "own": 1,
+      "oracle": 0,
+      "own_alarms": [
+        [
+          8192,
+          8112
+        ],
+        [
+          9472,
+          9344
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 1,
+      "oracle": 0,
+      "own_alarms": [
+        [
+          8192,
+          8112
+        ],
+        [
+          9472,
+          9344
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1016,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [
+        [
+          9216,
+          9088
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1016,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [
+        [
+          9216,
+          9088
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1027,
+      "method": "proposed",
+      "own": 1,
+      "oracle": 0,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1006,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [
+        [
+          8448,
+          8320
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1014,
+      "method": "proposed",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [
+        [
+          8192,
+          8172
+        ]
+      ],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1004,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1005,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1005,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1006,
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1007,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1007,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1010,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1011,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1011,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1014,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1014,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1016,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1016,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1017,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1017,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1018,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1018,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1020,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1020,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1022,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1022,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1023,
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1024,
+      "method": "D1 FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1024,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1025,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": false,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1025,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": false,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1027,
+      "method": "D2 switching FD-FxNLMS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1029,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1029,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1032,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": false,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "seed": 1032,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": false,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1010,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1010,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "RLS + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "seed": 1013,
+      "method": "SFTF-H + det",
+      "own": 0,
+      "oracle": 1,
+      "own_alarms": [],
+      "oracle_restart": [
+        62
+      ],
+      "own_stable": true,
+      "oracle_stable": true,
+      "own_hops": 312,
+      "oracle_hops": 312
+    }
+  ]
+}

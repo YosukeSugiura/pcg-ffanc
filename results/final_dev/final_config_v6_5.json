@@ -1,6 +1,6 @@
 {
  "name": "E-PCG-M v6.5",
- "decided": "2026-10-25 on tuning seeds 300-309 (results/v6_4_dev/, experiments/dev_v6_length.py config C6x), before any run of this configuration on the evaluation seeds 480-519. = v6.4 + cg_stat_exactJ (bug fix of the statistical CG stopping rule: the LS cost estimate included the ridge penalties, [internal note omitted]). Tuning seeds vs v6.4: AR1 S3 +0.06 -> +0.02 dB (worst +0.48 -> +0.10), harmonic S4 -0.02 -> -0.07, others within +-0.03; flops +0.5-1.5k. Not adopted: halved tolerance (C6xt).",
+ "decided": "2026-10-25 on tuning seeds 300-309 (results/v6_4_dev/, experiments/dev_v6_length.py config C6x), before any run of this configuration on the evaluation seeds 480-519. = v6.4 + cg_stat_exactJ (bug fix of the statistical CG stopping rule: the LS cost estimate included the ridge penalties, CODE_REVIEW_2026-10-25.md item 1). Tuning seeds vs v6.4: AR1 S3 +0.06 -> +0.02 dB (worst +0.48 -> +0.10), harmonic S4 -0.02 -> -0.07, others within +-0.03; flops +0.5-1.5k. Not adopted: halved tolerance (C6xt).",
  "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
  "cfg": {
   "controller_length": 512,

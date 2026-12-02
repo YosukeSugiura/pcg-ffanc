@@ -1,0 +1,316 @@
+{
+ "fig4": {
+  "best_rows": {
+   "distance_cm|ar1|10.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|ar1|10.0|L2": "SFTF-H + det",
+   "distance_cm|ar1|10.0|RLS": "RLS",
+   "distance_cm|ar1|2.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|ar1|2.0|L2": "RLS + det",
+   "distance_cm|ar1|2.0|RLS": "RLS + CUSUM",
+   "distance_cm|ar1|20.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|ar1|20.0|L2": "SFTF-H + det",
+   "distance_cm|ar1|20.0|RLS": "RLS + CUSUM",
+   "distance_cm|ar1|30.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|ar1|30.0|L2": "RLS + det",
+   "distance_cm|ar1|30.0|RLS": "RLS + CUSUM",
+   "distance_cm|ar1|5.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|ar1|5.0|L2": "SFTF-H + det",
+   "distance_cm|ar1|5.0|RLS": "VFF-RLS",
+   "distance_cm|ar1|60.0|FD": "convex FD-FxNLMS",
+   "distance_cm|ar1|60.0|L2": "RLS + det",
+   "distance_cm|ar1|60.0|RLS": "RLS + CUSUM",
+   "distance_cm|harmonic|10.0|FD": "convex FD-FxNLMS",
+   "distance_cm|harmonic|10.0|L2": "RLS + det",
+   "distance_cm|harmonic|10.0|RLS": "RLS + CUSUM",
+   "distance_cm|harmonic|2.0|FD": "FD-FxNLMS",
+   "distance_cm|harmonic|2.0|L2": "SFTF-H + det",
+   "distance_cm|harmonic|2.0|RLS": "VFF-RLS",
+   "distance_cm|harmonic|20.0|FD": "convex FD-FxNLMS",
+   "distance_cm|harmonic|20.0|L2": "RLS + det",
+   "distance_cm|harmonic|20.0|RLS": "RLS + CUSUM",
+   "distance_cm|harmonic|30.0|FD": "convex FD-FxNLMS",
+   "distance_cm|harmonic|30.0|L2": "RLS + det",
+   "distance_cm|harmonic|30.0|RLS": "RLS + CUSUM",
+   "distance_cm|harmonic|5.0|FD": "convex FD-FxNLMS",
+   "distance_cm|harmonic|5.0|L2": "RLS + det",
+   "distance_cm|harmonic|5.0|RLS": "RLS + CUSUM",
+   "distance_cm|harmonic|60.0|FD": "D2 switching FD-FxNLMS + det",
+   "distance_cm|harmonic|60.0|L2": "RLS + det",
+   "distance_cm|harmonic|60.0|RLS": "RLS + CUSUM",
+   "speed_mps|ar1|0.125|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|ar1|0.125|L2": "RLS + det",
+   "speed_mps|ar1|0.125|RLS": "RLS",
+   "speed_mps|ar1|0.25|FD": "convex FD-FxNLMS",
+   "speed_mps|ar1|0.25|L2": "RLS + det",
+   "speed_mps|ar1|0.25|RLS": "RLS",
+   "speed_mps|ar1|0.5|FD": "convex FD-FxNLMS",
+   "speed_mps|ar1|0.5|L2": "RLS + det",
+   "speed_mps|ar1|0.5|RLS": "RLS + CUSUM",
+   "speed_mps|ar1|1.0|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|ar1|1.0|L2": "SFTF-H + det",
+   "speed_mps|ar1|1.0|RLS": "RLS + CUSUM",
+   "speed_mps|harmonic|0.125|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|harmonic|0.125|L2": "SFTF-H + det",
+   "speed_mps|harmonic|0.125|RLS": "RLS + CUSUM",
+   "speed_mps|harmonic|0.25|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|harmonic|0.25|L2": "SFTF-H + det",
+   "speed_mps|harmonic|0.25|RLS": "RLS + CUSUM",
+   "speed_mps|harmonic|0.5|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|harmonic|0.5|L2": "SFTF-H + det",
+   "speed_mps|harmonic|0.5|RLS": "RLS + CUSUM",
+   "speed_mps|harmonic|1.0|FD": "D2 switching FD-FxNLMS + det",
+   "speed_mps|harmonic|1.0|L2": "SFTF-H + det",
+   "speed_mps|harmonic|1.0|RLS": "RLS + CUSUM"
+  },
+  "failed_runs_per_row": {
+   "D1 FD-FxNLMS + det": 0,
+   "D2 switching FD-FxNLMS + det": 0,
+   "D3 FDKF + det": 0,
+   "FD-FxNLMS": 0,
+   "FDKF": 0,
+   "MFBLMS": 0,
+   "RLS": 0,
+   "RLS + CUSUM": 0,
+   "RLS + det": 0,
+   "SFTF-H + det": 0,
+   "VFF-RLS": 0,
+   "convex FD-FxNLMS": 0,
+   "proposed": 0
+  },
+  "max_abs_median_diff_L2_rows_dB": 0.01679126475744397
+ },
+ "fig5": {
+  "cells": [
+   "E-A|S2 src 30cm",
+   "E-B|S2 src 30cm",
+   "E-C|S2 src 30cm",
+   "E-MM|MM-30"
+  ],
+  "failed_runs": {
+   "E-A|S2 src 30cm|ar1|FD-FxNLMS": 0,
+   "E-A|S2 src 30cm|ar1|RLS": 0,
+   "E-A|S2 src 30cm|ar1|RLS + det": 0,
+   "E-A|S2 src 30cm|ar1|proposed": 0,
+   "E-A|S2 src 30cm|harmonic|FD-FxNLMS": 0,
+   "E-A|S2 src 30cm|harmonic|RLS": 0,
+   "E-A|S2 src 30cm|harmonic|RLS + det": 0,
+   "E-A|S2 src 30cm|harmonic|proposed": 0,
+   "E-B|S2 src 30cm|ar1|FD-FxNLMS": 0,
+   "E-B|S2 src 30cm|ar1|RLS": 1,
+   "E-B|S2 src 30cm|ar1|SFTF-H + det": 0,
+   "E-B|S2 src 30cm|ar1|proposed": 0,
+   "E-B|S2 src 30cm|harmonic|FD-FxNLMS": 0,
+   "E-B|S2 src 30cm|harmonic|RLS": 0,
+   "E-B|S2 src 30cm|harmonic|RLS + det": 0,
+   "E-B|S2 src 30cm|harmonic|proposed": 0,
+   "E-C|S2 src 30cm|ar1|FD-FxNLMS": 0,
+   "E-C|S2 src 30cm|ar1|RLS": 0,
+   "E-C|S2 src 30cm|ar1|SFTF-H + det": 0,
+   "E-C|S2 src 30cm|ar1|proposed": 0,
+   "E-C|S2 src 30cm|harmonic|FD-FxNLMS": 1,
+   "E-C|S2 src 30cm|harmonic|RLS": 1,
+   "E-C|S2 src 30cm|harmonic|RLS + det": 0,
+   "E-C|S2 src 30cm|harmonic|proposed": 0,
+   "E-MM|MM-30|ar1|FD-FxNLMS": 0,
+   "E-MM|MM-30|ar1|RLS": 0,
+   "E-MM|MM-30|ar1|RLS + det": 0,
+   "E-MM|MM-30|ar1|proposed": 0,
+   "E-MM|MM-30|harmonic|FD-FxNLMS": 2,
+   "E-MM|MM-30|harmonic|RLS": 0,
+   "E-MM|MM-30|harmonic|SFTF-H + det": 0,
+   "E-MM|MM-30|harmonic|proposed": 0
+  },
+  "failed_runs_per_panel": {
+   "E-A|S2 src 30cm|ar1": 0,
+   "E-A|S2 src 30cm|harmonic": 0,
+   "E-B|S2 src 30cm|ar1": 1,
+   "E-B|S2 src 30cm|harmonic": 0,
+   "E-C|S2 src 30cm|ar1": 0,
+   "E-C|S2 src 30cm|harmonic": 2,
+   "E-MM|MM-30|ar1": 0,
+   "E-MM|MM-30|harmonic": 2
+  },
+  "l2_row_shown": {
+   "E-A|S2 src 30cm|ar1": "RLS + det",
+   "E-A|S2 src 30cm|harmonic": "RLS + det",
+   "E-B|S2 src 30cm|ar1": "SFTF-H + det",
+   "E-B|S2 src 30cm|harmonic": "RLS + det",
+   "E-C|S2 src 30cm|ar1": "SFTF-H + det",
+   "E-C|S2 src 30cm|harmonic": "RLS + det",
+   "E-MM|MM-30|ar1": "RLS + det",
+   "E-MM|MM-30|harmonic": "SFTF-H + det"
+  },
+  "median_curve_levels": {
+   "E-A|S2 src 30cm|ar1|FD-FxNLMS": {
+    "drop_dB": 7.494948990620259,
+    "min_after_dB": 7.592395643426492,
+    "pre_dB": 15.087344634046751
+   },
+   "E-A|S2 src 30cm|ar1|RLS": {
+    "drop_dB": 7.1898630378847015,
+    "min_after_dB": 7.899673335298641,
+    "pre_dB": 15.089536373183343
+   },
+   "E-A|S2 src 30cm|ar1|RLS + det": {
+    "drop_dB": 7.3386990707151,
+    "min_after_dB": 7.999889683324577,
+    "pre_dB": 15.338588754039677
+   },
+   "E-A|S2 src 30cm|ar1|proposed": {
+    "drop_dB": 5.1567197288179525,
+    "min_after_dB": 10.205907738876537,
+    "pre_dB": 15.36262746769449
+   },
+   "E-A|S2 src 30cm|harmonic|FD-FxNLMS": {
+    "drop_dB": 15.038803711380268,
+    "min_after_dB": 3.081578818343047,
+    "pre_dB": 18.120382529723315
+   },
+   "E-A|S2 src 30cm|harmonic|RLS": {
+    "drop_dB": 16.308361054916382,
+    "min_after_dB": 2.6075910444475348,
+    "pre_dB": 18.915952099363917
+   },
+   "E-A|S2 src 30cm|harmonic|RLS + det": {
+    "drop_dB": 13.044408294093536,
+    "min_after_dB": 6.098248255453893,
+    "pre_dB": 19.14265654954743
+   },
+   "E-A|S2 src 30cm|harmonic|proposed": {
+    "drop_dB": 12.2228873651451,
+    "min_after_dB": 6.897047932098902,
+    "pre_dB": 19.119935297244
+   },
+   "E-B|S2 src 30cm|ar1|FD-FxNLMS": {
+    "drop_dB": 1.6392193126597947,
+    "min_after_dB": 7.178757880886134,
+    "pre_dB": 8.817977193545929
+   },
+   "E-B|S2 src 30cm|ar1|RLS": {
+    "drop_dB": 2.055890480469439,
+    "min_after_dB": 7.357905576215058,
+    "pre_dB": 9.413796056684497
+   },
+   "E-B|S2 src 30cm|ar1|SFTF-H + det": {
+    "drop_dB": 2.9661616395059465,
+    "min_after_dB": 6.904881780672994,
+    "pre_dB": 9.87104342017894
+   },
+   "E-B|S2 src 30cm|ar1|proposed": {
+    "drop_dB": 2.661510740090611,
+    "min_after_dB": 7.130523993553107,
+    "pre_dB": 9.792034733643717
+   },
+   "E-B|S2 src 30cm|harmonic|FD-FxNLMS": {
+    "drop_dB": 5.849485842269212,
+    "min_after_dB": 4.662198540332586,
+    "pre_dB": 10.511684382601798
+   },
+   "E-B|S2 src 30cm|harmonic|RLS": {
+    "drop_dB": 8.520972326656958,
+    "min_after_dB": 4.918732888976576,
+    "pre_dB": 13.439705215633534
+   },
+   "E-B|S2 src 30cm|harmonic|RLS + det": {
+    "drop_dB": 7.666483100646131,
+    "min_after_dB": 6.071163091239425,
+    "pre_dB": 13.737646191885556
+   },
+   "E-B|S2 src 30cm|harmonic|proposed": {
+    "drop_dB": 8.300038159753305,
+    "min_after_dB": 5.367254145874396,
+    "pre_dB": 13.6672923056277
+   },
+   "E-C|S2 src 30cm|ar1|FD-FxNLMS": {
+    "drop_dB": 1.2522120767130929,
+    "min_after_dB": 5.123851784206824,
+    "pre_dB": 6.376063860919917
+   },
+   "E-C|S2 src 30cm|ar1|RLS": {
+    "drop_dB": 1.4202679547441264,
+    "min_after_dB": 6.31447317670116,
+    "pre_dB": 7.734741131445286
+   },
+   "E-C|S2 src 30cm|ar1|SFTF-H + det": {
+    "drop_dB": 2.2819661002725553,
+    "min_after_dB": 5.608073270065919,
+    "pre_dB": 7.890039370338474
+   },
+   "E-C|S2 src 30cm|ar1|proposed": {
+    "drop_dB": 2.0896743950732395,
+    "min_after_dB": 5.818167247492777,
+    "pre_dB": 7.907841642566017
+   },
+   "E-C|S2 src 30cm|harmonic|FD-FxNLMS": {
+    "drop_dB": 5.353589405818134,
+    "min_after_dB": 1.9571381929362484,
+    "pre_dB": 7.310727598754383
+   },
+   "E-C|S2 src 30cm|harmonic|RLS": {
+    "drop_dB": 7.617527709578945,
+    "min_after_dB": 2.0873734569378515,
+    "pre_dB": 9.704901166516796
+   },
+   "E-C|S2 src 30cm|harmonic|RLS + det": {
+    "drop_dB": 9.008231944768152,
+    "min_after_dB": 1.2004409374177394,
+    "pre_dB": 10.20867288218589
+   },
+   "E-C|S2 src 30cm|harmonic|proposed": {
+    "drop_dB": 8.462160921724339,
+    "min_after_dB": 1.6332087197206682,
+    "pre_dB": 10.095369641445007
+   },
+   "E-MM|MM-30|ar1|FD-FxNLMS": {
+    "drop_dB": 8.326346471869675,
+    "min_after_dB": -1.4528169399726785,
+    "pre_dB": 6.873529531896997
+   },
+   "E-MM|MM-30|ar1|RLS": {
+    "drop_dB": 9.097491102865913,
+    "min_after_dB": -1.5757716585311679,
+    "pre_dB": 7.521719444334745
+   },
+   "E-MM|MM-30|ar1|RLS + det": {
+    "drop_dB": 9.290613455351863,
+    "min_after_dB": -1.4294238864509712,
+    "pre_dB": 7.861189568900891
+   },
+   "E-MM|MM-30|ar1|proposed": {
+    "drop_dB": 8.813092848402373,
+    "min_after_dB": -0.9276636844955721,
+    "pre_dB": 7.885429163906802
+   },
+   "E-MM|MM-30|harmonic|FD-FxNLMS": {
+    "drop_dB": 14.148186354866533,
+    "min_after_dB": -1.3249365880167456,
+    "pre_dB": 12.823249766849788
+   },
+   "E-MM|MM-30|harmonic|RLS": {
+    "drop_dB": 17.85512604108479,
+    "min_after_dB": -1.7484350854181594,
+    "pre_dB": 16.106690955666632
+   },
+   "E-MM|MM-30|harmonic|SFTF-H + det": {
+    "drop_dB": 15.36117087101671,
+    "min_after_dB": 1.0154630449836897,
+    "pre_dB": 16.3766339160004
+   },
+   "E-MM|MM-30|harmonic|proposed": {
+    "drop_dB": 15.442664412211181,
+    "min_after_dB": 0.8265291322110915,
+    "pre_dB": 16.269193544422272
+   }
+  },
+  "ylim_dB": {
+   "ar1": [
+    -5,
+    20
+   ],
+   "harmonic": [
+    -5,
+    20
+   ]
+  }
+ }
+}

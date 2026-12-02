@@ -1,0 +1,1320 @@
+{
+ "counts": {
+  "f": {
+   "comparisons": 32,
+   "noninferior": 21,
+   "bonferroni_noninferior": 20,
+   "labels": [
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "FDKF",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 5
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 8
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 6
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 8
+    }
+   ]
+  },
+  "t": {
+   "comparisons": 16,
+   "noninferior": 16,
+   "bonferroni_noninferior": 16,
+   "labels": [
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    }
+   ]
+  },
+  "main_changes": {
+   "comparisons": 48,
+   "noninferior": 37,
+   "bonferroni_noninferior": 36,
+   "labels": [
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FDKF",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 11
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 7
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 5
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 7
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "better",
+     "n": 7
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 12
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 9
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 7
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 6
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 6
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    }
+   ]
+  },
+  "main_all": {
+   "comparisons": 56,
+   "noninferior": 41,
+   "bonferroni_noninferior": 40,
+   "labels": [
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "FDKF",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 11
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 10
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 9
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 5
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 7
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "better",
+     "n": 9
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 5
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 6
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 6
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 12
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 11
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 8
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 5
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "worse",
+     "n": 1
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 6
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 6
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 14
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 12
+    }
+   ]
+  },
+  "supplement": {
+   "comparisons": 16,
+   "noninferior": 16,
+   "bonferroni_noninferior": 16,
+   "labels": [
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D1 FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D2 switching FD-FxNLMS + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "D3 FDKF + det",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "FDKF",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "MFBLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 1
+    },
+    {
+     "method": "RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "A_late",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "RLS + CUSUM",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 2
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_early",
+     "label": "no decision",
+     "n": 2
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 1
+    },
+    {
+     "method": "VFF-RLS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 3
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_early",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "A_late",
+     "label": "better",
+     "n": 4
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "better",
+     "n": 3
+    },
+    {
+     "method": "convex FD-FxNLMS",
+     "metric": "T_r",
+     "label": "no decision",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "Tr_median_of_medians": {
+  "proposed": 0.128,
+  "RLS + det": 0.16,
+  "SFTF-H + det": 0.16,
+  "RLS": 0.24,
+  "FD-FxNLMS": 0.8440000000000001
+ },
+ "labels_FD6": {
+  "A_early": {
+   "better": 72
+  },
+  "A_late": {
+   "better": 72
+  },
+  "T_r": {
+   "better": 71,
+   "no decision": 1
+  }
+ },
+ "labels_RLS3": {
+  "A_early": {
+   "no decision": 12,
+   "better": 24
+  },
+  "A_late": {
+   "better": 16,
+   "no decision": 13,
+   "worse": 7
+  },
+  "T_r": {
+   "no decision": 25,
+   "better": 11
+  }
+ },
+ "hl_early_range": [
+  -0.3988030281878956,
+  4.67324097773074
+ ],
+ "hl_late_to_source_2_10": [
+  -0.5690287988833029,
+  -0.31165585877186963
+ ],
+ "hl_late_to_source_20": [
+  -3.5248396712821974,
+  -3.4849307230837163,
+  -0.9137951096852923,
+  -0.8884357092951332
+ ],
+ "hl_late_sideways": [
+  -0.19336355233373848,
+  0.0750390562333485
+ ],
+ "hl_late_stationary": [
+  -0.6858394186139001,
+  -0.6853893605983181,
+  -0.6938444097753309,
+  -0.6929999514408842
+ ],
+ "detections": {
+  "ar1|LAB R02_f": 8,
+  "ar1|LAB R02_t": 0,
+  "ar1|LAB R05_f": 38,
+  "ar1|LAB R05_t": 8,
+  "ar1|LAB R10_f": 40,
+  "ar1|LAB R10_t": 14,
+  "ar1|LAB R20_f": 40,
+  "ar1|LAB R20_t": 38,
+  "ar1|S8 stationary": 0,
+  "harmonic|LAB R02_f": 37,
+  "harmonic|LAB R02_t": 0,
+  "harmonic|LAB R05_f": 40,
+  "harmonic|LAB R05_t": 40,
+  "harmonic|LAB R10_f": 40,
+  "harmonic|LAB R10_t": 40,
+  "harmonic|LAB R20_f": 40,
+  "harmonic|LAB R20_t": 40,
+  "harmonic|S8 stationary": 0
+ },
+ "causality_margin_m": [
+  0.43310133705640114,
+  0.6919824802425507
+ ],
+ "latency_samples_48k": 2559,
+ "shifts_48k": {
+  "R00_1": 0,
+  "R00_2_retry": 0,
+  "R02_f": 6,
+  "R02_t": 1,
+  "R05_f": 12,
+  "R05_t": 7,
+  "R10_f": 7,
+  "R10_t": 6,
+  "R20_f": 1,
+  "R20_t": 1
+ },
+ "causality_margin_ms": [
+  1.2626861138670586,
+  2.0174416333602063
+ ]
+}

@@ -1,0 +1,13 @@
+apcg_abs.c
+apcg_event_abs.c
+apcg_event_math.c
+apcg_steady.c
+apcg_stats.c
+apcg_detect_features.c
+apcg_range_stats.c
+apcg_screen.c
+apcg_sandwich.c
+apcg_localize.c
+apcg_operator.c
+apcg_pcg.c
+apcg_fft.c

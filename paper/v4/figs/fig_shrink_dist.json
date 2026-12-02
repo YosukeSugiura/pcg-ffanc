@@ -1,0 +1,63 @@
+{
+ "definition": "A_e(proposed) - A_e(variant) with A_e = -NR_early [dB], per run, scenario not S8 stationary, E-A and E-SW seeds 1000-1039; positive favors the proposed method",
+ "excluded_failed_runs": 0,
+ "source_commits": {
+  "r17b": "results/r17b of the repository",
+  "r17c": "8a4a3b3f00669dc3257547a2a1f9b780dbefe447",
+  "r17d": "3fa713511f1c0a382ceddcb2471f401e366478c0"
+ },
+ "variants": {
+  "abl_no_shrink": {
+   "label": "Without shrinkage",
+   "source": "r17b",
+   "share_above_4dB": 0.0,
+   "n": 840,
+   "median": 0.4088826952288809,
+   "p5": 0.0,
+   "p95": 1.1611988654604382,
+   "share_proposed_better_1dB": 0.09761904761904762,
+   "share_variant_better_0p5dB": 0.0,
+   "max": 3.3476458215149023,
+   "min": -0.4207882359535411
+  },
+  "abl_single_block": {
+   "label": "Single block",
+   "source": "r17b",
+   "share_above_4dB": 0.0,
+   "n": 840,
+   "median": 0.3525224682528778,
+   "p5": 0.0,
+   "p95": 0.8442487269995788,
+   "share_proposed_better_1dB": 0.02976190476190476,
+   "share_variant_better_0p5dB": 0.0,
+   "max": 3.0378195506482086,
+   "min": -0.4192930523612901
+  },
+  "abl_anchor_ridge": {
+   "label": "Fixed ridge (leading taps)",
+   "source": "r17c",
+   "share_above_4dB": 0.0,
+   "n": 840,
+   "median": 0.35998863732189434,
+   "p5": -0.04065248423367302,
+   "p95": 1.1172351601254455,
+   "share_proposed_better_1dB": 0.07261904761904762,
+   "share_variant_better_0p5dB": 0.0035714285714285713,
+   "max": 3.2734616865881883,
+   "min": -2.7004830691208497
+  },
+  "abl_anchor_ridge_full": {
+   "label": "Fixed ridge (all taps)",
+   "source": "r17d",
+   "share_above_4dB": 0.02976190476190476,
+   "n": 840,
+   "median": 1.1447736708548923,
+   "p5": 0.0,
+   "p95": 3.414866163446175,
+   "share_proposed_better_1dB": 0.544047619047619,
+   "share_variant_better_0p5dB": 0.010714285714285714,
+   "max": 8.7492243000944,
+   "min": -2.7875866605128543
+  }
+ }
+}

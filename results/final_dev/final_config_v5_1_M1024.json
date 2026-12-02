@@ -1,0 +1,45 @@
+{
+ "name": "E-PCG-M v5.1 (M=1024)",
+ "decided": "2026-10-20: v5.1 flags with the window scaling of final_config_v4_M1024.json (selected on tuning seeds); check window by the dof rule (n = 4 Lg)",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 1024,
+  "fft_length": 2048
+ },
+ "flags": {
+  "mem_bank": [
+   16,
+   64
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 8,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_rs_track": true,
+  "L_hops": 64,
+  "J": 12,
+  "k_hops": 32,
+  "k_first_hops": 8,
+  "loc_step": 16,
+  "sid_T": "dof"
+ },
+ "scaling": "L window, bank windows, iteration schedule, localization step x2; detection window J x3 (n_J = 1536 > M); sid window 0.5 s (half 2000 samples > Lg = M + 35)"
+}

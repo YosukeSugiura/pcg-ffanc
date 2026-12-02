@@ -1,0 +1,70 @@
+# Include AFTER the board SDK project creates its executable target.
+# Remove that project's old main.c / SysTick_Handler first. See docs/mcu/RUN.md.
+# APCG_VARIANT: full (old A-PCG replay, default) or abs (proposed method, docs/mcu/ABS_MEASURE.md).
+if(NOT TARGET ${APCG_SDK_TARGET})
+ message(FATAL_ERROR "Set APCG_SDK_TARGET to the SDK CM7 executable target")
+endif()
+if(NOT DEFINED APCG_VARIANT)
+ set(APCG_VARIANT full)
+endif()
+set(APCG_ROOT "${CMAKE_CURRENT_LIST_DIR}/../..")
+# Compiler options (prepare_sdk.py --variant fd --cc-opt/--lto; absent = O2, no LTO; the abs and full builds keep these defaults)
+if(NOT DEFINED APCG_CC_OPT)
+ set(APCG_CC_OPT O2)
+endif()
+if(NOT DEFINED APCG_FP_CONTRACT)
+ set(APCG_FP_CONTRACT off)
+endif()
+if(APCG_LTO)
+ set(APCG_LTO_FLAG -flto)
+ set(APCG_LTO_LINK -flto -${APCG_CC_OPT})
+else()
+ set(APCG_LTO_FLAG -fno-lto)
+ set(APCG_LTO_LINK -fno-lto)
+endif()
+set(APCG_FLAGS -mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard -${APCG_CC_OPT} -fno-fast-math -ffp-contract=${APCG_FP_CONTRACT} ${APCG_LTO_FLAG})
+if(APCG_VARIANT STREQUAL "abs" OR APCG_VARIANT STREQUAL "fd")
+ if(APCG_VARIANT STREQUAL "abs")
+  file(STRINGS "${CMAKE_CURRENT_LIST_DIR}/abs_sources.txt" APCG_SOURCE_NAMES)
+  set(APCG_MAIN_SOURCES "${CMAKE_CURRENT_LIST_DIR}/abs_mcu_replay.c" "${CMAKE_CURRENT_LIST_DIR}/platform_rt1170.c"
+      "${CMAKE_CURRENT_LIST_DIR}/generated_abs/abs_vectors.c")
+ else()
+  # plain FD-FxNLMS (docs/mcu/FD_MEASURE.md): same board project, same flags, same recorded inputs
+  file(STRINGS "${CMAKE_CURRENT_LIST_DIR}/fd_sources.txt" APCG_SOURCE_NAMES)
+  set(APCG_MAIN_SOURCES "${CMAKE_CURRENT_LIST_DIR}/fd_mcu_replay.c" "${CMAKE_CURRENT_LIST_DIR}/platform_rt1170.c"
+      "${CMAKE_CURRENT_LIST_DIR}/generated_abs/abs_vectors.c")
+ endif()
+ if(NOT DEFINED APCG_GIT_COMMIT)
+  set(APCG_GIT_COMMIT unknown)
+ endif()
+ string(REPLACE ";" " " APCG_FLAGS_TEXT "${APCG_FLAGS}")
+ target_compile_definitions(${APCG_SDK_TARGET} PRIVATE APCG_PLATFORM_NO_SYSTICK=1
+  "APCG_GIT_COMMIT=\"${APCG_GIT_COMMIT}\"" "APCG_BUILD_FLAGS=\"${APCG_FLAGS_TEXT}\""
+  "APCG_BUILD_TYPE=\"${CMAKE_BUILD_TYPE}\"")
+else()
+ file(STRINGS "${CMAKE_CURRENT_LIST_DIR}/sources.txt" APCG_SOURCE_NAMES)
+ set(APCG_MAIN_SOURCES "${CMAKE_CURRENT_LIST_DIR}/replay.c" "${CMAKE_CURRENT_LIST_DIR}/platform_rt1170.c"
+     "${CMAKE_CURRENT_LIST_DIR}/generated/vectors.c")
+endif()
+foreach(name IN LISTS APCG_SOURCE_NAMES)
+ target_sources(${APCG_SDK_TARGET} PRIVATE "${APCG_ROOT}/src/${name}")
+endforeach()
+target_sources(${APCG_SDK_TARGET} PRIVATE ${APCG_MAIN_SOURCES})
+target_include_directories(${APCG_SDK_TARGET} PRIVATE "${CMAKE_CURRENT_LIST_DIR}" "${APCG_ROOT}/include")
+if(APCG_VARIANT STREQUAL "fd")   # prepare_sdk.py --variant fd options (absent = default build, same HEX as before)
+ if(DEFINED APCG_SDRAM_CACHE)
+  target_compile_definitions(${APCG_SDK_TARGET} PRIVATE "APCG_SDRAM_CACHE=\"${APCG_SDRAM_CACHE}\"")
+ endif()
+ if(APCG_PLACE_ONCHIP)   # --place onchip: FD state in DTCM, FFT tables in OCRAM
+  target_compile_definitions(${APCG_SDK_TARGET} PRIVATE APCG_PLACE_ONCHIP=1)
+ endif()
+ if(APCG_ITCM)           # --itcm: startup copies .ram_function (ITCM) from flash
+  target_compile_definitions(${APCG_SDK_TARGET} PRIVATE __STARTUP_INITIALIZE_RAMFUNCTION)
+ endif()
+endif()
+target_compile_definitions(${APCG_SDK_TARGET} PRIVATE APCG_MCU=1)
+target_compile_options(${APCG_SDK_TARGET} PRIVATE ${APCG_FLAGS} -fstack-usage)
+target_link_options(${APCG_SDK_TARGET} PRIVATE
+ -mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard
+ ${APCG_LTO_LINK} "-Wl,-Map=${CMAKE_CURRENT_BINARY_DIR}/apcg.map")
+target_link_libraries(${APCG_SDK_TARGET} PRIVATE m)

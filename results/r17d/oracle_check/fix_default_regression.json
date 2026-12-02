@@ -1,0 +1,94 @@
+{
+  "same_machine_bitwise": true,
+  "actions_fields_match": {
+    "tp": true,
+    "up": true,
+    "detections": true,
+    "adaptation_flops": true,
+    "common_flops": true,
+    "restart_hops": true,
+    "fail": true
+  },
+  "actions_db_difference": {
+    "A1": 0.0,
+    "A2": 0.0
+  },
+  "environment": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "db170b5673ffd97b83b914f180dc981bca3d10fc",
+    "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+  }
+}

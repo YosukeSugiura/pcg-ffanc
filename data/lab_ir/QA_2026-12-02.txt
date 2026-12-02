@@ -1,0 +1,52 @@
+take          band-SNR(0.1-3.8k) err / ref   peak48k err ref   ref-err[48k samp]
+S_start         54.8 /   35.2      2578.82  2643.21     64.38
+R00_1           41.1 /   46.3      2690.70  2605.78    -84.92
+R02_f           41.1 /   47.0      2696.65  2609.90    -86.75
+R05_f           41.0 /   47.9      2702.63  2610.94    -91.69
+R10_f           40.9 /   49.9      2697.64  2599.28    -98.37
+R20_f           40.8 /   55.0      2691.60  2579.45   -112.15
+R00_2           40.8 /   46.4      2690.59  2604.96    -85.63
+R00_2_retry     41.0 /   46.9      2690.61  2604.98    -85.64
+R02_t           40.9 /   47.2      2691.54  2606.30    -85.24
+R05_t           41.0 /   47.3      2697.47  2613.42    -84.06
+R10_t           41.0 /   47.8      2696.49  2613.63    -82.87
+R20_t           41.3 /   46.7      2691.49  2614.46    -77.03
+S_end           54.8 /   35.8      2577.81  2643.23     65.42
+
+p (noise->error) vs R00_1, 8 kHz, 1200 taps:  raw  | after aligning p
+R00_1           -inf dB |   -inf dB  (shift 0 samples at 48k)
+R02_f            2.6 dB |  -25.2 dB  (shift 6 samples at 48k)
+R05_f            4.2 dB |  -19.6 dB  (shift 12 samples at 48k)
+R10_f            3.1 dB |  -17.6 dB  (shift 7 samples at 48k)
+R20_f          -14.1 dB |  -14.1 dB  (shift 1 samples at 48k)
+R00_2          -18.1 dB |  -18.1 dB  (shift 0 samples at 48k)
+R00_2_retry    -18.5 dB |  -18.5 dB  (shift 0 samples at 48k)
+R02_t          -14.7 dB |  -14.2 dB  (shift 1 samples at 48k)
+R05_t            3.0 dB |  -12.2 dB  (shift 7 samples at 48k)
+R10_t            2.3 dB |  -12.4 dB  (shift 6 samples at 48k)
+R20_t          -14.5 dB |  -13.5 dB  (shift 1 samples at 48k)
+
+r (noise->ref) repeatability at R0, after applying the p-based shift:
+R00_2          -12.2 dB (raw  -12.2)
+R00_2_retry    -12.4 dB (raw  -12.4)
+
+r change vs R00_1 (after alignment), i.e. size of the path change:
+R00_1           -inf dB
+R02_f           -5.2 dB
+R05_f            4.8 dB
+R10_f            6.0 dB
+R20_f            7.9 dB
+R00_2          -12.2 dB
+R00_2_retry    -12.4 dB
+R02_t          -15.5 dB
+R05_t           -9.5 dB
+R10_t           -2.4 dB
+R20_t            4.6 dB
+
+s repeatability S_end vs S_start (error mic): -10.7 dB
+  after align -37.1 dB shift -1
+
+room metrics (error mic): p of R00_1, s of S_start
+R00_1 0 {'t20_s': 0.185, 'drr_db': 13.643, 'energy_after_150ms': 0.002}
+R00_1 1 {'t20_s': 0.28, 'drr_db': 16.225, 'energy_after_150ms': 0.001}
+S_start 0 {'t20_s': 0.082, 'drr_db': 17.465, 'energy_after_150ms': 0.0}

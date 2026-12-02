@@ -240,7 +240,7 @@ def main():
             'fixed_shat_result_is_not_a_physical_lower_bound': True}
     if args.rule8a:
         meta.update(meshrir_d0_48k=meshrir_d0,
-                    rule_sha256=hashlib.sha256((ROOT / 'docs/current/REVISION_RULE_8a.md').read_bytes()).hexdigest(),
+                    rule_sha256=hashlib.sha256((ROOT / 'docs/archive/pre-2026-11-13/REVISION_RULE_8a.md').read_bytes()).hexdigest(),
                     prechange_logs_are_invalid_rule8_historical_reference_only=True)
     OUT.mkdir(parents=True)
     (OUT / 'per_seed.json').write_text(json.dumps({'metadata': meta, 'seeds': rows}, indent=2) + '\n')

@@ -1,0 +1,5406 @@
+{
+  "cells": [
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -14.642544848056982,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -14.355701246407943,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -15.602377965853131,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.61040632142603,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.064,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.08,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -12.358057958861828,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.19167421968523,
+          "hl": -2.2055858275998763,
+          "ci95": [
+            -2.4367994567860563,
+            -1.9933707775654952
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -12.34061763089623,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.274487422406824,
+          "hl": -2.2029293805652084,
+          "ci95": [
+            -2.4637071108861806,
+            -1.9187781488428124
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -15.753855978777196,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.16080092581820704,
+          "hl": 0.15760003498692576,
+          "ci95": [
+            0.15037273248226857,
+            0.1665058425450603
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.753823315775557,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.15748517417126084,
+          "hl": 0.15304127365558307,
+          "ci95": [
+            0.1441118393186187,
+            0.16239700477164354
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.176,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.096,
+          "hl": -0.096,
+          "ci95": [
+            -0.136,
+            -0.07200000000000001
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.2,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.096,
+          "hl": -0.096,
+          "ci95": [
+            -0.128,
+            -0.07200000000000001
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -12.352332874283928,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.1973362189103662,
+          "hl": -2.2159944345603546,
+          "ci95": [
+            -2.444143041498207,
+            -1.9964505679098883
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -12.331973782798226,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.271455919892455,
+          "hl": -2.2078741806330795,
+          "ci95": [
+            -2.4673625711687395,
+            -1.9245465794733383
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -15.750736341850606,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.15939504463872556,
+          "hl": 0.1546081433502744,
+          "ci95": [
+            0.14727763561530072,
+            0.16310867221447278
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.750664296791761,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1551581156366444,
+          "hl": 0.15037016130600867,
+          "ci95": [
+            0.14031417936937007,
+            0.15970872876782405
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.176,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.096,
+          "hl": -0.096,
+          "ci95": [
+            -0.14400000000000002,
+            -0.07200000000000001
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.2,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.096,
+          "hl": -0.096,
+          "ci95": [
+            -0.136,
+            -0.07200000000000001
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -11.65378926597418,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.8338595212260946,
+          "hl": -2.8524646165136875,
+          "ci95": [
+            -3.265325684048526,
+            -2.441030815574306
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -11.630550916331709,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.6141013044316237,
+          "hl": -2.6112959451742266,
+          "ci95": [
+            -3.065013062455999,
+            -2.187590289549332
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -15.282898397508575,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.28697850636501343,
+          "hl": -0.29397843142262126,
+          "ci95": [
+            -0.3269696544761314,
+            -0.2596606148800773
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.282898397508575,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.28576292426118144,
+          "hl": -0.28909200014540337,
+          "ci95": [
+            -0.3223228052006686,
+            -0.2566248311305106
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.328,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.256,
+          "hl": -0.24,
+          "ci95": [
+            -0.28,
+            -0.2
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.328,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.256,
+          "hl": -0.23199999999999998,
+          "ci95": [
+            -0.272,
+            -0.184
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -11.94063332676659,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.676369130413244,
+          "hl": -2.663946297115025,
+          "ci95": [
+            -3.0232052853255573,
+            -2.291570860211433
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -11.927809430935003,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.423537273040589,
+          "hl": -2.4024292033001946,
+          "ci95": [
+            -2.8125902243450094,
+            -2.0129649404911936
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -15.285481670308391,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.27029337413789545,
+          "hl": -0.2796986544066935,
+          "ci95": [
+            -0.31402707814951203,
+            -0.24467715764283327
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.285481670308391,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.2723779452517432,
+          "hl": -0.2786095739394914,
+          "ci95": [
+            -0.313313944217192,
+            -0.2443165013627988
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.296,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.2,
+          "hl": -0.2,
+          "ci95": [
+            -0.24000000000000002,
+            -0.16799999999999998
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.288,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.192,
+          "hl": -0.192,
+          "ci95": [
+            -0.23199999999999998,
+            -0.152
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -15.89442559741157,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -15.737988885631557,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -18.926949707912833,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -18.919101276088856,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.08,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.08,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -14.1464517436489,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.393800835963746,
+          "hl": -1.3548966024806797,
+          "ci95": [
+            -1.6844030427972156,
+            -1.0473989603361202
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -14.04770950002915,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.3049631332998501,
+          "hl": -1.3411020202199118,
+          "ci95": [
+            -1.6497504976464379,
+            -1.0858890173978029
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -19.03435761080386,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.10746603332564142,
+          "hl": 0.10810372267756829,
+          "ci95": [
+            0.10438907805282938,
+            0.1121386235753512
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -19.03306941464416,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.11739757241832116,
+          "hl": 0.1158618065577608,
+          "ci95": [
+            0.11231694190294879,
+            0.11986801690104879
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.128,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.048,
+          "hl": -0.056,
+          "ci95": [
+            -0.064,
+            -0.048
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.128,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.048,
+          "hl": -0.056,
+          "ci95": [
+            -0.064,
+            -0.048
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -14.132685181218157,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4076852979036127,
+          "hl": -1.3630139092097426,
+          "ci95": [
+            -1.693385247831162,
+            -1.0563463431748348
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -14.0380392811478,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.3165142950402133,
+          "hl": -1.3522888071950816,
+          "ci95": [
+            -1.6565682930739205,
+            -1.0921402283361967
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -19.02835676378639,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.09597602945904882,
+          "hl": 0.0992617209162967,
+          "ci95": [
+            0.09415492279765185,
+            0.10496524830827525
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -19.024961937086264,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.10497553864344766,
+          "hl": 0.10650186042133125,
+          "ci95": [
+            0.10184186621447644,
+            0.11220275321962703
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.128,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.048,
+          "hl": -0.056,
+          "ci95": [
+            -0.064,
+            -0.048
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.128,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.048,
+          "hl": -0.056,
+          "ci95": [
+            -0.064,
+            -0.048
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -8.92099774006502,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -6.49561558310857,
+          "hl": -6.254253071859915,
+          "ci95": [
+            -6.858134958807889,
+            -5.621018335136345
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.92099774006502,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -6.36251062147846,
+          "hl": -6.089735021138553,
+          "ci95": [
+            -6.661796925751665,
+            -5.459333997165877
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -17.960056137605775,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.065280930034758,
+          "hl": -1.060290758743836,
+          "ci95": [
+            -1.1307224015639372,
+            -0.9946080450124413
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -17.95847417988757,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.0586508996907416,
+          "hl": -1.0541735797027707,
+          "ci95": [
+            -1.1237381353661273,
+            -0.9898382122430078
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.656,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.576,
+          "hl": -0.592,
+          "ci95": [
+            -0.6559999999999999,
+            -0.528
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.664,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.584,
+          "hl": -0.592,
+          "ci95": [
+            -0.6559999999999999,
+            -0.536
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -9.198539137492594,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -6.124591313174445,
+          "hl": -5.927840950689646,
+          "ci95": [
+            -6.486279079707523,
+            -5.326632231810078
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.198539137492594,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -5.981635473298651,
+          "hl": -5.765608483949542,
+          "ci95": [
+            -6.332364966439228,
+            -5.167901951075076
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -18.044816214201003,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.9628183186867609,
+          "hl": -0.9681648928336406,
+          "ci95": [
+            -1.0388651429933793,
+            -0.9073426425773601
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -18.047364247427982,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.9554584944790001,
+          "hl": -0.9592225296467483,
+          "ci95": [
+            -1.0296344243608964,
+            -0.8964500413865544
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.656,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.576,
+          "hl": -0.536,
+          "ci95": [
+            -0.6,
+            -0.48
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.656,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.5680000000000001,
+          "hl": -0.536,
+          "ci95": [
+            -0.5920000000000001,
+            -0.48
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -7.476762040018617,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.1669894256356805,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -8.404043266140306,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.262093648193826,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.40800000000000003,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.41600000000000004,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.725996198683739,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4476694583991963,
+          "hl": -1.4048795602370934,
+          "ci95": [
+            -1.7500714745757602,
+            -1.0043821609695984
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.292458376373492,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.06089533944048142,
+          "hl": -0.49971722987932754,
+          "ci95": [
+            -1.2045160226552785,
+            0.04900478420301546
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.134588230427859,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.4034116422360592,
+          "hl": 0.6779970219760414,
+          "ci95": [
+            0.37829418838970974,
+            1.3631038693172213
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.239777674680226,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.5821509817695034,
+          "hl": 1.0334565432711376,
+          "ci95": [
+            0.49679124000370045,
+            2.493348381331578
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.424,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": -0.024,
+          "ci95": [
+            -0.192,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.40800000000000003,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.336
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.6831492695967105,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4468710948426313,
+          "hl": -1.4129394919450715,
+          "ci95": [
+            -1.7632086547304082,
+            -1.024852653331982
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.281777835994479,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.06059970368075529,
+          "hl": -0.5104803419486663,
+          "ci95": [
+            -1.2064775973890942,
+            0.049282136196534765
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.126366834582718,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.3915739809418062,
+          "hl": 0.6693863911591658,
+          "ci95": [
+            0.3720837487055916,
+            1.3387727823183315
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.239826713017933,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.5821835114928362,
+          "hl": 1.0312848288017138,
+          "ci95": [
+            0.4967197225072839,
+            2.5883810419788427
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.448,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": -0.008,
+          "hl": -0.064,
+          "ci95": [
+            -0.2,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.40800000000000003,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.336
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -7.658050053834451,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.04482445623030351,
+          "hl": -0.13566697999975785,
+          "ci95": [
+            -0.3559539031814909,
+            0.030389138668916793
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.508048628903292,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.07240376230251755,
+          "ci95": [
+            -0.1210968402850563,
+            0.3424329992518511
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -8.219343526887688,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.27301588031842705,
+          "hl": -0.18803776324955113,
+          "ci95": [
+            -0.4842447430020683,
+            0.3830841507340601
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.257167472791128,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.16863414101924779,
+          "hl": -0.10654833804557229,
+          "ci95": [
+            -0.4321682356744225,
+            0.3683256244274866
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.336,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.20799999999999996,
+            0.12
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.36,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.256,
+            0.112
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -7.049881435275829,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.2658886437131667,
+          "hl": -0.4350611346874842,
+          "ci95": [
+            -0.6953697626028554,
+            -0.13436353603685447
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.373375229210843,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": -0.00972634813246609,
+          "ci95": [
+            -0.19309114842831754,
+            0.17034803538672882
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -8.150934044428407,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.27875438007150954,
+          "hl": -0.24925737581405283,
+          "ci95": [
+            -0.49238079268298574,
+            0.08540189084963146
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.2969944845161,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.1385125561027385,
+          "hl": -0.17625382376020404,
+          "ci95": [
+            -0.4092346547651067,
+            0.17382581610163594
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.624,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": -0.096,
+          "ci95": [
+            -0.336,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.552,
+        "n": 38,
+        "proposed_minus_method": {
+          "n": 38,
+          "median": 0.0,
+          "hl": -0.056,
+          "ci95": [
+            -0.312,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -8.40778218063005,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.499527673274631,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.639571320077408,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.62905941363531,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.144,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.144,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -6.783939656621398,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.523903346725433,
+          "hl": -1.6868115017082088,
+          "ci95": [
+            -2.0769218177766904,
+            -1.3728041800394433
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.105931660502836,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.032027912101578515,
+          "hl": -0.5325067848070324,
+          "ci95": [
+            -1.2057623150325902,
+            -0.007537576604403818
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.801451979732622,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1626163551955866,
+          "hl": 0.16021978218747046,
+          "ci95": [
+            0.1425571435100883,
+            0.17705570971299628
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.77372337752929,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.14377845923988986,
+          "hl": 0.14090600693484223,
+          "ci95": [
+            0.11866189047291309,
+            0.16310692372231816
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.32,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.07200000000000001,
+          "hl": -0.12,
+          "ci95": [
+            -0.192,
+            -0.048
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.21599999999999997,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -6.744239465340415,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.5593141416804985,
+          "hl": -1.6956657467308875,
+          "ci95": [
+            -2.079590843835703,
+            -1.3782714595377183
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.107767700837108,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.0319127856670649,
+          "hl": -0.5384445630921497,
+          "ci95": [
+            -1.209538185304951,
+            -0.007438407378243201
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.800521790758896,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1561271902619712,
+          "hl": 0.15616106804524588,
+          "ci95": [
+            0.13895102559927341,
+            0.1746756019192537
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.773723700695069,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.14196181631415872,
+          "hl": 0.13850824729660127,
+          "ci95": [
+            0.11700889001127646,
+            0.16269708535620087
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.32,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.07200000000000001,
+          "hl": -0.112,
+          "ci95": [
+            -0.184,
+            -0.032
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.21599999999999997,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -8.335062787447892,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.24787912640747134,
+          "hl": -0.24812389339817043,
+          "ci95": [
+            -0.4210934542339704,
+            -0.10974910072942201
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.30027521806055,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.17921225110136518,
+          "hl": -0.20325696993922682,
+          "ci95": [
+            -0.3451196831986696,
+            -0.050810838145835424
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -8.914696576405671,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6754270164901861,
+          "hl": -0.7319714654139289,
+          "ci95": [
+            -0.8541847255023738,
+            -0.6152311458013742
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.925132861931505,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6922542145699015,
+          "hl": -0.7340940832441394,
+          "ci95": [
+            -0.8557526247581135,
+            -0.6123741214627998
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.144,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": -0.024,
+          "ci95": [
+            -0.088,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.144,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.056,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -8.102383951961226,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.5771841018508828,
+          "hl": -0.5241926758489668,
+          "ci95": [
+            -0.7491373254741348,
+            -0.3243214635490794
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.311187255629628,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.19463984965962577,
+          "hl": -0.19020736190701326,
+          "ci95": [
+            -0.3384920398369373,
+            -0.023718522749826488
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -8.908828131734237,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6774486177945489,
+          "hl": -0.7090454031600868,
+          "ci95": [
+            -0.8268091728843503,
+            -0.5895645932657687
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -8.914701703750648,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6489710934899326,
+          "hl": -0.6766486521804045,
+          "ci95": [
+            -0.8013629770446518,
+            -0.5621597884414271
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.152,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": -0.04,
+          "ci95": [
+            -0.2,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.144,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": -0.007999999999999993,
+          "ci95": [
+            -0.072,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -2.693897086793109,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -4.218513037967147,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -6.88683728037847,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.403480765552269,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 1.712,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 1.12,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -3.8962267937470467,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.03848440082593951,
+          "ci95": [
+            -0.3615188930588564,
+            0.9638003233921206
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -4.1839498425987305,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.021979288536049246,
+          "hl": -0.17618375654954388,
+          "ci95": [
+            -0.5252691599215469,
+            0.07775788436953923
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.728527845615384,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.996311177590488,
+          "hl": 1.5653389314062074,
+          "ci95": [
+            0.9218656953085849,
+            3.3802544200950018
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.942241867840316,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 1.2977448604380122,
+          "hl": 1.8328600395611634,
+          "ci95": [
+            1.056889705883521,
+            2.674889838429575
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 1.12,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.15600000000000003,
+          "ci95": [
+            0.0,
+            0.8160000000000001
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 1.184,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.028,
+            0.7640999999999986
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -3.8857078091725237,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0395844345284202,
+          "ci95": [
+            -0.3643929324958166,
+            0.9752261170360557
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -4.181108415986684,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.012592914335558092,
+          "hl": -0.16827101374600212,
+          "ci95": [
+            -0.5110418632658809,
+            0.07600772622816843
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -9.744371243654857,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 1.053784327038822,
+          "hl": 1.6665640298534155,
+          "ci95": [
+            0.8989845981388491,
+            3.4106990997366813
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -9.970284589932366,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 1.313293144708048,
+          "hl": 1.8383440995633649,
+          "ci95": [
+            1.0635075403127712,
+            2.7458700509353653
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 1.12,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.16400000000000003,
+          "ci95": [
+            0.0,
+            0.8160000000000001
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 1.216,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.024,
+            0.3763999999999942
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.5669975520590382,
+          "hl": -3.2942099023558025,
+          "ci95": [
+            -4.484119907333428,
+            -1.4782862727637398
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.8910423421653078,
+          "hl": -3.790646950688287,
+          "ci95": [
+            -4.796795094653151,
+            -2.3479223231729067
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -4.8246230002346495,
+          "hl": -5.115542920725514,
+          "ci95": [
+            -6.904879495835084,
+            -3.3311628055627067
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -6.030118711011806,
+          "hl": -5.7335040625801525,
+          "ci95": [
+            -7.206221694364099,
+            -4.0619199889043935
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": -1.536,
+          "hl": -0.928,
+          "ci95": [
+            -1.84,
+            -0.22770000000000434
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": -1.696,
+          "hl": -1.108,
+          "ci95": [
+            -2.46,
+            -0.3959000000000015
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.5669975520590382,
+          "hl": -3.314795282101495,
+          "ci95": [
+            -4.484119907333428,
+            -1.4087468459168502
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.4586389322003805,
+          "hl": -3.748884337276441,
+          "ci95": [
+            -4.591646025775827,
+            -1.649792300472214
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -5.828807063409439,
+          "hl": -5.115542920725514,
+          "ci95": [
+            -7.2086605117968094,
+            -3.716813199537834
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -5.849530623175857,
+          "hl": -5.475525583950189,
+          "ci95": [
+            -7.206221694364099,
+            -4.061505736166382
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": -1.232,
+          "hl": -0.9400000000000001,
+          "ci95": [
+            -1.8361,
+            -0.20799999999999996
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 31,
+        "proposed_minus_method": {
+          "n": 31,
+          "median": -1.872,
+          "hl": -1.04,
+          "ci95": [
+            -2.392,
+            -0.36790000000000134
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -10.872905985079374,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.67872910421568,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -13.512952292643226,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -13.517942255636154,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.112,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.136,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -10.403822538265153,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.3011574430034205,
+          "hl": -0.30924858408783873,
+          "ci95": [
+            -0.6083010789729687,
+            -0.08201669529257138
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.223848857277114,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.2408068571263806,
+          "hl": -0.18107778620722748,
+          "ci95": [
+            -0.41906850846269084,
+            0.026710241481048752
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -13.64501902198662,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1284978072883014,
+          "hl": 0.1270475400353992,
+          "ci95": [
+            0.11387700658904389,
+            0.14075762503297717
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -13.647056387578349,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.12737058587036643,
+          "hl": 0.12736925955045608,
+          "ci95": [
+            0.11477733160759662,
+            0.1402484118262386
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.176,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.032,
+          "hl": -0.032,
+          "ci95": [
+            -0.056,
+            -0.016
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.216,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.016,
+          "hl": -0.024,
+          "ci95": [
+            -0.048,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -10.38570588019648,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.31406196184499713,
+          "hl": -0.33084904598569187,
+          "ci95": [
+            -0.6294905266574942,
+            -0.09888388525754266
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.219943373620346,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.24324457059468063,
+          "hl": -0.1936840087855145,
+          "ci95": [
+            -0.4350285702068275,
+            0.01942255257858161
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -13.642493623408033,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.12383339439329522,
+          "hl": 0.12336991487458304,
+          "ci95": [
+            0.10977466432701691,
+            0.13701258794500415
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -13.644726232145391,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.12125909605941931,
+          "hl": 0.12254301590674466,
+          "ci95": [
+            0.10946689074466498,
+            0.13623839261903425
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.176,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.032,
+          "hl": -0.032,
+          "ci95": [
+            -0.056,
+            -0.016
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.216,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.016,
+          "hl": -0.032,
+          "ci95": [
+            -0.056,
+            -0.008
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -7.461245976214075,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -3.321000829832912,
+          "hl": -3.2847600176767635,
+          "ci95": [
+            -3.6422954002261463,
+            -2.935333143929254
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.3979091889982485,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -3.028673593964571,
+          "hl": -2.9498596874515517,
+          "ci95": [
+            -3.372634279880624,
+            -2.4716398142832157
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -11.823654063759829,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7100605225498064,
+          "hl": -1.739575300261765,
+          "ci95": [
+            -1.8330748942892376,
+            -1.646329758159096
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -11.814938977429545,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7105177563501162,
+          "hl": -1.7412383591515224,
+          "ci95": [
+            -1.8387304206340813,
+            -1.650296383953795
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.848,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6639999999999999,
+          "hl": -0.76,
+          "ci95": [
+            -0.948,
+            -0.5840000000000001
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.848,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.6479999999999999,
+          "hl": -0.712,
+          "ci95": [
+            -0.9039999999999999,
+            -0.5680000000000001
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -7.523550048604417,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.9008021151955643,
+          "hl": -2.972632175974522,
+          "ci95": [
+            -3.3241849189643085,
+            -2.600549829341969
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.59987263113582,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.494505451995038,
+          "hl": -2.5461048547816736,
+          "ci95": [
+            -2.9708885233739046,
+            -2.1269685606920334
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -11.715637413847647,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7167788721474118,
+          "hl": -1.6980031176077839,
+          "ci95": [
+            -1.8053839655747126,
+            -1.5992484903961817
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -11.730560030305165,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7029058149406513,
+          "hl": -1.7016932381998902,
+          "ci95": [
+            -1.8073022023546539,
+            -1.595137561446564
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.6799999999999999,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.5680000000000001,
+          "hl": -0.5920000000000001,
+          "ci95": [
+            -0.784,
+            -0.472
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.72,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.576,
+          "hl": -0.6279999999999999,
+          "ci95": [
+            -0.848,
+            -0.504
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.14630649564809023,
+            1.086410096160787
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.295961529939337,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 4.248089084381839,
+          "hl": 3.1772707092608288,
+          "ci95": [
+            2.2050049906324967,
+            4.495491013856396
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -0.5364359969564372,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.9629045986109643,
+          "ci95": [
+            0.2564678160329361,
+            2.1825134282128182
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.320991489215332,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 3.830504398177612,
+          "hl": 3.632128429594256,
+          "ci95": [
+            2.7369312732488593,
+            4.745160847485661
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            1.416
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.32,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 3.504,
+          "hl": 1.984,
+          "ci95": [
+            1.856,
+            3.456
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.169850990167055,
+            0.988421924858466
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.296407072610352,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 4.2484493048414835,
+          "hl": 3.1774581833341693,
+          "ci95": [
+            2.2053265556845636,
+            4.495764691690101
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -0.19017827301099333,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.9569689976576963,
+          "ci95": [
+            0.22086053659598548,
+            2.1539742854367567
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.321598307225473,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 3.8459479107812595,
+          "hl": 3.632261346403864,
+          "ci95": [
+            2.7418486502097608,
+            4.745642360982968
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            1.416
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.32,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 3.504,
+          "hl": 1.984,
+          "ci95": [
+            1.856,
+            3.456
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.521184343564919
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.11829120188621123
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.14206601940683838,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.647403530765081,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.045272847360414925,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 33,
+        "proposed_minus_method": {
+          "n": 33,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            -0.008,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -6.786415620542884,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.216856862020414,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -7.785231083534418,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.7845806405999545,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.208,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.184,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -4.753508020162958,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.6489295928661818,
+          "hl": -1.8881803053414292,
+          "ci95": [
+            -2.4425015841106577,
+            -1.4377833686495451
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.891403467489477,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.013854089818614135,
+          "hl": -0.014560852496700694,
+          "ci95": [
+            -0.06569126934547143,
+            0.022906344669064715
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -7.921329239637714,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.12431102345413025,
+          "hl": 0.12230062867921676,
+          "ci95": [
+            0.10332963154028052,
+            0.13619947814868819
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.912571889120143,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.11213391958630137,
+          "hl": 0.11084540716904456,
+          "ci95": [
+            0.09483913092140961,
+            0.1241623517631889
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.272,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.008,
+          "hl": -0.056,
+          "ci95": [
+            -0.112,
+            -0.016
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.184,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -4.748981839003667,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.6766213273884363,
+          "hl": -1.8955954177925702,
+          "ci95": [
+            -2.4449550822375703,
+            -1.4363833776327055
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.8920847889307515,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.013697676680176407,
+          "hl": -0.014397355832787673,
+          "ci95": [
+            -0.06564165722023141,
+            0.023033319631683202
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -7.91575395863271,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.12252397049302521,
+          "hl": 0.12046493803121172,
+          "ci95": [
+            0.1030593682199421,
+            0.13373109923773868
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.9125735223848075,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.11213505790378875,
+          "hl": 0.11081776612769323,
+          "ci95": [
+            0.09460560745662372,
+            0.12404696311696123
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.264,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.008,
+          "hl": -0.056,
+          "ci95": [
+            -0.112,
+            -0.016
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.184,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.848588897973745,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.9572887346343419,
+          "hl": -1.1051056027581945,
+          "ci95": [
+            -1.3248086700631114,
+            -0.8775193342832468
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.935865117856181,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.9701704646175058,
+          "hl": -1.0305382013376836,
+          "ci95": [
+            -1.2123246714883325,
+            -0.8484905641035556
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -6.334447671633599,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4505628083017146,
+          "hl": -1.5120822521029298,
+          "ci95": [
+            -1.6428287967846358,
+            -1.389793203830032
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.345322857026041,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4216864819924493,
+          "hl": -1.5019688167307939,
+          "ci95": [
+            -1.6345689471613163,
+            -1.380275676040866
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.248,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.016,
+          "hl": -0.072,
+          "ci95": [
+            -0.296,
+            -0.016
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.248,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": -0.048,
+          "ci95": [
+            -0.296,
+            -0.004
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.788363671249914,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.428784625048757,
+          "hl": -1.521597763737804,
+          "ci95": [
+            -1.8000453893440658,
+            -1.238441154925531
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.861346677346084,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.1790912939631366,
+          "hl": -1.169367672511741,
+          "ci95": [
+            -1.3665857913256843,
+            -0.9804342878595336
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -6.2459220644124525,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.6552150471940243,
+          "hl": -1.649730105259238,
+          "ci95": [
+            -1.8097266414750008,
+            -1.518197671549776
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.25150803325943,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4983826658622013,
+          "hl": -1.5953217253119123,
+          "ci95": [
+            -1.7406070249525079,
+            -1.453721457764195
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.336,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.112,
+          "hl": -0.184,
+          "ci95": [
+            -0.368,
+            -0.088
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.248,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.008,
+          "hl": -0.048,
+          "ci95": [
+            -0.224,
+            -0.008
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.496,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 3.472,
+          "hl": 1.984,
+          "ci95": [
+            0.0,
+            3.968
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.496,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 3.472,
+          "hl": 1.984,
+          "ci95": [
+            0.0,
+            3.968
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.92,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.048,
+          "hl": 0.216,
+          "ci95": [
+            0.0,
+            0.856
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.936,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.032,
+          "hl": 0.176,
+          "ci95": [
+            0.0,
+            0.808
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.0,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.456
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 3.968,
+        "n": 5,
+        "proposed_minus_method": {
+          "n": 5,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.456
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -6.575783508972004,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -6.098041571370183,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -10.266074191234814,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.258277214315523,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "proposed",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.2,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.2,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.0,
+          "hl": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.100327736383184,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.0771922791148563,
+          "hl": -1.3881230042185424,
+          "ci95": [
+            -2.3510816030298916,
+            -0.6879990494276809
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -5.001833318409222,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.21853606461135164,
+          "hl": -0.5440520376049423,
+          "ci95": [
+            -1.0154239434788788,
+            -0.11355843565155532
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -10.414150670841414,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.13357332799077293,
+          "hl": 0.13169913180046144,
+          "ci95": [
+            0.1143442026173277,
+            0.14660364164690023
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.413878453485538,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1401589575315798,
+          "hl": 0.12930327338015868,
+          "ci95": [
+            0.058392600748010094,
+            0.1498897103469079
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "RLS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.256,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.024,
+          "hl": -0.024,
+          "ci95": [
+            -0.07200000000000001,
+            -0.008
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.256,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.016,
+          "hl": -0.016,
+          "ci95": [
+            -0.031999999999999994,
+            -0.008
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -5.092426810483998,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.0591458120022659,
+          "hl": -1.392421508556577,
+          "ci95": [
+            -2.352605415311585,
+            -0.7015552875948485
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -4.995974553259089,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.22107778314410853,
+          "hl": -0.5431125637444185,
+          "ci95": [
+            -1.0213938761849506,
+            -0.11833842814762252
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -10.413427121926258,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.1278217684301226,
+          "hl": 0.12721540968983402,
+          "ci95": [
+            0.11055549216976246,
+            0.14297205018427947
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -10.408698051554062,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": 0.13740367383340724,
+          "hl": 0.12362343509224605,
+          "ci95": [
+            0.056358739988076216,
+            0.14586021121069814
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "SFTF-H + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.256,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.032,
+          "hl": -0.032,
+          "ci95": [
+            -0.07200000000000001,
+            -0.008
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.256,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.016,
+          "hl": -0.016,
+          "ci95": [
+            -0.031999999999999994,
+            -0.008
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -3.805388094674414,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.356527380589468,
+          "hl": -2.2680674885781045,
+          "ci95": [
+            -2.901196021535985,
+            -1.6217606114755616
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -3.647949084147645,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.1247462682649525,
+          "hl": -2.004198432173836,
+          "ci95": [
+            -2.6319937684515247,
+            -1.46057551721705
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -7.536701225015529,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.0385414158900854,
+          "hl": -2.0971302151130384,
+          "ci95": [
+            -2.4056422260557753,
+            -1.889867760622785
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.54071952822437,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.0567684912531536,
+          "hl": -2.108856144507296,
+          "ci95": [
+            -2.5386806804267716,
+            -1.8753404976885015
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D1 FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.92,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.744,
+          "hl": -0.8400000000000001,
+          "ci95": [
+            -1.16,
+            -0.56
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.904,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.72,
+          "hl": -0.8200000000000001,
+          "ci95": [
+            -1.104,
+            -0.552
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_early",
+      "oracle": {
+        "median": -4.201043354182584,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -2.094407292117266,
+          "hl": -2.0335791544120063,
+          "ci95": [
+            -2.5261371818862157,
+            -1.5629786077546475
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -4.208506037543225,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.4309213471190367,
+          "hl": -1.641199367864734,
+          "ci95": [
+            -2.1181699683871154,
+            -1.1802020476992812
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "NR_late",
+      "oracle": {
+        "median": -7.748513563911734,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7258351249063484,
+          "hl": -1.796985494874252,
+          "ci95": [
+            -1.940615653109132,
+            -1.658739343357814
+          ]
+        }
+      },
+      "own_detection": {
+        "median": -7.745376140970459,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -1.7324441240373414,
+          "hl": -1.7765169633026254,
+          "ci95": [
+            -1.916452137429796,
+            -1.6330837767385729
+          ]
+        }
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "method": "D2 switching FD-FxNLMS + det",
+      "metric": "Tr_common",
+      "oracle": {
+        "median": 0.736,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.456,
+          "hl": -0.616,
+          "ci95": [
+            -0.976,
+            -0.392
+          ]
+        }
+      },
+      "own_detection": {
+        "median": 0.648,
+        "n": 40,
+        "proposed_minus_method": {
+          "n": 40,
+          "median": -0.44,
+          "hl": -0.536,
+          "ci95": [
+            -0.8640000000000001,
+            -0.33599999999999997
+          ]
+        }
+      }
+    }
+  ],
+  "missing": [],
+  "waiting_for_own_detection": []
+}

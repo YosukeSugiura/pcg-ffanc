@@ -1,9 +1,7 @@
+# Per-run records and measured impulse responses are archived on Zenodo (see README and ZENODO_MANIFEST.txt).
+*.jsonl
+data/lab_ir/raw/
+data/meshrir/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-*.egg-info/
+*.pyc
 .venv/
-build/
-dist/
-data/
-*.tar

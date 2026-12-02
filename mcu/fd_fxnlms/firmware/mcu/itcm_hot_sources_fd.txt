@@ -1,0 +1,3 @@
+# FD hot sources of prepare_sdk.py --variant fd --itcm (ITCM .ram_function), relative to the repository root
+src/fd_fxnlms.c
+src/apcg_fft.c

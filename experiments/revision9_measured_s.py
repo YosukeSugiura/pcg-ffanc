@@ -24,8 +24,8 @@ def cfg(nz):
 def provenance():
     mp.write_provenance(OUT, list(SEEDS), 'meas_s_8a', 5434)
     p=OUT/'provenance.json'; data=json.loads(p.read_text())
-    rule=(ROOT/'docs/current/REVISION_RULE_9.md').read_text()
-    rule9a=(ROOT/'docs/current/REVISION_RULE_9a.md').read_text()
+    rule=(ROOT/'docs/archive/pre-2026-11-13/REVISION_RULE_9.md').read_text()
+    rule9a=(ROOT/'docs/archive/pre-2026-11-13/REVISION_RULE_9a.md').read_text()
     data.update(revision9_rule_full_text=rule,revision9_rule_sha256=hashlib.sha256(rule.encode()).hexdigest(),
                 revision9a_rule_full_text=rule9a,revision9a_rule_sha256=hashlib.sha256(rule9a.encode()).hexdigest(),
                 stationary=True,change_at=None)

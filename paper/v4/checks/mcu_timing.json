@@ -1,0 +1,125 @@
+{
+ "period_ms": 16.0,
+ "proposed_header": {
+  "kind": "header",
+  "firmware": "abs_mcu_replay",
+  "board": "MIMXRT1170-EVKB",
+  "clock": "CM7_DWT_cycles_32bit_no_systick",
+  "core_clock_hz": 996000000,
+  "compiler": "14.2.1 20241119",
+  "flags": "-mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard -O3 -fno-fast-math -ffp-contract=off -flto",
+  "build_type": "flexspi_nor_release",
+  "git_commit": "6bb86aee29a5a2917d3891f6ddf131a4216302e1",
+  "timer_overhead": 81,
+  "fft_init_ticks": 642590,
+  "state_bytes": 449144,
+  "table_bytes": 16388,
+  "cache_ccr_ic_dc": 3,
+  "cases": 6,
+  "opt": 3,
+  "opt_items": "CHI2,LOOPS,WINREUSE,EVSHARE,RFFT,FEATCONV,MEMSHARE,EVSHARE_EVENT,PLACE_ONCHIP"
+ },
+ "fd_header": {
+  "kind": "header",
+  "firmware": "fd_mcu_replay",
+  "algorithm": "FD-FxNLMS",
+  "mu": 0.3,
+  "N": 1024,
+  "H": 128,
+  "M": 512,
+  "board": "MIMXRT1170-EVKB",
+  "clock": "CM7_DWT_cycles_32bit_no_systick",
+  "core_clock_hz": 996000000,
+  "compiler": "14.2.1 20241119",
+  "flags": "-mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard -O3 -fno-fast-math -ffp-contract=off -flto",
+  "build_type": "flexspi_nor_release",
+  "git_commit": "cfb4d8a1197fde2f173edd17b00b4d0eef698c44",
+  "timer_overhead": 926,
+  "fft_init_ticks": 6589384,
+  "state_bytes": 50192,
+  "table_bytes": 278500,
+  "cache_ccr_ic_dc": 3,
+  "cases": 6
+ },
+ "unparsable_lines": {
+  "proposed": 0,
+  "fd": 0
+ },
+ "frames_per_case": {
+  "A_ar1_R2_seed300": 312,
+  "A_ar1_S2_seed300": 312,
+  "A_ar1_S8_seed300": 312,
+  "A_harmonic_R2_seed300": 312,
+  "A_harmonic_S2_seed300": 312,
+  "A_harmonic_S8_seed300": 312
+ },
+ "fd": {
+  "n": 1872,
+  "median": 2.0257680722891567,
+  "p99": 2.0396128212851408,
+  "max": 2.053309236947791,
+  "mean": 2.0259643670837195,
+  "above_pct": 0.0
+ },
+ "proposed_all": {
+  "n": 1872,
+  "median": 15.138283634538153,
+  "p99": 232.4879673192771,
+  "max": 355.49738855421685,
+  "mean": 25.899705406025813,
+  "above_pct": 18.803418803418804
+ },
+ "proposed_normal": {
+  "n": 1680,
+  "median": 12.624223393574297,
+  "p99": 157.23713891566265,
+  "max": 159.1847781124498,
+  "mean": 14.926775110561293,
+  "above_pct": 9.523809523809524
+ },
+ "proposed_recovery": {
+  "n": 192,
+  "median": 99.3848047188755,
+  "p99": 354.2013084236948,
+  "max": 355.49738855421685,
+  "mean": 121.91284549134036,
+  "above_pct": 100.0
+ },
+ "ratio_mean_all": 12.783889897978424,
+ "ratio_max": 173.13387684490115,
+ "ratio_mean_per_case": {
+  "A_ar1_R2_seed300": 15.452506906674998,
+  "A_ar1_S2_seed300": 15.483603034051939,
+  "A_ar1_S8_seed300": 7.286472214107059,
+  "A_harmonic_R2_seed300": 15.691209659753886,
+  "A_harmonic_S2_seed300": 15.489756660725952,
+  "A_harmonic_S8_seed300": 7.299790912556709
+ },
+ "ops_fd_per_frame": 81930.0,
+ "ops_ratio_mean_per_case": {
+  "A_ar1_S8_seed300": 11.492207700757682,
+  "A_ar1_S2_seed300": 25.919270515480697,
+  "A_ar1_R2_seed300": 25.90508399916126,
+  "A_harmonic_S8_seed300": 11.779777843499923,
+  "A_harmonic_S2_seed300": 26.194351885756134,
+  "A_harmonic_R2_seed300": 26.203687794771646
+ },
+ "ops_ratio_max": 307.47684608812403,
+ "mean_ms_per_case": {
+  "A_ar1_R2_seed300": 31.306228375038618,
+  "A_ar1_S2_seed300": 31.369228021058596,
+  "A_ar1_S8_seed300": 14.762133067526516,
+  "A_harmonic_R2_seed300": 31.789831647101227,
+  "A_harmonic_S2_seed300": 31.381695049428483,
+  "A_harmonic_S8_seed300": 14.78911627600144
+ },
+ "time_over_ops_ratio": {
+  "A_ar1_R2_seed300": 0.5965047983312971,
+  "A_ar1_S2_seed300": 0.5973780405896882,
+  "A_ar1_S8_seed300": 0.6340358966560151,
+  "A_harmonic_R2_seed300": 0.5988168452718595,
+  "A_harmonic_S2_seed300": 0.5913395654255111,
+  "A_harmonic_S8_seed300": 0.6196883344947571,
+  "max": 0.5630793962133992
+ }
+}

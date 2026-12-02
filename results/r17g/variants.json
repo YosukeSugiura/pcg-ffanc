@@ -1,0 +1,8 @@
+{
+  "V1": {"k_steady": 16},
+  "V2": {"k_steady": 64, "cg_stat_tol": 0.01},
+  "V3": {"L_hops": 96},
+  "V4": {"L_hops": 192},
+  "V5": {"ridge": 0.0001},
+  "V6": {"lab_reference_impulse": true}
+}

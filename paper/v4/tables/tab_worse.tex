@@ -1,0 +1,42 @@
+\begin{tabular}{llclccc}
+\hline
+Condition & Method & Detection & Metric & Median & HL & 95\% CI of HL\\
+\hline
+A, AR(1), unit 10~cm & MFBLMS & detected & $T_{\rm r}$ own & $+0.10$~s & $+0.12$~s & $[+0.08,\,+0.16]$\\
+B, AR(1), unit 30~cm & MFBLMS & detected & $T_{\rm r}$ own & $+0.30$~s & $+0.67$~s & $[+0.27,\,+1.96]$\\
+B, AR(1), stationary & S-FD-FxNLMS+det & stationary & $\Ae$$^{\ast}$ & $-1.28$~dB & $-1.06$~dB & $[-1.54,\,-0.51]$\\
+B, harm., unit 30~cm & MFBLMS & detected & $T_{\rm r}$ own & $+0.32$~s & $+1.58$~s & $[+0.24,\,+1.94]$\\
+B, harm., unit 30~cm & RLS+CUSUM & detected & $T_{\rm r}$ own & $+1.90$~s & $+1.33$~s & $[+0.95,\,+1.88]$\\
+C, AR(1), unit 30~cm & MFBLMS & missed & $\Ae$ & $-3.74$~dB & $-3.18$~dB & $[-4.26,\,-1.84]$\\
+C, AR(1), unit 30~cm & MFBLMS & missed & $\Al$ & $-5.28$~dB & $-4.92$~dB & $[-5.78,\,-3.99]$\\
+C, AR(1), unit 30~cm & MFBLMS & missed & $T_{\rm r}$ common & $+2.03$~s & $+1.76$~s & $[+1.20,\,+2.69]$\\
+C, AR(1), unit 30~cm & MFBLMS & missed & $T_{\rm r}$ own & $+3.86$~s & $+3.78$~s & $[+2.17,\,+3.90]$\\
+C, AR(1), unit 30~cm & MFBLMS & missed & $T_{\rm r}$ 6~dB & $+3.92$~s & $+3.16$~s & $[+1.98,\,+3.93]$\\
+C, AR(1), unit 30~cm & Convex FD-FxNLMS & missed & $T_{\rm r}$ own & $+0.61$~s & $+1.82$~s & $[+0.46,\,+1.98]$\\
+C, AR(1), unit 30~cm & Convex FD-FxNLMS & missed & $T_{\rm r}$ 6~dB & $+0.53$~s & $+1.98$~s & $[+0.26,\,+1.98]$\\
+C, AR(1), unit 30~cm & FDKF & missed & $T_{\rm r}$ own & $+0.10$~s & $+1.90$~s & $[+0.13,\,+1.98]$\\
+C, harm., unit 30~cm & FD-FxNLMS & detected & $T_{\rm r}$ own & $+1.02$~s & $+0.90$~s & $[+0.58,\,+1.21]$\\
+C, harm., unit 30~cm & Convex FD-FxNLMS & detected & $T_{\rm r}$ own & $+1.13$~s & $+1.08$~s & $[+0.62,\,+1.48]$\\
+C, harm., unit 30~cm & FD-FxNLMS+det & detected & $T_{\rm r}$ own & $+1.14$~s & $+0.98$~s & $[+0.68,\,+1.31]$\\
+C, harm., unit 30~cm & S-FD-FxNLMS+det & detected & $T_{\rm r}$ own & $+0.86$~s & $+0.93$~s & $[+0.62,\,+1.26]$\\
+C, harm., source 30~cm & MFBLMS & detected & $T_{\rm r}$ own & $+0.14$~s & $+0.13$~s & $[+0.06,\,+0.19]$\\
+C, AR(1), unit 30~cm & RLS & missed & $T_{\rm r}$ own & $+0.39$~s & $+0.50$~s & $[+0.05,\,+0.81]$\\
+C, AR(1), unit 30~cm & VFF-RLS & missed & $T_{\rm r}$ own & $+0.32$~s & $+0.47$~s & $[+0.05,\,+0.74]$\\
+C, AR(1), unit 30~cm & RLS+CUSUM & missed & $T_{\rm r}$ common & $+2.40$~s & $+1.94$~s & $[+0.81,\,+2.47]$\\
+C, AR(1), unit 30~cm & RLS+CUSUM & missed & $T_{\rm r}$ own & $+2.42$~s & $+2.09$~s & $[+1.29,\,+2.46]$\\
+C, AR(1), unit 30~cm & RLS+CUSUM & missed & $T_{\rm r}$ 6~dB & $+2.24$~s & $+1.74$~s & $[+0.40,\,+2.41]$\\
+C, harm., unit 30~cm & RLS & detected & $T_{\rm r}$ own & $+1.06$~s & $+1.00$~s & $[+0.82,\,+1.15]$\\
+C, harm., unit 30~cm & VFF-RLS & detected & $T_{\rm r}$ own & $+1.01$~s & $+0.97$~s & $[+0.79,\,+1.11]$\\
+C, harm., unit 30~cm & RLS+CUSUM & detected & $T_{\rm r}$ own & $+2.86$~s & $+2.45$~s & $[+2.14,\,+2.89]$\\
+M, AR(1), source 5~cm & MFBLMS & detected & $T_{\rm r}$ own & $+0.13$~s & $+0.12$~s & $[+0.06,\,+0.17]$\\
+M, AR(1), six 5~cm steps & MFBLMS & detected & $T_{\rm r}$ own & $+0.28$~s & $+0.37$~s & $[+0.22,\,+0.51]$\\
+M, AR(1), six 5~cm steps & Convex FD-FxNLMS & detected & $T_{\rm r}$ own & $+0.22$~s & $+0.21$~s & $[+0.14,\,+0.28]$\\
+M, AR(1), six 5~cm steps & FDKF+det & detected & $T_{\rm r}$ own & $+0.24$~s & $+0.22$~s & $[+0.14,\,+0.29]$\\
+M, AR(1), six 5~cm steps & RLS & detected & $T_{\rm r}$ own & $+0.14$~s & $+0.14$~s & $[+0.09,\,+0.20]$\\
+M, AR(1), six 5~cm steps & VFF-RLS & detected & $T_{\rm r}$ own & $+0.10$~s & $+0.12$~s & $[+0.07,\,+0.18]$\\
+M, AR(1), six 5~cm steps & RLS+CUSUM & detected & $T_{\rm r}$ common & $+0.12$~s & $+0.13$~s & $[+0.08,\,+0.18]$\\
+M, AR(1), six 5~cm steps & RLS+CUSUM & detected & $T_{\rm r}$ own & $+0.12$~s & $+0.14$~s & $[+0.09,\,+0.18]$\\
+M, harm., six 5~cm steps & RLS+CUSUM & detected & $T_{\rm r}$ common & $+0.26$~s & $+0.22$~s & $[+0.16,\,+0.29]$\\
+M, harm., six 5~cm steps & RLS+CUSUM & detected & $T_{\rm r}$ own & $+0.20$~s & $+0.22$~s & $[+0.16,\,+0.29]$\\
+\hline
+\end{tabular}

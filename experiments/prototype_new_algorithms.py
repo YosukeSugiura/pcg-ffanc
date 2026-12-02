@@ -53,11 +53,143 @@ from ffanc_norm.benchmark_metrics import (  # noqa: E402
     threshold_times_from_db_curve,
 )
 from ffanc_norm.fd_fxnlms import fd_block_gradient, fd_block_gradient_mod  # noqa: E402
-from ffanc_norm import naming as _naming  # noqa: E402
 from ffanc_norm.normalization import PowerTracker  # noqa: E402
 from ffanc_norm.simulation import causal_fir_block, right_aligned_history  # noqa: E402
 from ffanc_norm.theory import primary_variance, wiener_solution  # noqa: E402
 from benchmark_transient_oracles import _make_signals  # noqa: E402
+
+# Optional numba JIT for the R-RLS / R-VFF per-sample loops. Active only when env RLS_NUMBA is set (see branch in run).
+try:
+    import numba as _numba
+    _nb_jit = _numba.njit(cache=True, fastmath=False)
+except Exception:  # numba missing: the Python loops are used
+    _numba = None
+    _nb_jit = None
+
+if _nb_jit is not None:
+    @_nb_jit
+    def _nb_rls_build_u(u, xf, t, M, pw, grow, grow0):
+        """Regressor of sample t with the R-RLS rules: window m = min(M, t+1), prewindow restart pw, growing order."""
+        m = min(M, t + 1)
+        if pw >= 0:
+            m = max(0, min(m, t - pw + 1))
+        for j in range(M):
+            u[j] = 0.0
+        for j in range(m):
+            u[j] = xf[t - j]
+        if grow and grow0 >= 0 and t - grow0 + 1 < 2 * M:
+            kk = max((t - grow0 + 1) // 2, 1)
+            for j in range(kk, M):
+                u[j] = 0.0
+
+    @_nb_jit
+    def _nb_rls_pu_plain(P, u, Pu, M):
+        """Pu = P u, columns j = 0..M-1 in order (used once, before the first sample)."""
+        for j in range(M):
+            Pu[j] = 0.0
+        for j in range(M):
+            uj = u[j]
+            for i in range(M):
+                Pu[i] += P[i, j] * uj
+
+    @_nb_jit
+    def _nb_rls_main(P, w, xf, dhat, t0, t1, lam, jp, pw, start, grow, grow0, M, cus, cond, is_vff, sigma0, N0, lam_min):
+        """Per-sample RLS / VFF-RLS recursion of the R-RLS / R-VFF branch of run (same operations as the Python loop;
+        P is F-ordered and updated in place; the P update is one fused pass, P = (P - k Pu^T) * (1/lam) as RLS_FAST)."""
+        u = np.zeros(M); un = np.zeros(M); Pu = np.zeros(M); Pun = np.zeros(M); k = np.zeros(M)
+        cs_sq = 0.0; cs_cnt = 0; cd_sq = 0.0
+        if t1 > t0:
+            _nb_rls_build_u(u, xf, t0, M, pw, grow, grow0)
+            _nb_rls_pu_plain(P, u, Pu, M)                     # Pu of the first sample; later Pu come from the update pass
+        for t in range(t0, t1):
+            s = 0.0
+            for j in range(M):
+                s += u[j] * w[j]
+            eps = dhat[t] + s
+            if cus and t >= start:
+                cs_sq += eps * eps
+                cs_cnt += 1
+            if cond and t >= start:
+                cd_sq += eps * eps
+            uPu = 0.0
+            for j in range(M):
+                uPu += u[j] * Pu[j]
+            den = lam + uPu
+            for i in range(M):
+                k[i] = Pu[i] / den
+            if t >= jp:
+                for j in range(M):
+                    w[j] = w[j] - k[j] * eps
+            inv = 1.0 / lam
+            has_next = t + 1 < t1
+            if has_next:
+                _nb_rls_build_u(un, xf, t + 1, M, pw, grow, grow0)
+                for i in range(M):
+                    Pun[i] = 0.0
+            # one pass over P: update column j, then accumulate Pu_next (same order as a separate pass)
+            for j in range(M):
+                pj = Pu[j]
+                if has_next:
+                    uj = un[j]
+                    for i in range(M):
+                        pv = (P[i, j] - k[i] * pj) * inv
+                        P[i, j] = pv
+                        Pun[i] += pv * uj
+                else:
+                    for i in range(M):
+                        P[i, j] = (P[i, j] - k[i] * pj) * inv
+            if is_vff:
+                uk = 0.0
+                for j in range(M):
+                    uk += u[j] * k[j]
+                lam = 1.0 - (1.0 - uk) * eps * eps / (sigma0 * N0)
+                lam = min(1.0, max(lam_min, lam))
+            if has_next:
+                u, un = un, u
+                Pu, Pun = Pun, Pu
+        return w, lam, cs_sq, cs_cnt, cd_sq
+
+    @_nb_jit
+    def _nb_rls_replay(P, w, xf, dhat, t0, t1, lam, M):
+        """Replay after a CUSUM alarm: plain RLS steps on [t0, t1) (as the Python replay loop; lam is not changed)."""
+        u = np.zeros(M); un = np.zeros(M); Pu = np.zeros(M); Pun = np.zeros(M); k = np.zeros(M)
+        if t1 > t0:
+            _nb_rls_build_u(u, xf, t0, M, -1, False, -1)
+            _nb_rls_pu_plain(P, u, Pu, M)
+        for t in range(t0, t1):
+            s = 0.0
+            for j in range(M):
+                s += u[j] * w[j]
+            eps = dhat[t] + s
+            uPu = 0.0
+            for j in range(M):
+                uPu += u[j] * Pu[j]
+            den = lam + uPu
+            for i in range(M):
+                k[i] = Pu[i] / den
+            for j in range(M):
+                w[j] = w[j] - k[j] * eps
+            inv = 1.0 / lam
+            has_next = t + 1 < t1
+            if has_next:
+                _nb_rls_build_u(un, xf, t + 1, M, -1, False, -1)
+                for i in range(M):
+                    Pun[i] = 0.0
+            for j in range(M):
+                pj = Pu[j]
+                if has_next:
+                    uj = un[j]
+                    for i in range(M):
+                        pv = (P[i, j] - k[i] * pj) * inv
+                        P[i, j] = pv
+                        Pun[i] += pv * uj
+                else:
+                    for i in range(M):
+                        P[i, j] = (P[i, j] - k[i] * pj) * inv
+            if has_next:
+                u, un = un, u
+                Pu, Pun = Pun, Pu
+        return w
 
 
 def fir_window(signal: np.ndarray, coeffs: np.ndarray, start: int, stop: int) -> np.ndarray:
@@ -701,7 +833,7 @@ def _ybar_reg(x, wlog, sh, H, K, Lx=0):
 
 
 class _CtrlReg:
-    """Controller-based nuisance regressors (sid_xreg='ctrl').
+    """Controller-based nuisance regressors (sid_xreg='ctrl', Prop. 17 of THEORY_EPCG.md).
     With w* the current controller (LS fit of d_hat on M lags of x_f = S_hat x), w_bar the mean applied controller of
     the check window and w_bar_h that of half h:
         z = S_hat * w* * x                 (absorbs d + Delta_0 y_bar: the LTI part of d_hat, near-optimal M-tap fit)
@@ -1602,22 +1734,33 @@ def _sw_hop(S, params, b, xf_hist, Xf, err, den, M, N, H):
             S['log'].append([b, 'M', 'calibrated', S['zthr']])
 
 
-def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
-        change_at: float | None = None) -> dict:
-    method = _naming.method_key(method)          # former keys 'E-PCG-F' / 'E-PCG' (before v1.2.0) are accepted
-    N = int(cfg['fft_length']); H = int(cfg['hop_length']); M = int(cfg['controller_length'])
+def lab_reference(source, path):
+    """Apply a causal reference IR, retaining the exact unit-impulse identity."""
+    if path[0] == 1. and not np.any(path[1:]):
+        return source.copy()
+    return np.convolve(source, path, mode='full')[:len(source)]
+
+
+def prepare_signals(cfg, seed, eval_seconds):
     fs = int(cfg['sample_rate'])
     x, d, v, p, s, eval_samples = _make_signals(cfg, seed, 1, eval_seconds)
     shat = s.copy()                      # S_hat = S in the screening study
     n = len(x)
     xf = np.convolve(x, shat, mode='full')[:n]
     p2_ism = None; s2_ism = None; traj_p = None; traj_s = None
+    _extra = {}
     src_sig = x                                      # noise-source signal (= reference unless ref_dist is set)
-    if cfg.get('plant') == 'ism' or cfg.get('path_source', 'ism') == 'meshrir':
-        _extra = {}
-        if cfg.get('path_source', 'ism') == 'meshrir':
+    lab = cfg.get('path_source') == 'lab'
+    if lab or cfg.get('plant') == 'ism' or cfg.get('path_source', 'ism') == 'meshrir':
+        if lab:
+            from lab_paths import lab_paths
+            r, p, s, r2, p2_ism = lab_paths(cfg, _extra)
+        elif cfg.get('path_source', 'ism') == 'meshrir':
             from measured_paths import meshrir_paths
             p, s, p2_ism, s2_ism = meshrir_paths(cfg, seed, _extra)
+        elif cfg.get('path_source') == 'meshrir_move':
+            from measured_move import simulator_paths
+            p, s, p2_ism, s2_ism = simulator_paths(cfg, seed, _extra)
         else:
             p, s, p2_ism, s2_ism = ism_paths(cfg, seed, _extra)
         if cfg.get('noise_type'):
@@ -1634,7 +1777,16 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             elif nt == 'white':
                 x = _gr.standard_normal(n)
             x = x / np.std(x[:eval_samples]); src_sig = x
-        if cfg.get('ref_dist'):
+        if lab:
+            xr = lab_reference(src_sig, r)
+            # For a stationary take, the first second is the same reference window.
+            rms = np.sqrt(np.mean(xr[:fs] ** 2))
+            if not np.isfinite(rms) or rms <= 0:
+                raise ValueError('invalid pre-change laboratory reference power')
+            gain = 1. / rms
+            x = xr * gain
+            _extra['lab'].update(reference_gain=gain, reference_path_after=r2)
+        elif cfg.get('ref_dist'):
             # measured reference = source * h_ref + reference-microphone noise (ref_snr_db)
             xr = np.convolve(src_sig, _extra['h_ref'])[:n]
             xr = xr + np.random.default_rng(seed + 991).standard_normal(n) * np.std(xr) * 10 ** (-float(cfg.get('ref_snr_db', 30.0)) / 20)
@@ -1669,6 +1821,10 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
         v_eval = secondary_noise_for_snr(d[:eval_samples], cfg.get('secondary_noise_snr_db'), rng_v)
         pv = float(np.mean(d[:eval_samples] ** 2)) / 10 ** (float(cfg['secondary_noise_snr_db']) / 10)
         v = np.concatenate([v_eval, rng_v.standard_normal(n - eval_samples) * np.sqrt(pv)])
+    if cfg.get('r16b_shat_epsilon', 0.0) != 0.0:
+        from revision16b_methods import secondary_model
+        shat = secondary_model(s, seed, cfg['r16b_shat_epsilon'])
+        xf = np.convolve(x, shat, mode='full')[:n]
     if cfg.get('shat_nmse_db') is not None or cfg.get('shat_delay_err', 0):
         # Secondary-path model error: S_hat = S + delta with NMSE
         # ||delta||^2/||S||^2 = 10^(nmse_db/10); delta has the same exponential
@@ -1685,6 +1841,16 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
         if dl:
             shat = np.concatenate([np.zeros(dl), shat])[:len(s)] if dl > 0 else np.concatenate([shat[-dl:], np.zeros(-dl)])
         xf = np.convolve(x, shat, mode='full')[:n]
+    return x, d, v, p, s, shat, xf, src_sig, p2_ism, s2_ism, traj_p, traj_s, eval_samples, _extra
+
+
+def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
+        change_at: float | None = None, *, oracle_input_audit: dict | None = None) -> dict:
+    N = int(cfg['fft_length']); H = int(cfg['hop_length']); M = int(cfg['controller_length'])
+    fs = int(cfg['sample_rate'])
+    (x, d, v, p, s, shat, xf, src_sig, p2_ism, s2_ism,
+     traj_p, traj_s, eval_samples, _extra) = prepare_signals(cfg, seed, eval_seconds)
+    n = len(x)
     if method == 'known':
         w_known, *_ = wiener_solution(s, p, M, pole=float(cfg.get('ar_pole', 0.95)))
     ctype = cfg.get('change_type', 'primary')
@@ -1720,6 +1886,11 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             dlt = prng3.standard_normal(len(p)) * env
             p2 = p + dlt * np.linalg.norm(p) * 10 ** (float(cfg['partial_rel_db']) / 20) / np.linalg.norm(dlt)
         d2 = np.convolve(src_sig, p2, mode='full')[:n]
+        if cfg.get('path_source') == 'lab':
+            lab = _extra['lab']
+            x2 = lab_reference(src_sig, lab['reference_path_after']) * lab['reference_gain']
+            x = np.concatenate([x[:c], x2[c:]])
+            xf = np.convolve(x, shat, mode='full')[:n]
         if method == 'known':
             w_known2, *_ = wiener_solution(s if s2_ism is None else s2_ism, p2, M, pole=float(cfg.get('ar_pole', 0.95)))
             switch_hop = c // H + 1   # first hop after the change has been observed
@@ -1730,12 +1901,36 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
         else:
             d = np.concatenate([d[:c], d2[c:]])
         if traj_p is not None:
-            # continuous movement: piecewise-constant primary path per hop over move_seconds after c
-            msamp = max(int(float(cfg.get('move_seconds', 0.5)) * fs), 1); Kt = len(traj_p)
-            for hs in range((c // H) * H, n, H):
-                k_ = int(np.clip(round((max(hs, c) - c) / msamp * (Kt - 1)), 0, Kt - 1))
-                he = min(hs + H, n); a_ = max(hs, c)
-                d[a_:he] = fir_window(src_sig, traj_p[k_], hs, he)[a_ - hs:]
+            if cfg.get('path_source') == 'meshrir_move' and cfg.get('meshrir_move') == 'MM-stair':
+                for j, path in enumerate(traj_p[1:]):
+                    boundary = c + int(round(j * 0.1 * fs))
+                    dj = np.convolve(src_sig, path, mode='full')[:n]
+                    d[boundary:] = dj[boundary:]
+            else:
+                # continuous movement: piecewise-constant primary path per hop over move_seconds after c
+                msamp = max(int(float(cfg.get('move_seconds', 0.5)) * fs), 1); Kt = len(traj_p)
+                for hs in range((c // H) * H, n, H):
+                    k_ = int(np.clip(round((max(hs, c) - c) / msamp * (Kt - 1)), 0, Kt - 1))
+                    he = min(hs + H, n); a_ = max(hs, c)
+                    d[a_:he] = fir_window(src_sig, traj_p[k_], hs, he)[a_ - hs:]
+    calibration = params.get('r16c_calibration')
+    calibrated_xf = calibrated_noise = None
+    if calibration is not None:
+        required = {'xf_power', 'noise_variance'} if method == 'R-VFF' else {'xf_power'}
+        if method not in ('R-RLS', 'R-VFF', 'R-SFTF') or set(calibration) != required:
+            raise ValueError('invalid Rule 16c method or calibration fields')
+        if any(not np.isfinite(value) or value <= 0 for value in calibration.values()):
+            raise ValueError('Rule 16c calibration requires positive finite values')
+        calibrated_xf = float(calibration['xf_power'])
+        if method == 'R-VFF':
+            calibrated_noise = float(calibration['noise_variance'])
+    if oracle_input_audit is not None:
+        oracle_input_audit['xf_power'] = float(np.mean(xf[:eval_samples] ** 2))
+        if method == 'R-VFF':
+            oracle_input_audit['noise_variance'] = float(np.mean(d[:eval_samples] ** 2)) / 10 ** (float(cfg['secondary_noise_snr_db']) / 10)
+    def rls_xf_power():
+        return float(np.mean(xf[:eval_samples] ** 2)) if calibrated_xf is None else calibrated_xf
+
     # RLS state (R) and accumulated Toeplitz statistics (A-TPCG)
     Prls = None
     rls_pw = [None]        # (2026-10-31, review N8) R-RLS 'det_prewindow': start of the prewindowed regressor
@@ -1800,7 +1995,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
     r_acc = np.zeros(M); p_acc = np.zeros(M)
 
     gls_oracle_acf = None
-    if method == 'PCG-WLS' and params.get('gls') == 'oracle':
+    if method == 'E-PCG' and params.get('gls') == 'oracle':
         # true noise autocorrelation n = d + x_f * w* + v over the run (oracle check only)
         w_opt, *_ = wiener_solution(s, p, M, pole=float(cfg.get('ar_pole', 0.95)))
         nn = (d + np.convolve(xf, w_opt)[:n] + v)[:eval_samples]
@@ -1843,6 +2038,10 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
         assert not set(params) & {'det_events', 'det_delta', 'det_prewindow', 'det_preroll', 'det_replay',
                                   'det_reset_w'}, 'RLS + CUSUM supports only the selected RLS + det restart'
         _cusum = CUSUM(float(params['cusum_h']), int(params['cusum_k']), H)
+    _drow = None
+    if params.get('r16b_d'):
+        from revision16b_methods import DetectorRow
+        _drow = DetectorRow(params, M, H)
     _wlog = []
     _rlog = []                                       # G4: predicted per-sample excess of the robust ridge (log_ridge)
     _dual = []                                       # Theorem C bookkeeping (log_ridge)
@@ -1900,7 +2099,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                         if params.get('hybrid'):             # (2026-10-31) exact covariance RLS first, then FTF
                             Th = int(params['hybrid'])
                             hyb[0] = {'t1': _tau + Th, 'P': np.eye(M) / (float(params['delta'])
-                                      * float(np.mean(xf[:eval_samples] ** 2)) * M)}
+                                      * rls_xf_power() * M)}
                         if params.get('det_reset_w'):
                             w = np.zeros(M)
                     elif _cond and not _cond_restart(params, _cond_hp, _cond_log, b, stop, _tau,
@@ -1932,10 +2131,17 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                         if params.get('det_reset_w'):
                             w = np.zeros(M)
                     reset_hops.append(b)
+        if _drow is not None:
+            _drow.observe(b, stop, e[start:stop], params.get('det_events', []))
+            if _drow.kind == 3 and _drow.alarm and P is not None:
+                P = np.full(len(Xf), float(params['P0']))
         if method == 'known':
             w = w_known
             if change_at is not None and b + 1 >= switch_hop:
                 w = w_known2
+        elif method == 'fixed_binwise' and _drow is not None:
+            w = _drow.update(w, b, xf, xf_hist, dhat, e[start:stop], start, stop, power.denominator('binwise', b), fd_block_gradient, fir_window)
+
         elif method == 'fixed_binwise':
             # (2026-11-07, Revision 11-B) 'mod': modified FBLMS gradient (constraint before normalization); default off
             g = (fd_block_gradient_mod if params.get('mod') else fd_block_gradient)(
@@ -1997,7 +2203,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             w = w - params['mu'] * g
 
         elif method == 'spec_binwise':
-            # FD-FxNLMS with the same movement spec as PCG-WLS (Prop. 10 + Prop. 12) as a per-bin leakage:
+            # FD-FxNLMS with the same movement spec as E-PCG (Prop. 10 + Prop. 12) as a per-bin leakage:
             # eps_k = kappa sqrt(1 - sinc(w_k dx/c)), leak_k = max(0, eps_k/gamma - 1) (normalized-gradient units)
             if b == 0:
                 if params.get('bound'):
@@ -2150,12 +2356,13 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                 w_avg[:] = w_raw; n_avg[0] = 0
                 w = w_raw.copy()
 
-        elif method == 'PCG-WLS-F':
-            # production implementation (src/ffanc_norm/pcg_wls.py): incremental FFT
-            # statistics, FD score detector; params map onto PcgWlsConfig fields
+        elif method == 'E-PCG-F':
+            # production implementation (src/ffanc_norm/epcg.py): incremental FFT
+            # statistics, FD score detector; params map onto EPCGConfig fields
             if b == 0:
-                from ffanc_norm.pcg_wls import PcgWls as _PCGWLS, PcgWlsConfig as _EC
+                from ffanc_norm.epcg import EPCG as _EPCG, EPCGConfig as _EC
                 _prm = dict(params)
+                _oracle_event = _prm.pop('oracle_event', None)
                 if _prm.pop('robust_kappa', None) is not None:
                     # Prop. 10: bound on -Re(Delta_k / S_hat_k): eps_k = kappa sigma_Delta / (sqrt(2) |S_hat_k|),
                     # sigma_Delta = ||delta|| from the stated S_hat NMSE spec (per-bin std of a white error)
@@ -2305,15 +2512,15 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                     _sid['prior_log'].append((int(_p0), int(_Lgp), float(_deff), int(_Tev), float(_s2p)))
                     return sid_cost_prior_build(_hi - _lo, _Lgp, 0 if _fam is None else len(_fam), _mdl)
                 _sid['prior'] = None; _sid['Tev'] = None; _sid['prior_log'] = []
-                # multi-window aggregation, PCG-WLS (multi-window) (flag mem_bank = list of window lengths in hops; off by default)
+                # memory aggregation (new flag mem_bank = list of window lengths in hops; off by default)
                 _mb = _prm.pop('mem_bank', None); _mbs = float(_prm.pop('mem_share', 0.02)); _mbe = float(_prm.pop('mem_eta', 1.0)); _mbc = (lambda z: z if isinstance(z, (list, tuple, set)) else bool(z))(_prm.pop('mem_cheap', False))
                 if _mb:
-                    from ffanc_norm.pcg_wls_mw import PcgWlsMultiWindow as _MW
+                    from ffanc_norm.epcg_bank import EPCGBank as _BANK
                     _mbp = _prm.pop('mem_primary', None)     # (v6.1) window (hops) of the detecting member; None = longest
                     _mbl = _prm.pop('mem_long_sched', None)  # (2026-10-24, cost) (every, k) of the longer members
-                    _mk = lambda **kw: _MW(_EC(M=M, H=H, **kw), _mb, _mbe, _mbs, cheap=_mbc, primary=_mbp, long_sched=_mbl)
+                    _mk = lambda **kw: _BANK(_EC(M=M, H=H, **kw), _mb, _mbe, _mbs, cheap=_mbc, primary=_mbp, long_sched=_mbl)
                 else:
-                    _mk = lambda **kw: _PCGWLS(_EC(M=M, H=H, **kw))
+                    _mk = lambda **kw: _EPCG(_EC(M=M, H=H, **kw))
                 _ep = _mk(**_prm)
             _f0 = _ep.fft.flops(); _extra_fl = 0.0
             if b == 0 and _sid.get('on') and _sid.get('cons') is not None:
@@ -2372,6 +2579,8 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                 _ep.cfg.det_risk_eps = _sid['_dr_eps']; _ep.cfg.det_risk_rho = _sid['_dr_rho']; _ep.cfg.det_risk_T = int(_Tl)
                 _ep.cfg.det_risk_Trem = int(max(_Trem, 0)); _ep.cfg.det_risk_hold0 = _pend
                 _ep.cfg.det_risk_hz = int(round(1.0 / _mbs)) if _mbs > 0 else 50   # horizon 1/a (memory share a)
+            if b == 0 and _oracle_event is not None:
+                _ep.oracle_event = _oracle_event
             w = _ep.update(xf[start:stop], dhat[start:stop]).copy()
             if _sid.get('thA') and _ep.resets:
                 _tau = int((_ep.locs[0] if _ep.locs else _ep.resets[0])) if not _sid.get('thA_tau') else _sid['thA_tau']
@@ -2801,8 +3010,8 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             score_hist[:] = _ep.scores; reset_hops[:] = [s // H - 1 for s in _ep.resets]
             loc_hist[:] = _ep.locs; n_resets[0] = len(_ep.resets); rl_hist[:] = [s_ // H - 1 for s_ in _ep.rollbacks]
 
-        elif method == 'PCG-WLS':
-            # Exact-covariance FD-PCG (prototype of PCG-WLS).  Window [t0, stop) with t0 = max(restart,
+        elif method == 'E-PCG':
+            # Exact-covariance FD-PCG.  Window [t0, stop) with t0 = max(restart,
             # stop - L*H).  X^T X = T(r) + Z(t0)^T Z(t0) - Z(stop)^T Z(stop):
             # Toeplitz part by a 2M-point circulant FFT, edge parts from M-1
             # samples at each boundary.  Preconditioner: circulant (bin PSD).
@@ -2847,7 +3056,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                 if start <= gc < stop:
                     restart[0] = gc; reset_hops.append(b)
             t0 = max(restart[0], stop - L * H)
-            # Feasible GLS: prewhiten x_f and d_hat with
+            # Feasible GLS (THEORY_EPCG.md, Theorem 1'): prewhiten x_f and d_hat with
             # the same AR(p) whitening filter A of the noise n = u + v. Any fixed
             # filter keeps the estimator unbiased (A d_hat = -(A x_f) * w + A n);
             # a correct A makes it the GLS / minimum-variance estimator.
@@ -2977,7 +3186,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             rl_hist.append([(b - hp['start'], float(p_)) for p_, hp in zip(pw, hyps)][:3])
 
         elif method == 'I-LS':
-            # Indirect estimation, exact prototype:
+            # Indirect estimation (THEORY_EPCG.md Theorem 3), exact prototype:
             # (1) p_hat = ridge LS of d_hat on the raw reference (M_p taps);
             # (2) w = noise-free LS design on the same window.
             L = int(params['L']); Mp = int(params['Mp'])
@@ -3037,7 +3246,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             def solve(t_a, t_b, alpha, eta_rel):
                 Xa = conv_matrix(xf, t_a, t_b, M); Ga = Xa.T @ Xa; ba = Xa.T @ dhat[t_a:t_b]
                 gs = max(float(np.trace(Ga)) / M, 1e-30)
-                if alpha is None:   # ridge LS (relative ridge 1e-3), PCG-WLS equivalent
+                if alpha is None:   # ridge LS (relative ridge 1e-3), E-PCG equivalent
                     return np.linalg.solve(Ga + 1e-3 * gs * np.eye(M), -ba)
                 K = alpha ** np.maximum(idx[:, None], idx[None, :])
                 eta = eta_rel / gs
@@ -3144,10 +3353,11 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             lam = float(params.get('lam', 1.0))
             if Prls is None:
                 _dl = float(params.get('det_delta', params['delta'])) if _det_reset_pending else float(params['delta'])
-                Prls = np.eye(M) / (_dl * float(np.mean(xf[:eval_samples] ** 2)) * M)
+                Prls = np.eye(M) / (_dl * rls_xf_power() * M)
             _fast = bool(os.environ.get('RLS_FAST'))      # (2026-10-24) same recursion, in-place rank-1 BLAS update
             if _fast:
                 from scipy.linalg.blas import dger as _dger
+                from scipy.linalg.blas import dscal as _dscal   # (2026-11-24) in place, bit-identical to *=
                 Prls = np.asfortranarray(Prls)
             _cusum_sq = 0.0
             _cusum_count = 0
@@ -3155,7 +3365,22 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             # CUSUM alarm at this hop restarts from the same state (not from w already updated on [start, stop))
             _w_hop0 = w.copy() if _cusum is not None else None
             _cond_sq = 0.0
-            for t in range(_rls_from, stop):
+            _vff_s0 = None
+            _nb_on = bool(os.environ.get('RLS_NUMBA')) and _nb_jit is not None   # (numba) opt-in, see module top
+            if _nb_on and _rls_from < stop:                 # same per-sample recursion as the loop below, in numba
+                if method == 'R-VFF':
+                    _vff_s0 = calibrated_noise if calibrated_noise is not None else (
+                        float(np.mean(d[:eval_samples] ** 2)) / 10 ** (float(cfg['secondary_noise_snr_db']) / 10))
+                Prls = np.asfortranarray(Prls)
+                w, lam, _cusum_sq, _cusum_count, _cond_sq = _nb_rls_main(
+                    Prls, w.copy(), xf, dhat, int(_rls_from), int(stop), float(lam), int(jp_from[0]),
+                    -1 if rls_pw[0] is None else int(rls_pw[0]), int(start), bool(_grow),
+                    -1 if _grow0[0] is None else int(_grow0[0]), int(M), _cusum is not None, bool(_cond),
+                    method == 'R-VFF', float(_vff_s0) if method == 'R-VFF' else 0.0,
+                    float(params['N0']) if method == 'R-VFF' else 1.0,
+                    float(params.get('lam_min', 0.95)) if method == 'R-VFF' else 0.0)
+                _cusum_count = int(_cusum_count)
+            for t in (range(_rls_from, stop) if not _nb_on else ()):
                 u = np.zeros(M)
                 m = min(M, t + 1)
                 if rls_pw[0] is not None:                   # (review N8) prewindowed restart: x_f = 0 before tau
@@ -3174,11 +3399,14 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                 if t >= jp_from[0]:
                     w = w - k * eps
                 if _fast:
-                    Prls = _dger(-1.0, k, Pu, a=Prls, overwrite_a=1); Prls *= (1.0 / lam)
+                    Prls = _dger(-1.0, k, Pu, a=Prls, overwrite_a=1); _dscal(1.0 / lam, Prls.reshape(-1, order='F'))
                 else:
                     Prls = (Prls - np.outer(k, Pu)) / lam
                 if method == 'R-VFF':
-                    sigma0 = float(np.mean(d[:eval_samples] ** 2)) / 10 ** (float(cfg['secondary_noise_snr_db']) / 10)
+                    if _vff_s0 is None:                     # (2026-11-24) constant: computed once (same expression)
+                        _vff_s0 = calibrated_noise if calibrated_noise is not None else (
+                            float(np.mean(d[:eval_samples] ** 2)) / 10 ** (float(cfg['secondary_noise_snr_db']) / 10))
+                    sigma0 = _vff_s0
                     lam = 1.0 - (1.0 - float(u @ k)) * eps * eps / (sigma0 * float(params['N0']))
                     lam = min(1.0, max(float(params.get('lam_min', 0.95)), lam))
 
@@ -3189,9 +3417,11 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                 if _tau is not None:
                     reset_hops.append(b); loc_hist.append(_tau)
                     n_resets[0] += 1
-                    Prls = np.asfortranarray(np.eye(M) / (float(params['delta']) * float(np.mean(xf[:eval_samples] ** 2)) * M))
+                    Prls = np.asfortranarray(np.eye(M) / (float(params['delta']) * rls_xf_power() * M))
                     w = _w_hop0
-                    for t in range(_tau, stop):
+                    if _nb_on:                              # (numba) same replay steps as the loop below
+                        w = _nb_rls_replay(Prls, w.copy(), xf, dhat, int(_tau), int(stop), float(lam), int(M))
+                    for t in (range(_tau, stop) if not _nb_on else ()):
                         u = np.zeros(M)
                         m = min(M, t + 1)
                         u[:m] = xf[t - m + 1:t + 1][::-1]
@@ -3200,7 +3430,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                         k = Pu / (lam + u @ Pu)
                         w = w - k * eps
                         if _fast:
-                            Prls = _dger(-1.0, k, Pu, a=Prls, overwrite_a=1); Prls *= (1.0 / lam)
+                            Prls = _dger(-1.0, k, Pu, a=Prls, overwrite_a=1); _dscal(1.0 / lam, Prls.reshape(-1, order='F'))
                         else:
                             Prls = (Prls - np.outer(k, Pu)) / lam
 
@@ -3216,11 +3446,11 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
             lam = float(params.get('lam', 1.0))
             assert 'det_delta' not in params, "R-SFTF: 'det_delta' not supported"
             if sftf is None:
-                E0 = float(params['delta']) * float(np.mean(xf[:eval_samples] ** 2)) * M
+                E0 = float(params['delta']) * rls_xf_power() * M
                 sftf = {'a': np.zeros(M), 'b': np.zeros(M), 'k': np.zeros(M), 'g': 1.0, 'al': E0,
                         'be': E0 * lam ** (-M), 't0': _rls_from, 'ub': np.zeros(M + 1)}
             if cov[0] == 'pending':
-                cov[0] = _cftf_init(xf, _rls_from, M, lam, float(params['delta']) * float(np.mean(xf[:eval_samples] ** 2)) * M,
+                cov[0] = _cftf_init(xf, _rls_from, M, lam, float(params['delta']) * rls_xf_power() * M,
                                     w if not params.get('det_reset_w') else np.zeros(M))
             if cov[0] is not None:
                 w = _cftf_run(cov[0], xf, dhat, w, _rls_from, stop, lam, M)
@@ -3240,7 +3470,7 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
                     _rls_from = stop                                   # whole hop handled by the exact RLS
                 else:
                     t1 = Hs['t1']; hyb[0] = None
-                    E0 = float(params['delta']) * float(np.mean(xf[:eval_samples] ** 2)) * M
+                    E0 = float(params['delta']) * rls_xf_power() * M
                     sftf = {'a': np.zeros(M), 'b': np.zeros(M), 'k': np.zeros(M), 'g': 1.0, 'al': E0,
                             'be': E0 * lam ** (-M), 't0': t1 - int(params['hybrid']), 'ub': np.zeros(M + 1)}
                     jp_from[0] = t1; _rls_from = t1 - int(params['hybrid'])
@@ -3369,11 +3599,12 @@ def run(cfg: dict, seed: int, method: str, params: dict, eval_seconds: float,
         stable, failure = False, failure or 'aborted'
     extra = {'xf': xf[:eval_samples], 'dhat': dhat[:eval_samples], 'e': e[:eval_samples], 'w_final': w, 's': s, 'shat': shat, 'x': x[:eval_samples],
              'y': y[:eval_samples], 's2': s2_ism} if RETURN_SIGNALS else {}
-    if cfg.get('path_source', 'ism') == 'meshrir':
+    if cfg.get('path_source', 'ism') in ('meshrir', 'meshrir_move'):
         extra['path_provenance'] = _extra['meshrir']
     return {**extra, 'seed': seed, 'stable': stable, 'failure': failure, 'n_resets': n_resets[0], 'events_total': (_ev_total[0] if _ev_total[0] else len(reset_hops)), 'eb_hist': eb_hist, 'score_hist': score_hist,
             'log_evidence': log_evidence[0], 'rl_hist': rl_hist, 'reset_hops': reset_hops, 'loc_hist': loc_hist, 'flop_hist': flop_hist, 'sid_log': _sid['log'], 'ridge_excess': _rlog, 'dual_log': _dual, 'seq_log': _sid.get('seq_log', []), 'thA_log': _sid.get('thA_log', []), 'post_log': _sid.get('post_log', []), 'adapt_log': _sid.get('adapt_log', []), 'prior_log': _sid.get('prior_log', []), 'sub_log': _sid.get('sub_log', []), 's2pre_log': _sid.get('s2pre_log', []), 'cons_log': ((_sid.get('cons') or {}).get('log', [])), 'risk_log': ((_ep.members[_ep.ip] if hasattr(_ep, 'members') else _ep).risk_log if method == 'E-PCG-F' and _ep is not None and hasattr(_ep.members[_ep.ip] if hasattr(_ep, 'members') else _ep, 'risk_log') else []), 'mem_pi': (np.mean(_ep.pi_hist, 0).tolist() if method == 'E-PCG-F' and hasattr(_ep, 'pi_hist') and _ep.pi_hist else None), 'geom': (_extra.get('geom') if cfg.get('plant') == 'ism' else None),
             'total_power': total_power, 'uncontrolled_power': uncontrolled_power,
+            **({'r16b_d_log': _drow.log} if _drow is not None else {}),
             **({'cond_log': _cond_log} if _cond else {}),
             **({'sw_log': _sw['log'], 'sw_modes': _sw['modes']} if _sw is not None else {})}
 
@@ -3412,7 +3643,7 @@ GRIDS = {
     'A-TPCGr': {'k': [8], 'gamma': [1.0, 0.995, 0.99], 'ridge': [1e-3], 'kappa': [2.0, 4.0], 'exact_hops': [4, 8]},
     'K-LS': {'alpha': [0.8, 0.85, 0.9, 0.95], 'eta': [1e3, 1e4, 1e5, 1e6], 'L': [32]},
     'K-EB': {'alphas': [(0.7, 0.8, 0.85, 0.9, 0.93, 0.96, 0.98, 0.99)], 'etas': [(0.1, 1.0, 10.0, 100.0, 1e3, 1e4, 1e5, 1e6, 1e7)], 'L': [32]},
-    'PCG-WLS': {'k': [8], 'L': [32], 'ridge': [1e-3]},
+    'E-PCG': {'k': [8], 'L': [32], 'ridge': [1e-3]},
     'C-FDKF': {'P0': [1e-3, 1e-2, 1e-1, 1.0, 10.0, 100.0], 'gain_scale': [1.0, 2.0, 4.0, 8.0], 'A': [0.998]},
 }
 
@@ -3459,7 +3690,7 @@ def main():
                           'selection': 'grid search on train seeds, ensemble cumulative dB, all train seeds stable',
                           'change_at_s': args.change_at},
            'methods': {}}
-    for method in [_naming.method_key(m) for m in args.methods.split(',')]:
+    for method in args.methods.split(','):
         t0 = time.time()
         rows = []
         for params in grid(method):

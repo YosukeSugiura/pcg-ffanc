@@ -1,0 +1,2984 @@
+{
+  "rule_sha256": "655c479a7fcbc1935b65be85e2cb2ab6d6e7a8fe1ba7fd2eb04a867a2f2c5047",
+  "gammas": [
+    0.01,
+    0.03
+  ],
+  "selection_sha256": [
+    "4a64778dd693836d013fa23dbc20a4b1c918a2a5092e904e0ad9bdd577fa0e63",
+    "bf679e1437c6f6cd0e1e3497b87ce60656678e7bb230395178aa4c6def1d38e3"
+  ],
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039
+  ],
+  "runs": 920,
+  "methods": {
+    "proposed": {
+      "A1": -14.636260878887501,
+      "flops_mean": 2329305.407047798,
+      "flops_max": 25428301.0,
+      "failures": 0,
+      "Tr_common": {
+        "conditions": 17,
+        "runs": 680,
+        "median_of_cell_medians": 0.08,
+        "unrecovered": 7,
+        "pooled_quartiles": [
+          0.064,
+          0.08,
+          0.112
+        ],
+        "pooled_iqr": 0.048,
+        "cells": {
+          "E-A / A / ar1 / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.048,
+              0.112,
+              0.20400000000000001
+            ]
+          },
+          "E-A / A / ar1 / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.088,
+              0.196
+            ]
+          },
+          "E-A / A / ar1 / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.048,
+              0.088,
+              0.148
+            ]
+          },
+          "E-A / A / ar1 / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.128
+            ]
+          },
+          "E-A / A / ar1 / S7 rd abrupt": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.08,
+              0.136,
+              1.3679999999999999
+            ]
+          },
+          "E-A / A / harmonic / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.112
+            ]
+          },
+          "E-A / A / harmonic / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.112
+            ]
+          },
+          "E-A / A / harmonic / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.096
+            ]
+          },
+          "E-A / A / harmonic / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.08
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.048,
+              0.132
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.148
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.192
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.112
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.08
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.08,
+              0.08
+            ]
+          }
+        }
+      }
+    },
+    "abl_anchor_ridge": {
+      "A1": -14.538185917876712,
+      "flops_mean": 1365806.770167921,
+      "flops_max": 19596252.0,
+      "failures": 0,
+      "Tr_common": {
+        "conditions": 17,
+        "runs": 680,
+        "median_of_cell_medians": 0.112,
+        "unrecovered": 7,
+        "pooled_quartiles": [
+          0.08,
+          0.112,
+          0.208
+        ],
+        "pooled_iqr": 0.128,
+        "cells": {
+          "E-A / A / ar1 / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.10400000000000001,
+              0.2,
+              0.292
+            ]
+          },
+          "E-A / A / ar1 / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.13599999999999998,
+              0.208,
+              0.28
+            ]
+          },
+          "E-A / A / ar1 / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.16799999999999998,
+              0.256
+            ]
+          },
+          "E-A / A / ar1 / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.192,
+              0.256
+            ]
+          },
+          "E-A / A / ar1 / S7 rd abrupt": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.108,
+              0.288,
+              1.3679999999999999
+            ]
+          },
+          "E-A / A / harmonic / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.112,
+              0.144
+            ]
+          },
+          "E-A / A / harmonic / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.112,
+              0.164
+            ]
+          },
+          "E-A / A / harmonic / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.116
+            ]
+          },
+          "E-A / A / harmonic / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.10400000000000001
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.112
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.08,
+              0.252
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.176,
+              0.24
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.176,
+              0.288
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.128
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          }
+        }
+      },
+      "flops_ratio_to_proposal": {
+        "flops_mean": 0.5863579614916055,
+        "flops_max": 0.770647319299862
+      }
+    },
+    "abl_anchor_ridge_full": {
+      "A1": -13.82642183329499,
+      "flops_mean": 1353386.710817308,
+      "flops_max": 19630556.0,
+      "failures": 0,
+      "Tr_common": {
+        "conditions": 17,
+        "runs": 680,
+        "median_of_cell_medians": 0.16,
+        "unrecovered": 7,
+        "pooled_quartiles": [
+          0.112,
+          0.16,
+          0.24
+        ],
+        "pooled_iqr": 0.128,
+        "cells": {
+          "E-A / A / ar1 / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.16,
+              0.24,
+              0.336
+            ]
+          },
+          "E-A / A / ar1 / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.172,
+              0.216,
+              0.292
+            ]
+          },
+          "E-A / A / ar1 / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.172,
+              0.24,
+              0.324
+            ]
+          },
+          "E-A / A / ar1 / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.156,
+              0.208,
+              0.264
+            ]
+          },
+          "E-A / A / ar1 / S7 rd abrupt": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.188,
+              0.352,
+              1.3679999999999999
+            ]
+          },
+          "E-A / A / harmonic / R1 rig 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.196
+            ]
+          },
+          "E-A / A / harmonic / R2 rig 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.144,
+              0.176,
+              0.256
+            ]
+          },
+          "E-A / A / harmonic / S1 src 10cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.176
+            ]
+          },
+          "E-A / A / harmonic / S2 src 30cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.128,
+              0.144,
+              0.192
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.12
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.16,
+              0.296
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.16,
+              0.208,
+              0.292
+            ]
+          },
+          "E-SW / A / ar1 / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.144,
+              0.184,
+              0.288
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 02cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 05cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.128,
+              0.16
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 20cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.18
+            ]
+          },
+          "E-SW / A / harmonic / E-SW 60cm": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.128,
+              0.144,
+              0.192
+            ]
+          }
+        }
+      },
+      "flops_ratio_to_proposal": {
+        "flops_mean": 0.5810258743754061,
+        "flops_max": 0.7719963673546258
+      }
+    }
+  },
+  "contrasts": {
+    "abl_anchor_ridge": {
+      "A1": {
+        "n": 23,
+        "hl_median": -0.3506843595899243,
+        "ci_below_zero": 19,
+        "ci_above_zero": 0
+      },
+      "A2": {
+        "n": 23,
+        "hl_median": -0.018330116605909552,
+        "ci_below_zero": 19,
+        "ci_above_zero": 0
+      }
+    },
+    "abl_anchor_ridge_full": {
+      "A1": {
+        "n": 23,
+        "hl_median": -1.1798218263845275,
+        "ci_below_zero": 19,
+        "ci_above_zero": 0
+      },
+      "A2": {
+        "n": 23,
+        "hl_median": -0.02470291775711786,
+        "ci_below_zero": 19,
+        "ci_above_zero": 0
+      }
+    }
+  },
+  "Tr_common_RLS_det": {
+    "conditions": 17,
+    "runs": 680,
+    "median_of_cell_medians": 0.16,
+    "unrecovered": 6,
+    "pooled_quartiles": [
+      0.112,
+      0.16,
+      0.208
+    ],
+    "pooled_iqr": 0.09599999999999999,
+    "cells": {
+      "E-A / A / ar1 / R1 rig 10cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.16,
+          0.208,
+          0.324
+        ]
+      },
+      "E-A / A / ar1 / R2 rig 30cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.16,
+          0.208,
+          0.304
+        ]
+      },
+      "E-A / A / ar1 / S1 src 10cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.16,
+          0.208,
+          0.308
+        ]
+      },
+      "E-A / A / ar1 / S2 src 30cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.16,
+          0.2,
+          0.24
+        ]
+      },
+      "E-A / A / ar1 / S7 rd abrupt": {
+        "n": 40,
+        "unrecovered": 6,
+        "quartiles": [
+          0.13999999999999999,
+          0.24,
+          1.284
+        ]
+      },
+      "E-A / A / harmonic / R1 rig 10cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.124,
+          0.144,
+          0.176
+        ]
+      },
+      "E-A / A / harmonic / R2 rig 30cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.144,
+          0.16,
+          0.176
+        ]
+      },
+      "E-A / A / harmonic / S1 src 10cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.112,
+          0.144,
+          0.16
+        ]
+      },
+      "E-A / A / harmonic / S2 src 30cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.112,
+          0.128,
+          0.148
+        ]
+      },
+      "E-SW / A / ar1 / E-SW 02cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      "E-SW / A / ar1 / E-SW 05cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.0,
+          0.16799999999999998,
+          0.296
+        ]
+      },
+      "E-SW / A / ar1 / E-SW 20cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.16,
+          0.208,
+          0.28
+        ]
+      },
+      "E-SW / A / ar1 / E-SW 60cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.128,
+          0.176,
+          0.244
+        ]
+      },
+      "E-SW / A / harmonic / E-SW 02cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.0,
+          0.0,
+          0.08
+        ]
+      },
+      "E-SW / A / harmonic / E-SW 05cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.112,
+          0.16,
+          0.192
+        ]
+      },
+      "E-SW / A / harmonic / E-SW 20cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.112,
+          0.128,
+          0.144
+        ]
+      },
+      "E-SW / A / harmonic / E-SW 60cm": {
+        "n": 40,
+        "unrecovered": 0,
+        "quartiles": [
+          0.112,
+          0.128,
+          0.144
+        ]
+      }
+    }
+  },
+  "per_condition": [
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R1 rig 10cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.250782897499436,
+          "A2": -15.53683238010847,
+          "flops_mean": 2083444.3173878205,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.048,
+              0.112,
+              0.20400000000000001
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.636684414701215,
+          "A2": -15.519204513969846,
+          "flops_mean": 1278630.9969551282,
+          "flops_max": 18544014.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.10400000000000001,
+              0.2,
+              0.292
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.6861099339809735,
+              "median": -0.7028527014070463,
+              "ci95": [
+                -0.7903210223967294,
+                -0.46209087963334383
+              ],
+              "proposed_better_gt_1db": 0.125,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.01046372921205485,
+              "median": -0.009812648816219571,
+              "ci95": [
+                -0.015194551424706937,
+                -0.0072725919961895485
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -12.962310345598077,
+          "A2": -15.516528577734594,
+          "flops_mean": 1267799.1048878203,
+          "flops_max": 18578318.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.16,
+              0.24,
+              0.336
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.3758989901618368,
+              "median": -1.4212964398726706,
+              "ci95": [
+                -1.7559545647130315,
+                -1.0493969187200873
+              ],
+              "proposed_better_gt_1db": 0.65,
+              "ablation_better_gt_1db": 0.025
+            },
+            "A2": {
+              "hl": -0.012777191218443118,
+              "median": -0.01320578814283735,
+              "ci95": [
+                -0.016229100065683365,
+                -0.008540259134190542
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.117418165563098,
+          "A2": -15.353835896500723,
+          "flops_mean": 2413441.9931089743,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.088,
+              0.196
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.261663111955237,
+          "A2": -15.331192433096316,
+          "flops_mean": 1312259.2080128205,
+          "flops_max": 18193204.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.13599999999999998,
+              0.208,
+              0.28
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.8220036266930948,
+              "median": -0.8087699062475062,
+              "ci95": [
+                -0.930796737626947,
+                -0.7314028257467591
+              ],
+              "proposed_better_gt_1db": 0.275,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.013993834638564184,
+              "median": -0.012946941013685098,
+              "ci95": [
+                -0.01893490596231384,
+                -0.010520957997657227
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -12.077637341123172,
+          "A2": -15.329229108460165,
+          "flops_mean": 1285611.037099359,
+          "flops_max": 18227508.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.172,
+              0.216,
+              0.292
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -2.0302958508509485,
+              "median": -2.1078411391792713,
+              "ci95": [
+                -2.281001554642942,
+                -1.714808388181643
+              ],
+              "proposed_better_gt_1db": 0.875,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.0153358589980912,
+              "median": -0.01646961662115931,
+              "ci95": [
+                -0.019597239591342408,
+                -0.01121085035969438
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R3 rig 30cm cont"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -12.72378704938948,
+          "A2": -15.172766348785125,
+          "flops_mean": 2872338.2245993586,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -12.291838462714324,
+          "A2": -15.118913933577144,
+          "flops_mean": 1353471.5017628204,
+          "flops_max": 18416062.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.5215450466324576,
+              "median": -0.5077445006490873,
+              "ci95": [
+                -0.6020063134583822,
+                -0.4449568415648141
+              ],
+              "proposed_better_gt_1db": 0.05,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.07121915837202852,
+              "median": -0.053784711381990924,
+              "ci95": [
+                -0.10517709603167891,
+                -0.04916993819312797
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -11.663424609476095,
+          "A2": -15.04296696222112,
+          "flops_mean": 1307799.1353365383,
+          "flops_max": 18450366.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -1.1592881112735811,
+              "median": -1.1330139428632995,
+              "ci95": [
+                -1.3498256722850916,
+                -0.9980554482445685
+              ],
+              "proposed_better_gt_1db": 0.625,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.1852705231605869,
+              "median": -0.12139162453629204,
+              "ci95": [
+                -0.27206970880806125,
+                -0.09721376003967358
+              ],
+              "proposed_better_gt_1db": 0.025,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S1 src 10cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.416473828263857,
+          "A2": -15.641658220704873,
+          "flops_mean": 2155546.906730769,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.048,
+              0.088,
+              0.148
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.868514456005013,
+          "A2": -15.641255557859333,
+          "flops_mean": 1274838.852804487,
+          "flops_max": 18894632.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.16799999999999998,
+              0.256
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.6143091816052983,
+              "median": -0.6666531314893422,
+              "ci95": [
+                -0.7587362557624919,
+                -0.43715330094150584
+              ],
+              "proposed_better_gt_1db": 0.175,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.012352316705378286,
+              "median": -0.0115685435025501,
+              "ci95": [
+                -0.017297002146982855,
+                -0.007363071309248959
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -12.918829904419963,
+          "A2": -15.641255557859333,
+          "flops_mean": 1266778.286778846,
+          "flops_max": 18928936.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.172,
+              0.24,
+              0.324
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.3431437700442164,
+              "median": -1.4026706206741233,
+              "ci95": [
+                -1.7412359229859122,
+                -1.0010922582843982
+              ],
+              "proposed_better_gt_1db": 0.625,
+              "ablation_better_gt_1db": 0.025
+            },
+            "A2": {
+              "hl": -0.011116792152166433,
+              "median": -0.01383627600379711,
+              "ci95": [
+                -0.016915382354913078,
+                -0.006773558589824091
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.355701246407943,
+          "A2": -15.610406321426172,
+          "flops_mean": 2395629.3957532053,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.128
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.516467491251248,
+          "A2": -15.591651934496786,
+          "flops_mean": 1309519.9802884615,
+          "flops_max": 19092986.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.192,
+              0.256
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.8067851659305694,
+              "median": -0.7758685710438824,
+              "ci95": [
+                -0.9520629058069119,
+                -0.6887977259158364
+              ],
+              "proposed_better_gt_1db": 0.275,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.0181995850105805,
+              "median": -0.016244349677696057,
+              "ci95": [
+                -0.022838940727257118,
+                -0.013560614602774024
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -12.239427772853475,
+          "A2": -15.590028642342364,
+          "flops_mean": 1294495.4509615384,
+          "flops_max": 19125554.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.156,
+              0.208,
+              0.264
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -2.1019092739854326,
+              "median": -2.1771106366342927,
+              "ci95": [
+                -2.3759615958458387,
+                -1.865965771203637
+              ],
+              "proposed_better_gt_1db": 0.95,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.017509765500120178,
+              "median": -0.016850379104082158,
+              "ci95": [
+                -0.02267468566461872,
+                -0.013601520823708562
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -13.026985541609168,
+          "A2": -15.440793894913405,
+          "flops_mean": 2856255.988461538,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -12.299467144400786,
+          "A2": -15.174952196583355,
+          "flops_mean": 1334313.494551282,
+          "flops_max": 17491824.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.6058685749867783,
+              "median": -0.576544625727764,
+              "ci95": [
+                -0.7193419888650597,
+                -0.5178724052908876
+              ],
+              "proposed_better_gt_1db": 0.125,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.09895289489137626,
+              "median": -0.07670421560853846,
+              "ci95": [
+                -0.19837214247013757,
+                -0.06917929985802543
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -11.901500054237728,
+          "A2": -15.164798522551177,
+          "flops_mean": 1309640.0334134616,
+          "flops_max": 17526128.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -1.3219490774654497,
+              "median": -1.3393767305479631,
+              "ci95": [
+                -1.489387579090073,
+                -1.1587639359576265
+              ],
+              "proposed_better_gt_1db": 0.75,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.2062065155020565,
+              "median": -0.13714626953988862,
+              "ci95": [
+                -0.26779539061465946,
+                -0.1255953224662112
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S7 rd abrupt"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -10.14176510488744,
+          "A2": -16.84009221797319,
+          "flops_mean": 2191968.196073718,
+          "flops_max": 25365581.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.08,
+              0.136,
+              1.3679999999999999
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -10.135696125230528,
+          "A2": -16.79161896804007,
+          "flops_mean": 1165654.899198718,
+          "flops_max": 18831960.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.108,
+              0.288,
+              1.3679999999999999
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.26132771032282465,
+              "median": -0.2158212462276845,
+              "ci95": [
+                -0.42284104171103826,
+                -0.11099130443225125
+              ],
+              "proposed_better_gt_1db": 0.05,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.03385244738676896,
+              "median": -0.025580811833211925,
+              "ci95": [
+                -0.04733066727903257,
+                -0.02182109085540307
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -6.196128938852651,
+          "A2": -16.73958172295837,
+          "flops_mean": 1159587.3579326924,
+          "flops_max": 18866264.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 7,
+            "quartiles": [
+              0.188,
+              0.352,
+              1.3679999999999999
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -3.614901879891036,
+              "median": -3.6236077297843243,
+              "ci95": [
+                -4.2688653530760945,
+                -3.0297573464508245
+              ],
+              "proposed_better_gt_1db": 0.975,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.07915523982175987,
+              "median": -0.04372014780681077,
+              "ci95": [
+                -0.11669106030082022,
+                -0.0400775237584714
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -11.19128808055871,
+          "A2": -15.647285745007586,
+          "flops_mean": 1187010.500721154,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -11.19128808055871,
+          "A2": -15.647285745007586,
+          "flops_mean": 1187010.500721154,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -11.19128808055871,
+          "A2": -15.647285745007586,
+          "flops_mean": 1187010.500721154,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R1 rig 10cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -16.674113413873528,
+          "A2": -19.01334921957762,
+          "flops_mean": 2483149.9501602566,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.112
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -16.403018785813174,
+          "A2": -18.9930271983444,
+          "flops_mean": 1439087.79375,
+          "flops_max": 19596252.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.112,
+              0.144
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.3506843595899243,
+              "median": -0.3589375200199214,
+              "ci95": [
+                -0.3964985080025869,
+                -0.3005092235428517
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.021229580750087074,
+              "median": -0.021165823396168904,
+              "ci95": [
+                -0.023584952125384362,
+                -0.018977698330013573
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -15.916875591211166,
+          "A2": -18.969542751565776,
+          "flops_mean": 1426757.1637820513,
+          "flops_max": 19630556.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.196
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.7862888026333148,
+              "median": -0.7181587754107586,
+              "ci95": [
+                -1.053843588411383,
+                -0.5734094614273018
+              ],
+              "proposed_better_gt_1db": 0.35,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.03767655445698459,
+              "median": -0.03893311622481832,
+              "ci95": [
+                -0.04298457717650772,
+                -0.032221764476100034
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -15.619225021048987,
+          "A2": -19.015424715695325,
+          "flops_mean": 2455904.810977564,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.112
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -15.251071856617138,
+          "A2": -18.988184034390162,
+          "flops_mean": 1406552.6544070512,
+          "flops_max": 19245490.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.112,
+              0.164
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.31190064957692876,
+              "median": -0.3330294059406489,
+              "ci95": [
+                -0.3552895731262353,
+                -0.25821303914599875
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.025242615031247695,
+              "median": -0.026145762616637924,
+              "ci95": [
+                -0.027595525333316218,
+                -0.02278440659660852
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -13.834726953132297,
+          "A2": -18.95886074449509,
+          "flops_mean": 1402995.1447916667,
+          "flops_max": 19279794.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.144,
+              0.176,
+              0.256
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.5593208320279182,
+              "median": -1.5521447516186662,
+              "ci95": [
+                -1.8378847099164257,
+                -1.2612677547975715
+              ],
+              "proposed_better_gt_1db": 0.7,
+              "ablation_better_gt_1db": 0.025
+            },
+            "A2": {
+              "hl": -0.05042607698642154,
+              "median": -0.0513672330220416,
+              "ci95": [
+                -0.054987982331092145,
+                -0.04594715368116464
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R3 rig 30cm cont"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.636260878887501,
+          "A2": -18.64969368204352,
+          "flops_mean": 3607165.240064102,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -14.54087268138288,
+          "A2": -18.590982912343392,
+          "flops_mean": 1739805.2759615383,
+          "flops_max": 19596252.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.06553781535788206,
+              "median": -0.06550558569178744,
+              "ci95": [
+                -0.11215671154548446,
+                -0.017686921935943345
+              ],
+              "proposed_better_gt_1db": 0.025,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.042512857282437366,
+              "median": -0.035952133098881234,
+              "ci95": [
+                -0.06087279836508408,
+                -0.02537638529135222
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -14.325112396943588,
+          "A2": -18.576108463876558,
+          "flops_mean": 1714644.857852564,
+          "flops_max": 19630556.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.3527047299040831,
+              "median": -0.35889340016084237,
+              "ci95": [
+                -0.4271650261563211,
+                -0.2801232157292155
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.13786319893505805,
+              "median": -0.12235236228921309,
+              "ci95": [
+                -0.17691860885592625,
+                -0.10197719595931916
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S1 src 10cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -16.80373242281082,
+          "A2": -19.03039667424323,
+          "flops_mean": 2482954.905048077,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.096
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -16.34342027956313,
+          "A2": -19.02155599225532,
+          "flops_mean": 1435052.8911858976,
+          "flops_max": 19596204.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.116
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.353846096504844,
+              "median": -0.34120206952475485,
+              "ci95": [
+                -0.3954980517413462,
+                -0.3057596772810804
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.025
+            },
+            "A2": {
+              "hl": -0.019159946986995635,
+              "median": -0.01856407461164089,
+              "ci95": [
+                -0.021552151844800527,
+                -0.016831295933553037
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -15.892030265741948,
+          "A2": -18.9984645316255,
+          "flops_mean": 1427504.2575320513,
+          "flops_max": 19630508.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.176
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.8132883493298988,
+              "median": -0.863089363967549,
+              "ci95": [
+                -1.020651553175931,
+                -0.5919018120860143
+              ],
+              "proposed_better_gt_1db": 0.35,
+              "ablation_better_gt_1db": 0.05
+            },
+            "A2": {
+              "hl": -0.034767077154558734,
+              "median": -0.03570033774536796,
+              "ci95": [
+                -0.03971578814863004,
+                -0.029160004520529338
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -15.737981285322117,
+          "A2": -18.91830959566234,
+          "flops_mean": 2447790.12411859,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.08
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -15.40576422628379,
+          "A2": -18.894330732230635,
+          "flops_mean": 1399751.5040064105,
+          "flops_max": 19245418.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.10400000000000001
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.22600676435669165,
+              "median": -0.22591326437825465,
+              "ci95": [
+                -0.2695352219115277,
+                -0.1800711959023511
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.02079363334376616,
+              "median": -0.019240980824728027,
+              "ci95": [
+                -0.023225479720737054,
+                -0.018060761870376044
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -13.82642183329499,
+          "A2": -18.87897929304146,
+          "flops_mean": 1398392.319150641,
+          "flops_max": 19279722.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.128,
+              0.144,
+              0.192
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.4859823268921666,
+              "median": -1.4316685717128586,
+              "ci95": [
+                -1.815304857205168,
+                -1.2262406077551278
+              ],
+              "proposed_better_gt_1db": 0.625,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.04279621586625204,
+              "median": -0.044040699964888574,
+              "ci95": [
+                -0.0461621095573026,
+                -0.03777440317881384
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.681758906143243,
+          "A2": -18.741808123426686,
+          "flops_mean": 3661722.1722756415,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -14.538185917876712,
+          "A2": -18.65344693321721,
+          "flops_mean": 1761843.981169872,
+          "flops_max": 19596252.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.10103626631154983,
+              "median": -0.10625184954911582,
+              "ci95": [
+                -0.13778413465463496,
+                -0.06072367009944735
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.05000362836047678,
+              "median": -0.04339265754894406,
+              "ci95": [
+                -0.06909302227345471,
+                -0.03486605979237378
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -13.935310977571342,
+          "A2": -18.57725267129883,
+          "flops_mean": 1725750.4092147436,
+          "flops_max": 19630556.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": -0.4324040775550735,
+              "median": -0.44618482048375974,
+              "ci95": [
+                -0.5236067680163127,
+                -0.33985277021899596
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.12915459748181313,
+              "median": -0.12408613522078049,
+              "ci95": [
+                -0.1667818055672221,
+                -0.09810456123874012
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -13.194151873878086,
+          "A2": -19.116256122918884,
+          "flops_mean": 1285389.095272436,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.194151873878086,
+          "A2": -19.116256122918884,
+          "flops_mean": 1285389.095272436,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -13.194151873878086,
+          "A2": -19.116256122918884,
+          "flops_mean": 1285389.095272436,
+          "flops_max": 10121267.0,
+          "failures": 0,
+          "Tr_common": null,
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 02cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.987928974620353,
+          "A2": -15.600562667251836,
+          "flops_mean": 1391506.051842949,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -14.987928974620353,
+          "A2": -15.600562667251836,
+          "flops_mean": 1208216.2910256411,
+          "flops_max": 18193300.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.112
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.09754521737966293,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.009183623269914065,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -14.987928974620353,
+          "A2": -15.600562667251836,
+          "flops_mean": 1208859.6524839744,
+          "flops_max": 18227604.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.12
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.3446665241412221,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.1,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.00881036161061921,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 05cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.624323146455389,
+          "A2": -15.621667489622915,
+          "flops_mean": 1809256.6150641025,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.048,
+              0.132
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -14.420172965890831,
+          "A2": -15.624193165878353,
+          "flops_mean": 1248355.508653846,
+          "flops_max": 19245394.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.08,
+              0.252
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.3752402271272235,
+              "median": -0.4755117638698776,
+              "ci95": [
+                -0.4995677002246657,
+                -0.3047562683375151
+              ],
+              "proposed_better_gt_1db": 0.025,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.011650719821294508,
+              "median": -0.0030900839189147433,
+              "ci95": [
+                -0.019458385595243044,
+                -0.00723511219278361
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -14.077086781622324,
+          "A2": -15.62364673374295,
+          "flops_mean": 1240768.4160256411,
+          "flops_max": 19279698.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.16,
+              0.296
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.8275877003213266,
+              "median": -0.6675334186307085,
+              "ci95": [
+                -1.1365264203750556,
+                -0.5272017079011242
+              ],
+              "proposed_better_gt_1db": 0.45,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.011666616706812682,
+              "median": 0.0,
+              "ci95": [
+                -0.017651943699576123,
+                -0.006040266175740605
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 20cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.379122743177069,
+          "A2": -15.682789952964862,
+          "flops_mean": 2389994.2979166666,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.148
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.484749863757745,
+          "A2": -15.689991135126466,
+          "flops_mean": 1309960.30849359,
+          "flops_max": 18894656.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.176,
+              0.24
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.78266177906572,
+              "median": -0.7801846065505513,
+              "ci95": [
+                -0.9052919815077295,
+                -0.6770712068174216
+              ],
+              "proposed_better_gt_1db": 0.25,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.017100463625299156,
+              "median": -0.01532660499266214,
+              "ci95": [
+                -0.021919201640413444,
+                -0.012581858079529162
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -12.561741013846188,
+          "A2": -15.685913674701936,
+          "flops_mean": 1292105.743830128,
+          "flops_max": 18928960.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.16,
+              0.208,
+              0.292
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.9188005335186693,
+              "median": -1.88961589598396,
+              "ci95": [
+                -2.1802697203482726,
+                -1.655777092258199
+              ],
+              "proposed_better_gt_1db": 0.9,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.01633815750866985,
+              "median": -0.014814656261433967,
+              "ci95": [
+                -0.021203402706476915,
+                -0.01207991047492385
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 60cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -14.297586525452695,
+          "A2": -15.848158638482307,
+          "flops_mean": 2407954.863862179,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.064,
+              0.08,
+              0.192
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -13.535425318729345,
+          "A2": -15.8260688708819,
+          "flops_mean": 1300805.0822115385,
+          "flops_max": 18543942.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.176,
+              0.288
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.7455694282382406,
+              "median": -0.7557919208081403,
+              "ci95": [
+                -0.8456307972903485,
+                -0.6461722215987722
+              ],
+              "proposed_better_gt_1db": 0.15,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.013961656927985455,
+              "median": -0.013896226525669242,
+              "ci95": [
+                -0.018104439994911736,
+                -0.010149416657271537
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -11.716453258066876,
+          "A2": -15.831445529609226,
+          "flops_mean": 1287702.0052083333,
+          "flops_max": 18578246.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.144,
+              0.184,
+              0.288
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -2.6676593501144032,
+              "median": -2.6024134325739094,
+              "ci95": [
+                -2.9941665823671424,
+                -2.3773360792336278
+              ],
+              "proposed_better_gt_1db": 1.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.01571844024620983,
+              "median": -0.01655265628960656,
+              "ci95": [
+                -0.019028532253131836,
+                -0.011903283171813885
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 02cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -18.257998055797188,
+          "A2": -19.049477766698402,
+          "flops_mean": 1636152.7065705128,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -18.24460634353399,
+          "A2": -19.049477766698402,
+          "flops_mean": 1376150.8705128205,
+          "flops_max": 19596060.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.13262178294888827,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.008083439380953905,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -18.24460634353399,
+          "A2": -19.049477766698402,
+          "flops_mean": 1372557.3449519232,
+          "flops_max": 19630364.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.0,
+              0.0,
+              0.08
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.2210405510201756,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": 0.0,
+              "median": 0.0,
+              "ci95": [
+                -0.007881368169933012,
+                0.0
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 05cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -17.448265234863314,
+          "A2": -19.048333501770557,
+          "flops_mean": 2465061.228846154,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.112
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -17.086389377388016,
+          "A2": -19.031431748002156,
+          "flops_mean": 1492357.128125,
+          "flops_max": 19596204.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.096,
+              0.128
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.3771207309987652,
+              "median": -0.36506177980428234,
+              "ci95": [
+                -0.41099429616969774,
+                -0.3420377271879085
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.018330116605909552,
+              "median": -0.019572970589473826,
+              "ci95": [
+                -0.02055066139946149,
+                -0.015739856357285475
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -16.929794391742668,
+          "A2": -19.026398307380745,
+          "flops_mean": 1481694.0724358975,
+          "flops_max": 19630508.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.096,
+              0.128,
+              0.16
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.5767966191982818,
+              "median": -0.5593951492724489,
+              "ci95": [
+                -0.6758698021864141,
+                -0.4843455916776147
+              ],
+              "proposed_better_gt_1db": 0.05,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.02470291775711786,
+              "median": -0.023698719050649686,
+              "ci95": [
+                -0.029261473078269873,
+                -0.02075042924337822
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 20cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -15.948755387566303,
+          "A2": -18.995239808937878,
+          "flops_mean": 2452473.157451923,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.08
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -15.718672486901191,
+          "A2": -18.969137710565313,
+          "flops_mean": 1410099.6592948718,
+          "flops_max": 18894680.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.2714648243963462,
+              "median": -0.2905322417372318,
+              "ci95": [
+                -0.31981396725750466,
+                -0.1923460417412235
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.02073057504432363,
+              "median": -0.021721110236907037,
+              "ci95": [
+                -0.0231315050312233,
+                -0.018530956115418107
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -14.497242275542437,
+          "A2": -18.941410040503584,
+          "flops_mean": 1406337.406650641,
+          "flops_max": 18928984.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.112,
+              0.144,
+              0.18
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -1.1798218263845275,
+              "median": -1.0791979472757163,
+              "ci95": [
+                -1.4635164330118053,
+                -0.9411154199257604
+              ],
+              "proposed_better_gt_1db": 0.575,
+              "ablation_better_gt_1db": 0.05
+            },
+            "A2": {
+              "hl": -0.04296077921795316,
+              "median": -0.04338795977702681,
+              "ci95": [
+                -0.047021782792606714,
+                -0.038068677566615784
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 60cm"
+      ],
+      "methods": {
+        "proposed": {
+          "A1": -15.585928653924643,
+          "A2": -19.32680540382837,
+          "flops_mean": 2441913.6197916665,
+          "flops_max": 25428301.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.076,
+              0.08,
+              0.08
+            ]
+          }
+        },
+        "abl_anchor_ridge": {
+          "A1": -15.258825519041007,
+          "A2": -19.301391177541802,
+          "flops_mean": 1384428.2354967948,
+          "flops_max": 18894656.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -0.25451308422208685,
+              "median": -0.24684321724360725,
+              "ci95": [
+                -0.3117420193716505,
+                -0.19528150197541905
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.022415125199832353,
+              "median": -0.022152820372708604,
+              "ci95": [
+                -0.02470534383292442,
+                -0.020155449312369456
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        },
+        "abl_anchor_ridge_full": {
+          "A1": -13.142977380796767,
+          "A2": -19.280407556469527,
+          "flops_mean": 1377715.5524839745,
+          "flops_max": 18928960.0,
+          "failures": 0,
+          "Tr_common": {
+            "n": 40,
+            "unrecovered": 0,
+            "quartiles": [
+              0.128,
+              0.144,
+              0.192
+            ]
+          },
+          "paired": {
+            "A1": {
+              "hl": -2.270538808951219,
+              "median": -2.475274679720008,
+              "ci95": [
+                -2.591405810273213,
+                -1.969612630389583
+              ],
+              "proposed_better_gt_1db": 0.875,
+              "ablation_better_gt_1db": 0.0
+            },
+            "A2": {
+              "hl": -0.04556245766775824,
+              "median": -0.045502526997101,
+              "ci95": [
+                -0.04925185060579018,
+                -0.04179580941607537
+              ],
+              "proposed_better_gt_1db": 0.0,
+              "ablation_better_gt_1db": 0.0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

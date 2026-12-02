@@ -1,0 +1,62 @@
+{
+ "name": "E-PCG-M v6.3",
+ "decided": "2026-10-24 on tuning seeds 300-309 (results/v6_3_dev/, experiments/dev_v6_length.py config C3h4), before any run of this configuration on the evaluation seeds 400-439. Selection among C3c1/C3c2 (detector also after acceptances: harmonic S3/S4 +0.4-0.7 dB), C3p1/C3p4 (window-start anchoring: +0.4 dB), C3h1 (every hop: harmonic S6 worst +2.1 dB, +100 % cost), C3h4: no significantly worse cell vs v6.2 (AR1 S3/S4 -0.06, harmonic S3 -0.19, S4 +0.02, S6 -0.04; worst seed +0.93), cost +6k flops/sample. No divergence on the tuning seeds with or without the detector (the failure is rare: harmonic S6 seed 369, 1/40).",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 512,
+  "fft_length": 1024
+ },
+ "changes_vs_v6_2": [
+  "sid_s2pre_fix (review fixes 1-2: long window when no pre-event data; first retry time of later events)",
+  "sid_consist = 1e-7 per evaluation, every 4 hops, window 2 Lg, mode pre (only before the first event, S_hat = calibrated S): S_hat-consistency detector (DRIFT_DETECTION.md, exact F law in closed loop, Prop. CL); on rejection an event at the ML change point of the consistency residual, anchored at the next hop boundary"
+ ],
+ "flags": {
+  "L_hops": 48,
+  "J": 6,
+  "loc_step": 12,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof2.2",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "sid_s2pre": true,
+  "sid_s2pre_fb": "dof3",
+  "sid_s2pre_fix": true,
+  "sid_consist": 1e-07,
+  "sid_consist_every": 4,
+  "sid_consist_mode": "pre",
+  "sid_consist_anchor": "hop"
+ }
+}

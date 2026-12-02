@@ -1,0 +1,26 @@
+{
+  "run_id": "46274537975",
+  "source_commit": "347228ee67ca39c19154d8c88806525d9fcc90e0",
+  "source_refs": {
+    "r17d-out/oracle-fix-j0": "a0fe8805e442ea1ceb54a4edd1bbe19a5092a1b6",
+    "r17d-out/oracle-fix-j1": "d6a345baef4b9046ab6840991cb6daa28198c238",
+    "r17d-out/oracle-fix-j2": "83dc62a3cf1141d289218d4a24c1477cea5dd748",
+    "r17d-out/oracle-fix-j3": "5756045fea12786d246ef36a87e4eca36af93cc8"
+  },
+  "replaced": 400,
+  "kept_comparison_rows": 1600,
+  "superseded_proposal_failures": 94,
+  "corrected_proposal_failures": 95,
+  "actions": {
+    "url": "https://github.com/YosukeSugiura/feedforwardanc-fast-algorithm/actions/runs/46274537975",
+    "elapsed_s": 692,
+    "shard_seconds": {
+      "shard (oracle-fix, 0)": 440,
+      "shard (oracle-fix, 3)": 587,
+      "shard (oracle-fix, 2)": 300,
+      "shard (oracle-fix, 1)": 453
+    },
+    "total_shard_seconds": 1780,
+    "longest_shard": "shard (oracle-fix, 3)"
+  }
+}

@@ -1,6 +1,6 @@
 {
  "name": "E-PCG (main method of the paper): single window L = 48 hops + detection (det_C_pre) + Prop. 9 weighting",
- "decided": "2026-10-29 12:19, [provenance note omitted]; same flags as final_config_core_lowcost.json",
+ "decided": "2026-10-29 12:19, user decision on Fable advice (HANDOFF 2h); same flags as final_config_core_lowcost.json",
  "method": "E-PCG-F",
  "flags": {
   "k": 8,

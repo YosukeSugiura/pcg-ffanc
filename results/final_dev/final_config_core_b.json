@@ -1,0 +1,53 @@
+{
+ "name": "E-PCG core (final, set b)",
+ "decided": "2026-10-28, ablation set b (results/ablation_core_b/stats.md, tuning seeds, rules fixed before the runs)",
+ "base": "final_config_core.json + weight_consistent + fixes_1028 (code review 2026-10-28) + kd = 128 (rule iv)",
+ "method": "E-PCG-F",
+ "flags": {
+  "k": 8,
+  "L_hops": 48,
+  "ridge": 0.001,
+  "detect": true,
+  "J": 6,
+  "localize": true,
+  "loc_step": 12,
+  "k_first": 16,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "det_stat": "sandwich",
+  "kd": 128,
+  "det_fa": 1e-07,
+  "branch_hops": 0,
+  "adapt": "weight",
+  "screen_fa": 0.01,
+  "score_unreg": true,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "cg_stat_tol": 0.1,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "pre_window": "bartlett_s",
+  "cg_stat_exactJ": true,
+  "weight_consistent": true,
+  "fixes_1028": true
+ },
+ "kept_by_rule": [
+  "memory bank (W3)",
+  "detection (W5)",
+  "Prop. 9 weighting (W6 vs W3: A1 up to -0.72 dB better than restart in a single window; ~0 inside the bank, W4)"
+ ],
+ "note": "kd 128 chosen over det_C_pre by the rule (mean dA1 -0.58 vs -0.50 dB); kd 128 costs +30-45 % flops, det_C_pre ~0."
+}

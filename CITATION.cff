@@ -1,31 +1,26 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript when using this software."
-title: "Preconditioned Conjugate Gradients for Fast-Tracking Feedforward Active Noise Control"
+message: "Please cite the associated article when using this software or data."
+title: "Anchored block shrinkage for fast reconvergence of feedforward active noise control after abrupt primary-path changes: code and data"
 authors:
   - family-names: Sugiura
     given-names: Yosuke
     affiliation: Meiji University
+    orcid: "https://orcid.org/0000-0002-8415-4482"
 license: [MIT, CC-BY-4.0]
-abstract: "Code is MIT-licensed; derived data are CC-BY-4.0. See LICENSE and the MeshRIR attribution in README."
-version: "v1.2.0"
-date-released: 2026-11-10
+abstract: "Code is MIT-licensed; data, records and documentation are CC-BY-4.0. See LICENSE and the MeshRIR attribution in README."
+version: "v2.0.0"
 doi: "10.5281/zenodo.23965830"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23965830"
     description: "Concept DOI of the Zenodo record (all versions)"
-  - type: doi
-    value: "10.5281/zenodo.23965831"
-    description: "Version DOI of the Zenodo record for v1.0.0"
-  - type: doi
-    value: "10.5281/zenodo.24103221"
-    description: "Version DOI of the Zenodo record for v1.2.0 (Revision 11 records)"
 repository-code: "https://github.com/YosukeSugiura/pcg-ffanc"
 # Fill when the article is published:
 # preferred-citation:
 #   type: article
-#   title: "<published-article-title>"
+#   title: "Anchored block shrinkage for fast reconvergence of feedforward active noise control after abrupt primary-path changes"
 #   authors:
 #     - family-names: Sugiura
 #       given-names: Yosuke
+#   journal: "Applied Acoustics"
 #   doi: "<article-doi>"

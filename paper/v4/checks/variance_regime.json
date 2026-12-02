@@ -1,0 +1,12 @@
+{
+ "runs": 520,
+ "conditions": 13,
+ "median_Tr_s": 0.08,
+ "counts": {
+  "n<=M+H": 80,
+  "M+H<n<2M": 257,
+  "n>=2M": 63,
+  "reconverged without a prior detection": 114,
+  "not reconverged": 6
+ }
+}

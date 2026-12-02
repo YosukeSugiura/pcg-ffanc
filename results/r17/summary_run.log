@@ -1,0 +1,124 @@
+
+real	12m55.525s
+user	12m45.629s
+sys	0m1.668s
+-rw-r--r-- 1 root root 7142110 Nov 25 14:55 results/r17/summary.json
+-rw-r--r-- 1 root root    5828 Nov 25 14:55 results/r17/summary.md
+# Rule 17 main
+
+| 部屋 | 層 | 区分 | 指標 | better | worse | mixed | no decision |
+|---|---|---|---|---:|---:|---:|---:|
+| A | FD | at_least_20 | A1 | 144 | 0 | 0 | 31 |
+| A | FD | at_least_20 | A1+A2 | 146 | 0 | 0 | 29 |
+| A | FD | at_least_20 | A2 | 124 | 0 | 0 | 51 |
+| A | FD | at_least_20 | Tr_common | 92 | 0 | 0 | 13 |
+| A | FD | at_least_20 | Tr_own | 66 | 1 | 0 | 38 |
+| A | FD | at_least_20 | Tr_sensitivity | 72 | 0 | 0 | 33 |
+| A | FD | stationary | A1+A2 | 14 | 0 | 0 | 0 |
+| A | FD | stationary | A2 | 9 | 0 | 0 | 5 |
+| A | FD | under_20 | A1 | 6 | 0 | 0 | 8 |
+| A | FD | under_20 | A1+A2 | 10 | 0 | 0 | 4 |
+| A | FD | under_20 | A2 | 10 | 0 | 0 | 4 |
+| A | FD | under_20 | Tr_common | 6 | 0 | 0 | 8 |
+| A | FD | under_20 | Tr_own | 0 | 0 | 0 | 14 |
+| A | FD | under_20 | Tr_sensitivity | 4 | 0 | 0 | 10 |
+| A | RLS | at_least_20 | A1 | 48 | 0 | 0 | 27 |
+| A | RLS | at_least_20 | A1+A2 | 50 | 0 | 0 | 25 |
+| A | RLS | at_least_20 | A2 | 15 | 0 | 0 | 60 |
+| A | RLS | at_least_20 | Tr_common | 25 | 0 | 0 | 20 |
+| A | RLS | at_least_20 | Tr_own | 24 | 0 | 0 | 21 |
+| A | RLS | at_least_20 | Tr_sensitivity | 20 | 0 | 0 | 25 |
+| A | RLS | stationary | A1+A2 | 4 | 0 | 0 | 2 |
+| A | RLS | stationary | A2 | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | A1 | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | A1+A2 | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | A2 | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | Tr_common | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | Tr_own | 0 | 0 | 0 | 6 |
+| A | RLS | under_20 | Tr_sensitivity | 0 | 0 | 0 | 6 |
+| B | FD | at_least_20 | A1 | 18 | 0 | 0 | 10 |
+| B | FD | at_least_20 | A1+A2 | 20 | 0 | 0 | 8 |
+| B | FD | at_least_20 | A2 | 19 | 0 | 0 | 9 |
+| B | FD | at_least_20 | Tr_common | 11 | 0 | 0 | 10 |
+| B | FD | at_least_20 | Tr_own | 6 | 3 | 0 | 12 |
+| B | FD | at_least_20 | Tr_sensitivity | 11 | 0 | 0 | 10 |
+| B | FD | stationary | A1+A2 | 12 | 0 | 1 | 1 |
+| B | FD | stationary | A2 | 11 | 0 | 0 | 3 |
+| B | FD | under_20 | A1 | 6 | 0 | 0 | 8 |
+| B | FD | under_20 | A1+A2 | 12 | 0 | 0 | 2 |
+| B | FD | under_20 | A2 | 12 | 0 | 0 | 2 |
+| B | FD | under_20 | Tr_common | 3 | 0 | 0 | 4 |
+| B | FD | under_20 | Tr_own | 0 | 0 | 0 | 7 |
+| B | FD | under_20 | Tr_sensitivity | 0 | 0 | 0 | 7 |
+| B | RLS | at_least_20 | A1 | 4 | 0 | 0 | 8 |
+| B | RLS | at_least_20 | A1+A2 | 5 | 0 | 0 | 7 |
+| B | RLS | at_least_20 | A2 | 1 | 0 | 0 | 11 |
+| B | RLS | at_least_20 | Tr_common | 2 | 0 | 0 | 7 |
+| B | RLS | at_least_20 | Tr_own | 2 | 1 | 0 | 6 |
+| B | RLS | at_least_20 | Tr_sensitivity | 0 | 0 | 0 | 9 |
+| B | RLS | stationary | A1+A2 | 4 | 0 | 0 | 2 |
+| B | RLS | stationary | A2 | 0 | 0 | 0 | 6 |
+| B | RLS | under_20 | A1 | 0 | 0 | 0 | 6 |
+| B | RLS | under_20 | A1+A2 | 0 | 0 | 0 | 6 |
+| B | RLS | under_20 | A2 | 0 | 0 | 0 | 6 |
+| B | RLS | under_20 | Tr_common | 0 | 0 | 0 | 3 |
+| B | RLS | under_20 | Tr_own | 0 | 0 | 0 | 3 |
+| B | RLS | under_20 | Tr_sensitivity | 0 | 0 | 0 | 3 |
+| C | FD | at_least_20 | A1 | 10 | 0 | 0 | 11 |
+| C | FD | at_least_20 | A1+A2 | 14 | 0 | 0 | 7 |
+| C | FD | at_least_20 | A2 | 14 | 0 | 0 | 7 |
+| C | FD | at_least_20 | Tr_common | 7 | 0 | 0 | 7 |
+| C | FD | at_least_20 | Tr_own | 3 | 5 | 0 | 6 |
+| C | FD | at_least_20 | Tr_sensitivity | 5 | 0 | 0 | 9 |
+| C | FD | stationary | A1+A2 | 14 | 0 | 0 | 0 |
+| C | FD | stationary | A2 | 12 | 0 | 0 | 2 |
+| C | FD | under_20 | A1 | 12 | 1 | 0 | 8 |
+| C | FD | under_20 | A1+A2 | 14 | 1 | 0 | 6 |
+| C | FD | under_20 | A2 | 14 | 1 | 0 | 6 |
+| C | FD | under_20 | Tr_common | 3 | 1 | 0 | 10 |
+| C | FD | under_20 | Tr_own | 0 | 2 | 0 | 12 |
+| C | FD | under_20 | Tr_sensitivity | 0 | 1 | 0 | 13 |
+| C | RLS | at_least_20 | A1 | 0 | 0 | 0 | 9 |
+| C | RLS | at_least_20 | A1+A2 | 0 | 0 | 0 | 9 |
+| C | RLS | at_least_20 | A2 | 0 | 0 | 0 | 9 |
+| C | RLS | at_least_20 | Tr_common | 0 | 0 | 0 | 6 |
+| C | RLS | at_least_20 | Tr_own | 0 | 3 | 0 | 3 |
+| C | RLS | at_least_20 | Tr_sensitivity | 0 | 0 | 0 | 6 |
+| C | RLS | stationary | A1+A2 | 6 | 0 | 0 | 0 |
+| C | RLS | stationary | A2 | 1 | 0 | 0 | 5 |
+| C | RLS | under_20 | A1 | 0 | 0 | 0 | 9 |
+| C | RLS | under_20 | A1+A2 | 1 | 0 | 0 | 8 |
+| C | RLS | under_20 | A2 | 1 | 0 | 0 | 8 |
+| C | RLS | under_20 | Tr_common | 0 | 1 | 0 | 5 |
+| C | RLS | under_20 | Tr_own | 0 | 3 | 0 | 3 |
+| C | RLS | under_20 | Tr_sensitivity | 0 | 0 | 0 | 6 |
+| E-SE | FD | at_least_20 | A1 | 50 | 0 | 0 | 6 |
+| E-SE | FD | at_least_20 | A1+A2 | 50 | 0 | 0 | 6 |
+| E-SE | FD | at_least_20 | A2 | 40 | 0 | 0 | 16 |
+| E-SE | FD | at_least_20 | Tr_common | 28 | 0 | 0 | 0 |
+| E-SE | FD | at_least_20 | Tr_own | 23 | 0 | 0 | 5 |
+| E-SE | FD | at_least_20 | Tr_sensitivity | 22 | 0 | 0 | 6 |
+| E-SE | FD | stationary | A1+A2 | 24 | 0 | 0 | 4 |
+| E-SE | FD | stationary | A2 | 19 | 0 | 0 | 9 |
+| E-SE | RLS | at_least_20 | A1 | 18 | 0 | 0 | 6 |
+| E-SE | RLS | at_least_20 | A1+A2 | 18 | 0 | 0 | 6 |
+| E-SE | RLS | at_least_20 | A2 | 7 | 0 | 0 | 17 |
+| E-SE | RLS | at_least_20 | Tr_common | 11 | 0 | 0 | 1 |
+| E-SE | RLS | at_least_20 | Tr_own | 11 | 0 | 0 | 1 |
+| E-SE | RLS | at_least_20 | Tr_sensitivity | 6 | 0 | 0 | 6 |
+| E-SE | RLS | stationary | A1+A2 | 10 | 0 | 0 | 2 |
+| E-SE | RLS | stationary | A2 | 0 | 0 | 0 | 12 |
+| M_MM | FD | at_least_20 | A1 | 44 | 0 | 0 | 12 |
+| M_MM | FD | at_least_20 | A1+A2 | 54 | 0 | 0 | 2 |
+| M_MM | FD | at_least_20 | A2 | 54 | 0 | 0 | 2 |
+| M_MM | FD | at_least_20 | Tr_common | 45 | 0 | 0 | 11 |
+| M_MM | FD | at_least_20 | Tr_own | 26 | 7 | 0 | 23 |
+| M_MM | FD | at_least_20 | Tr_sensitivity | 38 | 0 | 0 | 18 |
+| M_MM | RLS | at_least_20 | A1 | 14 | 0 | 0 | 10 |
+| M_MM | RLS | at_least_20 | A1+A2 | 14 | 0 | 0 | 10 |
+| M_MM | RLS | at_least_20 | A2 | 2 | 0 | 0 | 22 |
+| M_MM | RLS | at_least_20 | Tr_common | 8 | 0 | 0 | 16 |
+| M_MM | RLS | at_least_20 | Tr_own | 8 | 1 | 0 | 15 |
+| M_MM | RLS | at_least_20 | Tr_sensitivity | 7 | 0 | 0 | 17 |
+
+[exited with code 0]

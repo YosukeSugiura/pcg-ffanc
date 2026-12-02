@@ -1,4 +1,4 @@
-"""Final evaluation on the evaluation seeds (rule: docs/current/FINAL_EVAL_RULE.md, fixed before the runs).
+"""Final evaluation on the evaluation seeds (rule: docs/archive/pre-2026-11-13/FINAL_EVAL_RULE.md, fixed before the runs).
 
 usage:
   RLS_FAST=1 SHARD=0/2 PART=_a python experiments/final_eval.py run ; ... SHARD=1/2 PART=_b ...
@@ -12,7 +12,6 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src')); sys.path.insert(0, str(ROOT / 'experiments'))
 import strict_div as SD  # noqa: E402
-from ffanc_norm import naming as N  # noqa: E402
 D = SD.D
 OUT = ROOT / 'results' / 'final_eval'; OUT.mkdir(parents=True, exist_ok=True)
 SEEDS = list(range(480, 520))
@@ -27,12 +26,8 @@ THR_A1 = 1.0; THR_A2 = 0.5; NBOOT = 1000
 _sel = json.loads((ROOT / 'results/protocol_final_sel/selected.json').read_text())
 BASE = ['FD-FxNLMS', 'leaky FD-FxNLMS', 'convex FD-FxNLMS', 'RLS', 'VFF-RLS', 'FDKF']
 METH = {m: (_sel['grids'][m][0], _sel['grids'][m][1][_sel['selected'][m]]) for m in BASE}
-# 'E-PCG' and 'E-PCG bank' are the record labels of PCG-WLS and PCG-WLS (multi-window) in results/ (names before
-# v1.2.0). They are kept so that runs resume from and compare with the archived records (see ffanc_norm.naming).
-# The saved configurations carry the former method key 'E-PCG-F'; load_config maps it to 'PCG-WLS-F'.
-for _lab, _f in (('E-PCG', 'final_config_core_main.json'), ('E-PCG bank', 'final_config_core_final.json')):
-    _c = N.load_config(ROOT / 'results/final_dev' / _f)
-    METH[_lab] = (_c['method'], _c['flags'])
+METH['E-PCG'] = ('E-PCG-F', json.loads((ROOT / 'results/final_dev/final_config_core_main.json').read_text())['flags'])
+METH['E-PCG bank'] = ('E-PCG-F', json.loads((ROOT / 'results/final_dev/final_config_core_final.json').read_text())['flags'])
 PROP = ['E-PCG', 'E-PCG bank']
 ALL = BASE + PROP
 
@@ -187,7 +182,7 @@ def summary():
         mt, tp, up = metrics(r, nh); Mx[k] = mt; P[k] = (tp, up)
     (OUT / 'metrics.jsonl').write_text(''.join(json.dumps(v) + '\n' for v in Mx.values()))
     rng = np.random.default_rng(0)
-    out = ['# Final evaluation (evaluation seeds 480-519, M = 512, T = 5 s; rule docs/current/FINAL_EVAL_RULE.md)',
+    out = ['# Final evaluation (evaluation seeds 480-519, M = 512, T = 5 s; rule docs/archive/pre-2026-11-13/FINAL_EVAL_RULE.md)',
            'Values: median (Q1, Q3) over the 40 seeds; failed runs: A1 = A2 = 0 dB, tau = 4 s (censored).', '']
     # failures
     out += ['## Failures (runs out of 40)', '| method | ' + ' | '.join(f'{nz} {sc.split()[0]}' for nz, sc in COMBOS) + ' |',

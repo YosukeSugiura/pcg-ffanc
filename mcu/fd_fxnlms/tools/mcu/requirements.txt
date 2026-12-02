@@ -1,0 +1,3 @@
+# Separate source-analysis environment; not the scientific runtime .venv.
+pycparser==3.12
+numpy==2.5.3

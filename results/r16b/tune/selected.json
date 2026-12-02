@@ -1,0 +1,162 @@
+{
+  "D3": {
+    "kind": "C-FDKF",
+    "params": {
+      "A": 0.9995,
+      "P0": 10.0,
+      "gain_scale": 4.0,
+      "r16b_d": 3
+    },
+    "tuned": false
+  },
+  "base_commit": "ab22630812a84f4e4fa4714564a360f85fd16443",
+  "cells": [
+    [
+      "A",
+      "ar1",
+      "S2 src 30cm"
+    ],
+    [
+      "A",
+      "ar1",
+      "S5 src 30cm cont"
+    ],
+    [
+      "A",
+      "harmonic",
+      "S2 src 30cm"
+    ],
+    [
+      "A",
+      "harmonic",
+      "S5 src 30cm cont"
+    ],
+    [
+      "B",
+      "ar1",
+      "S2 src 30cm"
+    ],
+    [
+      "B",
+      "ar1",
+      "S5 src 30cm cont"
+    ],
+    [
+      "B",
+      "harmonic",
+      "S2 src 30cm"
+    ],
+    [
+      "B",
+      "harmonic",
+      "S5 src 30cm cont"
+    ],
+    [
+      "C",
+      "ar1",
+      "S2 src 30cm"
+    ],
+    [
+      "C",
+      "ar1",
+      "S5 src 30cm cont"
+    ],
+    [
+      "C",
+      "harmonic",
+      "S2 src 30cm"
+    ],
+    [
+      "C",
+      "harmonic",
+      "S5 src 30cm cont"
+    ]
+  ],
+  "grid_expanded": false,
+  "objective": "mean over 12 cells of (median A1 + median A2)/2, failures=0 dB",
+  "rule_sha256": "b92381bf35e66d588321bf8110b7eab021aebf264c795731922d2cd999f49896",
+  "seeds": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619
+  ],
+  "selected": {
+    "D1 FD-FxNLMS + det": {
+      "K": 8,
+      "boundary_axes": {
+        "K": true,
+        "mu_hi": true
+      },
+      "failures": 4,
+      "kind": "fixed_binwise",
+      "mu_hi": 0.6,
+      "multiplier": 2,
+      "on_grid_boundary": true,
+      "params": {
+        "K": 8,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 1
+      },
+      "score": -10.006551037676594
+    },
+    "D2 switching FD-FxNLMS + det": {
+      "K": 32,
+      "boundary_axes": {
+        "K": false,
+        "mu_hi": true
+      },
+      "failures": 0,
+      "kind": "fixed_binwise",
+      "mu_hi": 0.6,
+      "multiplier": 2,
+      "on_grid_boundary": true,
+      "params": {
+        "K": 32,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 2
+      },
+      "score": -10.225863228953086
+    },
+    "D4 FD-FxNLMS + CUSUM": {
+      "K": 8,
+      "boundary_axes": {
+        "K": true,
+        "mu_hi": true
+      },
+      "failures": 11,
+      "kind": "fixed_binwise",
+      "mu_hi": 0.6,
+      "multiplier": 2,
+      "on_grid_boundary": true,
+      "params": {
+        "K": 8,
+        "cusum_h": 5,
+        "cusum_k": 32,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 4
+      },
+      "score": -9.62111463220628
+    }
+  },
+  "tie_break": "smaller mu_hi, then smaller K; exact unrounded objective"
+}

@@ -15,8 +15,7 @@ OUT = ROOT / 'results/final_eval_holdout'
 SEEDS = range(800, 840)
 SELECTED = json.loads((ev.SEL / 'selected_e.json').read_text())['selected']
 METHODS = {m: (ev.GRID[m][0], ev.GRID[m][1][i]) for m, i in SELECTED.items()}
-# record labels of PCG-WLS / PCG-WLS (multi-window) in results/ (former names, see ffanc_norm.naming)
-METHODS.update({'E-PCG': ('PCG-WLS-F', ev.MAIN), 'E-PCG bank': ('PCG-WLS-F', ev.BANK)})
+METHODS.update({'E-PCG': ('E-PCG-F', ev.MAIN), 'E-PCG bank': ('E-PCG-F', ev.BANK)})
 
 
 def run_one(m, nz, sc, sd, events=None):
@@ -81,7 +80,7 @@ def provenance():
     import platform, subprocess
     from importlib.metadata import version
     OUT.mkdir(parents=True,exist_ok=True)
-    rule=(ROOT/'docs/current/REVISION_RULE_9.md').read_text()
+    rule=(ROOT/'docs/archive/pre-2026-11-13/REVISION_RULE_9.md').read_text()
     p={'commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
        'rule':rule, 'rule_sha256':hashlib.sha256(rule.encode()).hexdigest(),
        'seeds':[800,839], 'python':platform.python_version(),

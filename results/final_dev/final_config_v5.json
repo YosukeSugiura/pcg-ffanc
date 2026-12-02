@@ -1,0 +1,36 @@
+{
+ "name": "E-PCG-M v5",
+ "decided": "2026-10-20 (evening), on tuning seeds 300-309 (results/param_dev/v5cand_vs_v4.md); supersedes final_config_v4.json (kept)",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "flags": {
+  "mem_bank": [
+   8,
+   32
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 8,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof"
+ },
+ "changes_vs_v4": "Parameter reduction (PARAMETERS_v4.md R1+R2+R4): SHRINK step in confidence-set form at one level alpha_s = 0.01 (u-constancy and controller-constancy tests at alpha_s, profile set at alpha_s 2^-(k+1) for attempt k = alpha spending, no u = 0 LRT, no edge rule, no retry count); search range D + one grid step; check window n = 4 Lg (dof of each half >= Lg). Removed constants: sid_lrt, sid_chow, sid_wchow, sid_edge, sid_retry, sid_T = 0.25 s, range 1.2 D. Tuning seeds: better or equal in 14/16 cells (mean -0.12 dB), AR1 S4 +0.44 dB worse.",
+ "not_adopted": "R3 (solver by statistical tolerance only): AR1 S4 +0.5 dB, harmonic cost +35..145 %"
+}

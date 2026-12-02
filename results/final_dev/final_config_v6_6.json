@@ -1,0 +1,71 @@
+{
+ "name": "E-PCG-M v6.6",
+ "decided": "2026-10-27 on tuning seeds 300-309, 600-619 (results/strict_tune/, results/strict_stress/), rule fixed before the runs: adopt robust_bound_dx = 0.15 if 0 failures (strict criterion: 0.5 s window NR > 0 dB or simulator flag, T = 5 s) in the five protocol cells and the three stress cells (|dx| = D_old = 0.1 m along the speaker axis), both references, and the mean post-reference NR over the 10 normal cell x noise combinations is not worse than v6.5 by more than 0.3 dB. Result: 0/480 failures (v6.5: 12 in the stress cells), mean NR +0.15 dB (worst harmonic S6 +0.88 dB). The evaluation seeds (480-519) were run with this value before the tuning check (0/400 failures, results/tradeoff_v2/), see docs/current/STRICT_FAILURE.md.",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 512,
+  "fft_length": 1024
+ },
+ "changes_vs_v6_4": [
+  "cg_stat_exactJ = True"
+ ],
+ "flags": {
+  "L_hops": 48,
+  "J": 6,
+  "loc_step": 12,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof2.2",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "sid_s2pre": true,
+  "sid_s2pre_fb": "dof3",
+  "sid_s2pre_fix": true,
+  "sid_consist": 1e-07,
+  "sid_consist_every": 8,
+  "sid_consist_mode": "pre",
+  "sid_consist_anchor": "hop",
+  "sid_post_space": [
+   2,
+   4
+  ],
+  "pre_window": "bartlett_s",
+  "cg_stat_exactJ": true,
+  "robust_bound_dx": 0.15
+ },
+ "changes_vs_v6_5": [
+  "robust_bound_dx = 0.15 (was the default 0.1 of the base): robustness range and SHRINK search range"
+ ]
+}

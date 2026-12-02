@@ -1,0 +1,292 @@
+{
+  "main_seeds_executed": false,
+  "sets": [
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "smoke_seconds": 41.86731923499974,
+      "shard_hours": 3.5907955353121563,
+      "methods": {
+        "proposed": 2.7010471899993718,
+        "FD-FxNLMS": 0.1203723020007601,
+        "MFBLMS": 0.12246936299925437,
+        "convex FD-FxNLMS": 0.23079913100082194,
+        "FDKF": 0.14530153799933032,
+        "D1 FD-FxNLMS + det": 0.12160196399963752,
+        "D2 switching FD-FxNLMS + det": 0.2332089729989093,
+        "D3 FDKF + det": 0.21553357300035714,
+        "RLS": 6.658621788999881,
+        "VFF-RLS": 5.170848478001062,
+        "RLS + CUSUM": 6.248527408999507,
+        "RLS + det": 5.9282032850005635,
+        "SFTF-H + det": 3.7018246810002893,
+        "abl_old_apcg": 2.2341659719986637,
+        "abl_tailgain": 3.852222065001115,
+        "abl_restart": 2.2916313929999887,
+        "abl_no_detector": 1.6398761279997416
+      }
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 02cm"
+      ],
+      "smoke_seconds": 46.27178357400044,
+      "shard_hours": 2.158375980128864,
+      "methods": {
+        "proposed": 2.2554333680000127,
+        "FD-FxNLMS": 0.17511138500049128,
+        "MFBLMS": 0.18116048099909676,
+        "convex FD-FxNLMS": 0.31021835199862835,
+        "FDKF": 0.21706966400051897,
+        "D1 FD-FxNLMS + det": 0.1672745469986694,
+        "D2 switching FD-FxNLMS + det": 0.26900953100084735,
+        "D3 FDKF + det": 0.22522139299871924,
+        "RLS": 5.9237660670005425,
+        "VFF-RLS": 6.291901130998667,
+        "RLS + CUSUM": 12.089849289000995,
+        "RLS + det": 7.557765019999351,
+        "SFTF-H + det": 1.5566599829999177,
+        "abl_old_apcg": 2.416429834000155,
+        "abl_tailgain": 2.8159634650000953,
+        "abl_restart": 2.173191833999226,
+        "abl_no_detector": 1.427793863000261
+      }
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 1mps"
+      ],
+      "smoke_seconds": 36.691539215999,
+      "shard_hours": 1.3249035729288112,
+      "methods": {
+        "proposed": 4.54879407000044,
+        "FD-FxNLMS": 0.2787261920002493,
+        "MFBLMS": 0.3131186690006871,
+        "convex FD-FxNLMS": 0.4643206589989859,
+        "FDKF": 0.4921487529991282,
+        "D1 FD-FxNLMS + det": 0.33812227099951997,
+        "D2 switching FD-FxNLMS + det": 0.4135992179999448,
+        "D3 FDKF + det": 0.3791286849991593,
+        "RLS": 6.4435588129999815,
+        "VFF-RLS": 6.258074956998826,
+        "RLS + CUSUM": 5.214712167000471,
+        "RLS + det": 4.99946849799926,
+        "SFTF-H + det": 6.235186419000456
+      }
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "smoke_seconds": 32.946102330999565,
+      "shard_hours": 1.5661234804399364,
+      "methods": {
+        "proposed": 2.124742210999102,
+        "FD-FxNLMS": 0.20245495299968752,
+        "MFBLMS": 0.2007667109992326,
+        "convex FD-FxNLMS": 0.2951648460002616,
+        "FDKF": 0.23666005199993378,
+        "D1 FD-FxNLMS + det": 0.18938619400069,
+        "D2 switching FD-FxNLMS + det": 0.2495287689998804,
+        "D3 FDKF + det": 0.21669637500053796,
+        "RLS": 4.401733916000012,
+        "VFF-RLS": 4.634879250999802,
+        "RLS + CUSUM": 5.585604517998945,
+        "RLS + det": 4.444813517000512,
+        "SFTF-H + det": 1.3629202270003589,
+        "abl_old_apcg": 2.4571980639993853,
+        "abl_tailgain": 2.5943055320003623,
+        "abl_restart": 2.0028922929996043,
+        "abl_no_detector": 1.4725355320006202
+      }
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "smoke_seconds": 44.44446640299975,
+      "shard_hours": 2.0771618836399446,
+      "methods": {
+        "proposed": 3.076004410999303,
+        "FD-FxNLMS": 0.30457280700102274,
+        "MFBLMS": 0.30052817499927187,
+        "convex FD-FxNLMS": 0.3917563360009808,
+        "FDKF": 0.31926090600063617,
+        "D1 FD-FxNLMS + det": 0.28361654299988004,
+        "D2 switching FD-FxNLMS + det": 0.3441689960000076,
+        "D3 FDKF + det": 0.3260657450009603,
+        "RLS": 6.097853481000129,
+        "VFF-RLS": 5.319588697000654,
+        "RLS + CUSUM": 6.645710635999421,
+        "RLS + det": 5.979793504000554,
+        "SFTF-H + det": 3.9445438900002046,
+        "abl_old_apcg": 2.7632538830002886,
+        "abl_tailgain": 3.650380289000168,
+        "abl_restart": 2.469513668000218,
+        "abl_no_detector": 1.8869992180007102
+      }
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-5"
+      ],
+      "smoke_seconds": 95.050606453,
+      "shard_hours": 1.465228922189836,
+      "methods": {
+        "proposed": 2.818772541000726,
+        "FD-FxNLMS": 0.12736869400032447,
+        "MFBLMS": 0.15781767400039826,
+        "convex FD-FxNLMS": 0.20514310899852717,
+        "FDKF": 0.18784481499824324,
+        "D1 FD-FxNLMS + det": 0.1449351139999635,
+        "D2 switching FD-FxNLMS + det": 0.2865253780000785,
+        "D3 FDKF + det": 0.21180634899974393,
+        "RLS": 5.355298428999959,
+        "VFF-RLS": 5.588384149999911,
+        "RLS + CUSUM": 5.8470230200000515,
+        "RLS + det": 5.457523679999213,
+        "SFTF-H + det": 3.882659920000151
+      }
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm",
+        0.1
+      ],
+      "smoke_seconds": 24.814134615999137,
+      "shard_hours": 1.7561279067954536,
+      "methods": {
+        "proposed": 2.7351697349986352,
+        "FD-FxNLMS": 0.11177861499891151,
+        "MFBLMS": 0.13196262199926423,
+        "convex FD-FxNLMS": 0.19292312099969422,
+        "FDKF": 0.15805347800051095,
+        "D1 FD-FxNLMS + det": 0.128057213001739,
+        "D2 switching FD-FxNLMS + det": 0.19422559300073772,
+        "D3 FDKF + det": 0.1590682090009068,
+        "RLS": 4.178936008000164,
+        "VFF-RLS": 4.281240837000951,
+        "RLS + CUSUM": 4.400902887999109,
+        "RLS + det": 4.224936881000758,
+        "SFTF-H + det": 3.7623977679995733
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "set": "E-A",
+      "parity": 0,
+      "hours": 3.5907955353121563
+    },
+    {
+      "set": "E-A",
+      "parity": 1,
+      "hours": 3.5907955353121563
+    },
+    {
+      "set": "E-SW",
+      "parity": 0,
+      "hours": 2.158375980128864
+    },
+    {
+      "set": "E-SW",
+      "parity": 1,
+      "hours": 2.158375980128864
+    },
+    {
+      "set": "E-SP",
+      "parity": 0,
+      "hours": 1.3249035729288112
+    },
+    {
+      "set": "E-SP",
+      "parity": 1,
+      "hours": 1.3249035729288112
+    },
+    {
+      "set": "E-B",
+      "parity": 0,
+      "hours": 1.5661234804399364
+    },
+    {
+      "set": "E-B",
+      "parity": 1,
+      "hours": 1.5661234804399364
+    },
+    {
+      "set": "E-C",
+      "parity": 0,
+      "hours": 2.0771618836399446
+    },
+    {
+      "set": "E-C",
+      "parity": 1,
+      "hours": 2.0771618836399446
+    },
+    {
+      "set": "E-MM",
+      "parity": 0,
+      "hours": 1.465228922189836
+    },
+    {
+      "set": "E-MM",
+      "parity": 1,
+      "hours": 1.465228922189836
+    },
+    {
+      "set": "E-SE",
+      "parity": 0,
+      "hours": 1.7561279067954536
+    },
+    {
+      "set": "E-SE",
+      "parity": 1,
+      "hours": 1.7561279067954536
+    }
+  ],
+  "schedules": [
+    {
+      "parallel_shards": 1,
+      "wall_hours": 27.877434562870008
+    },
+    {
+      "parallel_shards": 2,
+      "wall_hours": 13.938717281435
+    },
+    {
+      "parallel_shards": 4,
+      "wall_hours": 7.126564917137555
+    },
+    {
+      "parallel_shards": 7,
+      "wall_hours": 4.915699108240967
+    },
+    {
+      "parallel_shards": 14,
+      "wall_hours": 3.5907955353121563
+    }
+  ],
+  "assumption": "one 300 cell per set, linear per-cell extrapolation; no resource contention"
+}

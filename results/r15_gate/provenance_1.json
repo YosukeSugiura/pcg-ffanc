@@ -1,0 +1,31 @@
+{
+  "shard": 1,
+  "start": 1794528238.8809993,
+  "commit": "58bcffb5e9b704772cfe942114edf8fe436dd499",
+  "rule_sha256": "aecac22083ff7f0c1f191e94bbdc514b3cbb514b2606c935a394106ed7948558",
+  "epcg_sha256": "14938599ebb0009f9113c934cca29596308b4d69ea9a5704747e00d43aa6a6a9",
+  "config_sha256": {
+    "v2": "aab4a80cfcddd051d5b9fdfa8240227afb42faff5d03e622289d32a7f961e814",
+    "v2T": "d2cab27783a99a2a3eabed436e02a62b534bcbdb5621104a709447235bac3f14",
+    "v2TN": "b1f439717f168f8b996969bbb838d45a3068271e6b9a0f55503d291481b7d792"
+  },
+  "script_sha256": "fe4ebf9a02e0ce0474ddac21a0f9717d060ef04c005c87b3adc4dfd3a0afffb6",
+  "preflight_sha256": "167a9b68f288ad28214e1bc9ec758e813f4a44cff310ab5a9d0d38912db7f6ac",
+  "python": "3.13.5",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pyroomacoustics": "0.10.1",
+    "numba": "0.68.1",
+    "soundfile": "0.14.0"
+  },
+  "threads": {
+    "PRA_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "RLS_FAST": "1"
+  },
+  "end": 1794528625.1561115,
+  "elapsed_s": 386.2751121520996
+}

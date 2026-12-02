@@ -1,0 +1,68 @@
+{
+ "name": "E-PCG-M v6.4",
+ "decided": "2026-10-24 on tuning seeds 300-309 (results/v6_4_dev/, experiments/dev_v6_length.py config C5bs), before any run of this configuration on the evaluation seeds 440-479. Cost reduction of v6.3: (C) post-acceptance confirmations every 4 x fsT/2 after 2, (D) consistency detector every 8 hops, (E) Bartlett-tapered preconditioner symbol outside the growing window. Tuning seeds vs v6.3: flops -19 % (AR1 S8), -35 % (harmonic S8), -13..-22 % (moving cells); harmonic S8 tail -0.03 dB (p < .01); AR1 S3 +0.06 (p .16), S4 +0.02 (p .03); harmonic S6 +0.21 (n.s.). Rejected: drop of the short member (B), long-member schedule (A, also with E), Bartlett during the growing window, one-shot Whittle solve. COST_REDUCTION.md.",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 512,
+  "fft_length": 1024
+ },
+ "changes_vs_v6_3": [
+  "sid_post_space = (2, 4)",
+  "sid_consist_every = 8",
+  "pre_window = 'bartlett_s'"
+ ],
+ "flags": {
+  "L_hops": 48,
+  "J": 6,
+  "loc_step": 12,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof2.2",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "sid_s2pre": true,
+  "sid_s2pre_fb": "dof3",
+  "sid_s2pre_fix": true,
+  "sid_consist": 1e-07,
+  "sid_consist_every": 8,
+  "sid_consist_mode": "pre",
+  "sid_consist_anchor": "hop",
+  "sid_post_space": [
+   2,
+   4
+  ],
+  "pre_window": "bartlett_s"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "name": "E-PCG-M v6",
+ "decided": "2026-10-24 on tuning seeds 300-309 (results/v6_dev/, experiments/dev_v6_length.py config C4g), before any run on the evaluation seeds. Target cells: stationary (S8) and mic moves (S3, S4, S6). Tuning-seed result: better than the best baseline in all 8 target cells (diff -0.57 .. -4.45 dB, Wilcoxon p <= 0.027).",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 384,
+  "fft_length": 768
+ },
+ "changes_vs_v5_3": [
+  "M = 384 (Theorem B: M* ~ 470-510 AR1, 250-380 harmonic; one length for both noises)",
+  "windows x1.5 (J 6 -> n_J = 768 > M, bank [12, 48], L_hops 48, k_hops 24, k_first_hops 6, loc_step 12)",
+  "cg_stat_mindof = 'M' (bug fix: the statistical PCG stopping rule stopped before the first iteration while n <= M -> no control at start-up)",
+  "grow_len = 'half' (control solve on the first n // 2 taps while n < 2M: residual dof >= M_eff)"
+ ],
+ "not_adopted": "M = 512 (C2/C2f/C2g: harmonic mic moves worse), long bank member 192 hops (C3: mic moves worse)",
+ "flags": {
+  "mem_bank": [
+   12,
+   48
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof3",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "J": 6,
+  "L_hops": 48,
+  "k_hops": 24,
+  "k_first_hops": 6,
+  "loc_step": 12,
+  "cg_stat_mindof": "M",
+  "grow_len": "half"
+ },
+ "review_2026-10-24": "NOT the final configuration. The freeze used the whole-run NR for S8 (the protocol metric is the steady-state tail) and no equal-M RLS / VFF-RLS baselines; under the protocol metric C4g ties FD-FxNLMS (M=512) on AR1 S8 (+0.04 dB) and loses to RLS (M=512) / VFF-RLS (M=384) on S8. Runs of this configuration on seeds 320-359 (results/final_protocol_v6) were not inspected and must not be used for selection."
+}

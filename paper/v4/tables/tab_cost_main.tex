@@ -1,0 +1,23 @@
+\begin{tabular}{lcccc}
+\hline
+ & \multicolumn{2}{c}{Operations [millions]} & \multicolumn{2}{c}{Ratio}\\
+Method & mean & max & mean & max\\
+\hline
+Proposed & 2.6 & 26 & 1.0 & 1.0\\
+\hline
+FD-FxNLMS & 0.28 & 0.29 & 0.11 & 0.011\\
+MFBLMS & 0.33 & 0.34 & 0.13 & 0.013\\
+Convex FD-FxNLMS & 1.7 & 1.7 & 0.64 & 0.065\\
+FDKF & 0.94 & 0.95 & 0.36 & 0.037\\
+\hline
+FD-FxNLMS+det & 0.73 & 10 & 0.28 & 0.40\\
+S-FD-FxNLMS+det & 2.1 & 12 & 0.81 & 0.46\\
+\hline
+RLS & 168 & 168 & 64 & 6.6\\
+VFF-RLS & 179 & 179 & 68 & 7.0\\
+RLS+CUSUM & 185 & $3.1\times10^{4}$ & 71 & $1.2\times10^{3}$\\
+\hline
+RLS+det & 168 & 178 & 64 & 7.0\\
+SFTF-H+det & 11 & 156 & 4.1 & 6.1\\
+\hline
+\end{tabular}

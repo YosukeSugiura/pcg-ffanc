@@ -1,0 +1,42 @@
+{
+  "no_late_shrink": {
+    "set": {},
+    "unset": [
+      "ns_late",
+      "ns_var"
+    ]
+  },
+  "tail_zero": {
+    "set": {},
+    "unset": [
+      "wt_tail",
+      "ns_late",
+      "ns_var"
+    ]
+  },
+  "shrink_from_start": {
+    "set": {
+      "adapt": "nested",
+      "ns_bstart": "tau",
+      "ns_target": "A",
+      "ns_var": "B"
+    },
+    "unset": [
+      "wt_tail",
+      "ns_late"
+    ]
+  },
+  "shrink_from_start_tailgain": {
+    "set": {
+      "adapt": "nested",
+      "ns_bstart": "tau",
+      "ns_target": "A",
+      "ns_tail": "gain",
+      "ns_tail_ws": false
+    },
+    "unset": [
+      "wt_tail",
+      "ns_late"
+    ]
+  }
+}

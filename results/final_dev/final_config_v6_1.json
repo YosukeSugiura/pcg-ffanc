@@ -1,0 +1,60 @@
+{
+ "name": "E-PCG-M v6.1",
+ "decided": "2026-10-24 on tuning seeds 300-309 (results/v6_dev/, experiments/dev_v6_length.py config C2Li), before any run of this configuration on the evaluation seeds 320-359. Target cells: stationary (S8) and mic moves (S3, S4, S6). Tuning-seed result (protocol metric: S8 steady-state tail, moving cells post-change NR, diverged = 0 dB): S8 tie with equal-M exact LS (AR1 -0.05 dB vs RLS M=512, harmonic +0.01 dB vs VFF-RLS M=384), mic moves better than the best baseline; whole-run S8 better (AR1 -1.12, harmonic -0.43 dB).",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 512,
+  "fft_length": 1024
+ },
+ "changes_vs_v5_3": [
+  "M = 512 (Theorem B length rule)",
+  "windows x1.5 (J 6, bank [12, 48], L_hops 48, k_hops 24, k_first_hops 6, loc_step 12)",
+  "long memory member (mem_bank [12, 48, 1000], mem_primary 48: detector decoupled from the memory)",
+  "cg_stat_mindof = 'M' (start-up bug fix)",
+  "grow_len = 'half' (growing window)",
+  "steady_every 1, k_steady 4 (steady-state PCG iterations)"
+ ],
+ "not_adopted": "v6 = C4g (M = 384; frozen on a wrong S8 metric, withdrawn); sid_sub (change-adapted subspace check: faster release, no NR gain, docs/current/SUBSPACE_CHECK.md)",
+ "flags": {
+  "L_hops": 48,
+  "J": 6,
+  "loc_step": 12,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof3",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half"
+ }
+}

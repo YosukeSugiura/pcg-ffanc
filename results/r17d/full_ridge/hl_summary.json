@@ -1,0 +1,4 @@
+{"source": "origin/r17d-out/full-ridge 3fa71351, results/r17d/full_ridge/eval_1000_1039.jsonl",
+ "definition": "per condition (23, Room A E-A and E-SW), HL estimate (median of Walsh averages) of A1(variant) - A1(proposed) = attenuation difference proposed minus variant",
+ "A1": {"n": 23, "median_hl": 1.1798, "min_hl": 0.0, "max_hl": 3.6149, "ci_above0_att": 19, "ci_below0_att": 0},
+ "A2": {"n": 23, "median_hl": 0.0247, "min_hl": 0.0, "max_hl": 0.2062}}

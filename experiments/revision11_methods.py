@@ -1,4 +1,4 @@
-"""Revision 11 (docs/current/REVISION_RULE_11.md, fixed 2026-11-07): method definitions, GRID11, ablation variants and
+"""Revision 11 (docs/archive/pre-2026-11-13/REVISION_RULE_11.md, fixed 2026-11-07): method definitions, GRID11, ablation variants and
 the shared run / record / event helpers. eval_v2.GRID and results/protocol_v2_sel/selected_e.json are only read.
 
 Nothing here changes an existing method: new behaviour sits behind the new flags 'mod' (fixed_binwise), 'SW-FBLMS'
@@ -19,13 +19,13 @@ import eval_v2 as ev
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / 'results'
-RULE = ROOT / 'docs/current/REVISION_RULE_11.md'
+RULE = ROOT / 'docs/archive/pre-2026-11-13/REVISION_RULE_11.md'
 RULE_SHA256 = '6ba432af58880a94d6915beab8f7183af645b706bff37b959d4acdd6519bf270'
 # Rule 11a (corrections fixed before any tuning / evaluation run; commit 06a4a66). Checked at every job start (c1 / c8).
-RULE11A = ROOT / 'docs/current/REVISION_RULE_11a.md'
+RULE11A = ROOT / 'docs/archive/pre-2026-11-13/REVISION_RULE_11a.md'
 RULE11A_SHA256 = '6d26fe9394c9bcba244065171812ddc6e5418689be89a13609ac16db4c077563'
 # Rule 11b (environment classes, PRA_NUM_THREADS, in-environment comparisons; commit 4064555). Checked with 11 / 11a.
-RULE11B = ROOT / 'docs/current/REVISION_RULE_11b.md'
+RULE11B = ROOT / 'docs/archive/pre-2026-11-13/REVISION_RULE_11b.md'
 RULE11B_SHA256 = '2e12b3cde994ac28cfc4cbc4f0248161dc2bc111e9a280fdafae83ddd548663e'
 H = ev.H; TT = ev.TT
 TUNE = list(ev.TUNE)                       # 300-309 + 600-619
@@ -379,30 +379,13 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def rule_matches(path, fixed_sha256):
-    """True if the rule file on disk is the fixed version: its digest equals the fixed digest, or (public release) the
-    file is the redacted copy listed in REDACTION_MANIFEST.json with that fixed digest as its original."""
-    path = Path(path)
-    if not path.exists():
-        return False
-    actual = sha256(path)
-    if actual == fixed_sha256:
-        return True
-    manifest = ROOT / 'REDACTION_MANIFEST.json'
-    if not manifest.exists():
-        return False
-    item = json.loads(manifest.read_text())['files'].get(path.resolve().relative_to(ROOT).as_posix())
-    return bool(item) and item['original_sha256'] == fixed_sha256 and item['release_sha256'] == actual
-
-
 def check_rules():
-    """Rule 11, 11a and 11b on disk = the fixed versions (Rule 11a Sec. 3.3 c1 / c8, Rule 11b Sec. 8 c9).
-    In the public release the rule files are redacted copies; rule_matches accepts them via REDACTION_MANIFEST.json."""
-    if not rule_matches(RULE, RULE_SHA256):
+    """Rule 11, 11a and 11b on disk = the fixed versions (Rule 11a Sec. 3.3 c1 / c8, Rule 11b Sec. 8 c9)."""
+    if sha256(RULE) != RULE_SHA256:
         raise ValueError('REVISION_RULE_11.md differs from the fixed version')
-    if not rule_matches(RULE11A, RULE11A_SHA256):
+    if not RULE11A.exists() or sha256(RULE11A) != RULE11A_SHA256:
         raise ValueError(f'REVISION_RULE_11a.md missing or differs from the fixed version (sha256 {RULE11A_SHA256})')
-    if not rule_matches(RULE11B, RULE11B_SHA256):
+    if not RULE11B.exists() or sha256(RULE11B) != RULE11B_SHA256:
         raise ValueError(f'REVISION_RULE_11b.md missing or differs from the fixed version (sha256 {RULE11B_SHA256})')
     return True
 
@@ -530,9 +513,9 @@ def provenance_dict(extra=None, scripts=()):
     cls = env_class(machine)
     d = {'commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
          'git_status_porcelain': subprocess.check_output(['git', 'status', '--porcelain'], cwd=ROOT, text=True),
-         'rule': 'docs/current/REVISION_RULE_11.md', 'rule_sha256': RULE_SHA256,
-         'rule11a': 'docs/current/REVISION_RULE_11a.md', 'rule11a_sha256': RULE11A_SHA256,
-         'rule11b': 'docs/current/REVISION_RULE_11b.md', 'rule11b_sha256': RULE11B_SHA256,
+         'rule': 'docs/archive/pre-2026-11-13/REVISION_RULE_11.md', 'rule_sha256': RULE_SHA256,
+         'rule11a': 'docs/archive/pre-2026-11-13/REVISION_RULE_11a.md', 'rule11a_sha256': RULE11A_SHA256,
+         'rule11b': 'docs/archive/pre-2026-11-13/REVISION_RULE_11b.md', 'rule11b_sha256': RULE11B_SHA256,
          'holdout_base': holdout_base_label(), 'machine': machine, 'pra_threads': machine['pra_num_threads'],
          'env_class': cls, 'tuning_events_source': 'env' if cls == 'K' else 'cache',
          'outer_reference': {b: ('rerun' if b in reference_bases(cls) else 'recorded') for b in EXISTING_SCORE},
@@ -543,7 +526,7 @@ def provenance_dict(extra=None, scripts=()):
          'written': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
          'scripts_sha256': {str(Path(s).relative_to(ROOT)): sha256(s) for s in
                             [Path(__file__), ROOT / 'experiments/prototype_new_algorithms.py',
-                             ROOT / 'src/ffanc_norm/fd_fxnlms.py', ROOT / 'src/ffanc_norm/pcg_wls.py', *scripts]}}
+                             ROOT / 'src/ffanc_norm/fd_fxnlms.py', ROOT / 'src/ffanc_norm/epcg.py', *scripts]}}
     if extra:
         d.update(extra)
     return d

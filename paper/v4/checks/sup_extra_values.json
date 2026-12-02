@@ -1,0 +1,45 @@
+{
+ "oracle_conditions": 10,
+ "No stage-2 test, 0 PCG iterations": {
+  "n": 678,
+  "median": 8.744348393574297,
+  "max": 9.566541164658636,
+  "above": 0.0
+ },
+ "No stage-2 test, 1 PCG iteration": {
+  "n": 82,
+  "median": 12.011804216867471,
+  "max": 12.678392570281124,
+  "above": 0.0
+ },
+ "No stage-2 test, 2 PCG iterations": {
+  "n": 731,
+  "median": 15.38397891566265,
+  "max": 16.204256024096384,
+  "above": 0.5471956224350205
+ },
+ "No stage-2 test, 3 or more PCG iterations": {
+  "n": 169,
+  "median": 18.791918674698795,
+  "max": 46.6768202811245,
+  "above": 80.4733727810651
+ },
+ "Stage-2 test without detection": {
+  "n": 20,
+  "median": 157.7969984939759,
+  "max": 159.1847781124498,
+  "above": 100.0
+ },
+ "Detection frame": {
+  "n": 4,
+  "median": 230.1200843373494,
+  "max": 232.78173694779116,
+  "above": 100.0
+ },
+ "Recovery phase, other frames": {
+  "n": 188,
+  "median": 86.89183032128514,
+  "max": 355.49738855421685,
+  "above": 100.0
+ }
+}

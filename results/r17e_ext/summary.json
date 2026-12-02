@@ -1,0 +1,4705 @@
+{
+  "restart_commit": "0dd76deb5b2d2362f232c16ebc97ec3e8ac67f3f",
+  "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976",
+  "extension_pairs": 1680,
+  "preflight": {
+    "E-SP": {
+      "set": "E-SP",
+      "checks": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "E-SP 1mps"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "E-SP 1mps"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "E-SP 0.125mps"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "same_system_fingerprint": false,
+      "old_provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "65b44fd017271e6cd5f073f04b90aa434bfbb2f1",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9",
+        "calibration_sha256": "21494bf4d0e749515c09fb4b01520ca260e8d0826afcdd98dc23aa6bc4393959",
+        "cpu_check": {
+          "rows": 40,
+          "max_delta_db": 0.0,
+          "reference_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "reference_sha256": "f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175",
+          "wall_s": 249.25812616499996
+        },
+        "set": "E-SP",
+        "seeds": [
+          1000,
+          1008,
+          1016,
+          1024,
+          1032
+        ],
+        "wall_s": 1217.381160345
+      },
+      "provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "c481dcd50609c0c1a59f07a8281d3a0257ad17e4",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      },
+      "rule17e_addendum_sha256": "2c25b3593204dc2e8dc6f6363f2c97268a6a407e4899c0d9453d617e7c158257",
+      "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976"
+    },
+    "E-B": {
+      "set": "E-B",
+      "checks": [
+        {
+          "cell": [
+            "B",
+            "ar1",
+            "S8 stationary"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.00035364388184966344,
+            "A2": -7.402078949780844e-12
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "B",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.003659737638843197,
+            "A2": 5.538680625249981e-12
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "B",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "B",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": -0.0008829068689131248,
+            "A2": 2.2717117076354043e-09
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "bitwise": false,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "same_system_fingerprint": false,
+      "old_provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "77aa4bcce9f24c729c6358d79dca230b00672d9f",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9",
+        "calibration_sha256": "21494bf4d0e749515c09fb4b01520ca260e8d0826afcdd98dc23aa6bc4393959",
+        "cpu_check": {
+          "rows": 40,
+          "max_delta_db": 3.9520575612073117e-07,
+          "reference_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "reference_sha256": "f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175",
+          "wall_s": 221.579360964
+        },
+        "set": "E-B",
+        "seeds": [
+          1000,
+          1008,
+          1016,
+          1024,
+          1032
+        ],
+        "wall_s": 1853.2793929850002
+      },
+      "provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "c481dcd50609c0c1a59f07a8281d3a0257ad17e4",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      },
+      "rule17e_addendum_sha256": "2c25b3593204dc2e8dc6f6363f2c97268a6a407e4899c0d9453d617e7c158257",
+      "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976"
+    },
+    "E-C": {
+      "comparison_version": 2,
+      "set": "E-C",
+      "checks": [
+        {
+          "cell": [
+            "C",
+            "ar1",
+            "S8 stationary"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 6.830787680200956e-05,
+            "A2": 2.4158453015843406e-13
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -5.851557018115338,
+              "new": -5.851488710238536
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -10.967355346749162,
+              "new": -10.96735534674892
+            },
+            "tp": {
+              "count": 311,
+              "first_position": 0,
+              "old": 1.2288029548358894,
+              "new": 1.228802954835889
+            },
+            "up": {
+              "count": 305,
+              "first_position": 0,
+              "old": 1.2288029548358894,
+              "new": 1.228802954835889
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "C",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 6.175174751454904e-05,
+            "A2": -2.2572876900994743e-10
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -7.025905693852543,
+              "new": -7.025843942105029
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -14.07207213419316,
+              "new": -14.072072134418889
+            },
+            "tp": {
+              "count": 312,
+              "first_position": 0,
+              "old": 1.1821670246022011,
+              "new": 1.1821670246022007
+            },
+            "up": {
+              "count": 299,
+              "first_position": 0,
+              "old": 1.1821670246022011,
+              "new": 1.1821670246022007
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "C",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": false,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "adaptation_flops": {
+              "count": 1,
+              "first_position": 197,
+              "old": 1027990.0,
+              "new": 1267660.0
+            },
+            "tp": {
+              "count": 279,
+              "first_position": 0,
+              "old": 1.1821670246022011,
+              "new": 1.1821670246022007
+            },
+            "up": {
+              "count": 270,
+              "first_position": 0,
+              "old": 1.1821670246022011,
+              "new": 1.1821670246022007
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "C",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": -2.794209308376594e-12,
+            "A2": -2.211564265053312e-12
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -10.028912826652034,
+              "new": -10.028912826654828
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -10.156967218291058,
+              "new": -10.15696721829327
+            },
+            "tp": {
+              "count": 311,
+              "first_position": 0,
+              "old": 1.2288029548358894,
+              "new": 1.228802954835889
+            },
+            "up": {
+              "count": 308,
+              "first_position": 0,
+              "old": 1.2288029548358894,
+              "new": 1.228802954835889
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "same_system_fingerprint": false,
+      "old_provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "77aa4bcce9f24c729c6358d79dca230b00672d9f",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9",
+        "calibration_sha256": "21494bf4d0e749515c09fb4b01520ca260e8d0826afcdd98dc23aa6bc4393959",
+        "cpu_check": {
+          "rows": 40,
+          "max_delta_db": 3.9520575612073117e-07,
+          "reference_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "reference_sha256": "f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175",
+          "wall_s": 217.96807163199998
+        },
+        "set": "E-C",
+        "seeds": [
+          1000,
+          1008,
+          1016,
+          1024,
+          1032
+        ],
+        "wall_s": 2047.0518836630001
+      },
+      "provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "c53823f764b418e47efd74c6e1d2227bce2ba822",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      },
+      "rule17e_addendum_sha256": "2c25b3593204dc2e8dc6f6363f2c97268a6a407e4899c0d9453d617e7c158257",
+      "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976"
+    },
+    "E-MM": {
+      "comparison_version": 2,
+      "set": "E-MM",
+      "checks": [
+        {
+          "cell": [
+            "M_MM",
+            "ar1",
+            "MM-5"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": -0.00014483770692486075,
+            "A2": 7.918998790046317e-12
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -4.395544066546332,
+              "new": -4.395688904253257
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -9.160426462024638,
+              "new": -9.16042646201672
+            },
+            "tp": {
+              "count": 301,
+              "first_position": 1,
+              "old": 0.12853071146252848,
+              "new": 0.12854797181471206
+            },
+            "up": {
+              "count": 295,
+              "first_position": 1,
+              "old": 0.09472601490497085,
+              "new": 0.09472601490497089
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "M_MM",
+            "harmonic",
+            "MM-5"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 3.194377770299184e-06,
+            "A2": 6.799538709856279e-11
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -12.045608787528689,
+              "new": -12.045605593150919
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -16.14664097805775,
+              "new": -16.146640977989755
+            },
+            "tp": {
+              "count": 311,
+              "first_position": 0,
+              "old": 0.04946425351351699,
+              "new": 0.04946425351351701
+            },
+            "up": {
+              "count": 306,
+              "first_position": 0,
+              "old": 0.04946425351351699,
+              "new": 0.04946425351351701
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        },
+        {
+          "cell": [
+            "M_MM",
+            "harmonic",
+            "MM-stair"
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": -1.701258334207978e-07,
+            "A2": -1.4644285784015665e-11
+          },
+          "fields_match": {
+            "A1": false,
+            "A2": false,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": false,
+            "up": false
+          },
+          "differences": {
+            "A1": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -7.321000656155915,
+              "new": -7.3210008262817485
+            },
+            "A2": {
+              "count": 1,
+              "first_position": null,
+              "old_missing": false,
+              "new_missing": false,
+              "old": -14.487724459978839,
+              "new": -14.487724459993483
+            },
+            "tp": {
+              "count": 312,
+              "first_position": 0,
+              "old": 0.04946425351351699,
+              "new": 0.04946425351351701
+            },
+            "up": {
+              "count": 302,
+              "first_position": 0,
+              "old": 0.04946425351351699,
+              "new": 0.04946425351351701
+            }
+          },
+          "bitwise": false,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "same_system_fingerprint": false,
+      "old_provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "77aa4bcce9f24c729c6358d79dca230b00672d9f",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9",
+        "calibration_sha256": "21494bf4d0e749515c09fb4b01520ca260e8d0826afcdd98dc23aa6bc4393959",
+        "cpu_check": {
+          "rows": 40,
+          "max_delta_db": 3.9520575612073117e-07,
+          "reference_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "reference_sha256": "f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175",
+          "wall_s": 202.24482474399997
+        },
+        "set": "E-MM",
+        "seeds": [
+          1000,
+          1008,
+          1016,
+          1024,
+          1032
+        ],
+        "wall_s": 1219.338846784
+      },
+      "provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "c53823f764b418e47efd74c6e1d2227bce2ba822",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      },
+      "rule17e_addendum_sha256": "2c25b3593204dc2e8dc6f6363f2c97268a6a407e4899c0d9453d617e7c158257",
+      "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976"
+    },
+    "E-SE": {
+      "set": "E-SE",
+      "checks": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary",
+            0.1
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary",
+            0.1
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont",
+            0.31622776601683794
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm",
+            0.1
+          ],
+          "seed": 1000,
+          "delta_db": {
+            "A1": 0.0,
+            "A2": 0.0
+          },
+          "fields_match": {
+            "A1": true,
+            "A2": true,
+            "adaptation_flops": true,
+            "common_flops": true,
+            "detections": true,
+            "fail": true,
+            "flag_stable": true,
+            "hops_full": true,
+            "method": true,
+            "noise": true,
+            "nonfinite_residual_hops": true,
+            "prm": true,
+            "restart_hops": true,
+            "room": true,
+            "scen": true,
+            "seed": true,
+            "tp": true,
+            "up": true
+          },
+          "bitwise": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "same_system_fingerprint": false,
+      "old_provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "77aa4bcce9f24c729c6358d79dca230b00672d9f",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9",
+        "calibration_sha256": "21494bf4d0e749515c09fb4b01520ca260e8d0826afcdd98dc23aa6bc4393959",
+        "cpu_check": {
+          "rows": 40,
+          "max_delta_db": 0.0,
+          "reference_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "reference_sha256": "f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175",
+          "wall_s": 157.878411996
+        },
+        "set": "E-SE",
+        "seeds": [
+          1000,
+          1008,
+          1016,
+          1024,
+          1032
+        ],
+        "wall_s": 1364.561147764
+      },
+      "provenance": {
+        "python": "3.13.18",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "c481dcd50609c0c1a59f07a8281d3a0257ad17e4",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      },
+      "rule17e_addendum_sha256": "2c25b3593204dc2e8dc6f6363f2c97268a6a407e4899c0d9453d617e7c158257",
+      "rule17e_ext_sha256": "1d0af758430ae41d1be9b2e71105a982d77723ef768c74c9f75ad6dfd5207976"
+    }
+  },
+  "comparisons": [
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R1 rig 10cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.008377361437664987,
+      "ci95": [
+        -0.018820932804676893,
+        0.0
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R1 rig 10cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -3.0323718870572947e-05,
+      "ci95": [
+        -0.00034685944636494434,
+        0.0001333805089061002
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.009929165951413577,
+      "ci95": [
+        -0.03354443567147314,
+        0.0023640588769672185
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0005439594207974352,
+      "ci95": [
+        -0.0017877173654188283,
+        0.00023508221735513146
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R3 rig 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.14946833575730123,
+      "ci95": [
+        -0.19429201463368528,
+        -0.0790817515044484
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "R3 rig 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.03660001195882323,
+      "ci95": [
+        -0.05261473922650706,
+        -0.023122868714969158
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S1 src 10cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.003697748646707133,
+      "ci95": [
+        -0.012015021840375617,
+        0.0021482160738148792
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S1 src 10cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0004282299106632692,
+      "ci95": [
+        -0.0012373531097575107,
+        0.0
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.005950697513766645,
+      "ci95": [
+        -0.0162157998491832,
+        0.005163495498575976
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 1.2285396282507577e-06,
+      "ci95": [
+        -0.0004979339146418127,
+        0.0004515971079065428
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.11592282242794116,
+      "ci95": [
+        -0.17935935131022734,
+        -0.07236593013944947
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.03862765831706971,
+      "ci95": [
+        -0.0547175182606523,
+        -0.02330306329975418
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S7 rd abrupt"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.00488290984802231,
+      "ci95": [
+        -0.008971158650812772,
+        -0.0006332212682445302
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S7 rd abrupt"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -9.763844772958663e-05,
+      "ci95": [
+        -0.0006696178575493761,
+        0.0004169807079135168
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R1 rig 10cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.008117082290803879,
+      "ci95": [
+        -0.01261672157829542,
+        -0.00411130218540201
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R1 rig 10cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0014097474797392096,
+      "ci95": [
+        -0.0025311178044642446,
+        -0.00036355817661792855
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.01214331104512123,
+      "ci95": [
+        -0.017114233656539746,
+        -0.008159631178404236
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0012671010975093822,
+      "ci95": [
+        -0.002092731255226532,
+        -0.00016819580207894091
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R3 rig 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.2488030293514405,
+      "ci95": [
+        -0.3274917726475719,
+        -0.18236296018220532
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "R3 rig 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.1066809241058655,
+      "ci95": [
+        -0.13299743846856682,
+        -0.07995520966887999
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S1 src 10cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.006515583230382482,
+      "ci95": [
+        -0.010407708813116855,
+        -0.0016068893384790783
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S1 src 10cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0010640103670178647,
+      "ci95": [
+        -0.0018100726784116006,
+        -0.00038599467624487267
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.009524642678234496,
+      "ci95": [
+        -0.01453393214679366,
+        -0.005537883420092982
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0009261250777905516,
+      "ci95": [
+        -0.0022083353747213152,
+        -6.281794817704135e-05
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.22285429422316128,
+      "ci95": [
+        -0.269293675328079,
+        -0.16667720512437434
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.10015589561372185,
+      "ci95": [
+        -0.1224868339320118,
+        -0.07346968225511574
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-A",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.020101624853924527
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0019864296555872824
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.006310304053004145
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.00015965407572515744
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.0031164658262841094,
+        0.0013131167107118813
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.0007051759770613231,
+        0.0001366034488957648
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.0016373955259548767,
+        0.004285007151600406
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.0013656579228893406,
+        0.0053265975402529975
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.0019081241477389987,
+      "ci95": [
+        -0.013092106300224948,
+        0.008378498484191255
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0002914310085908589,
+      "ci95": [
+        -0.0020663511523197784,
+        0.0012682252902198599
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.011824051210133302,
+      "ci95": [
+        -0.02328463433198813,
+        -0.0009015528759119817
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0033130008418411627,
+      "ci95": [
+        -0.005532692503237513,
+        -0.00135546517310825
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-B",
+      "cell": [
+        "B",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "ar1",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.005499740827192956,
+      "ci95": [
+        0.0,
+        0.015270576758544818
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0012865630673051243,
+      "ci95": [
+        -0.004295253101965102,
+        0.00033150196489971465
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.008252150177646356,
+      "ci95": [
+        -0.023245593625244254,
+        -3.000495088922861e-05
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.00010798617478213757,
+      "ci95": [
+        -0.0018481340950033173,
+        0.00291563796934291
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-C",
+      "cell": [
+        "C",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-10"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.012015498823824577,
+      "ci95": [
+        -0.001975859142976155,
+        0.02507863576556078
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-10"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 1.9668374104941933e-05,
+      "ci95": [
+        -0.0001732822715094784,
+        0.00016512409714763976
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-30"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.01651450756361722,
+      "ci95": [
+        0.0022123781438270207,
+        0.03273156790288795
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-30"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 6.487602307658769e-05,
+      "ci95": [
+        -4.7626760567354154e-05,
+        0.0002942080318728557
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-5"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.01865843149112756,
+      "ci95": [
+        0.006345124999814544,
+        0.032710166165569585
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-5"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 4.1739892571168724e-05,
+      "ci95": [
+        -0.0001439314072055886,
+        0.00023205379159462185
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-stair"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.006545675091348225,
+      "ci95": [
+        -0.011559359321356757,
+        0.017647302518995822
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "ar1",
+        "MM-stair"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.003953345948181752,
+      "ci95": [
+        -0.019775029348701567,
+        -0.0004888424158520088
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-10"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.002110663381755362,
+      "ci95": [
+        -0.011191004770383373,
+        0.007746490181139265
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-10"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.000713810226889322,
+      "ci95": [
+        -0.002305768424504251,
+        0.0015555226910439757
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-30"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.0002931326641089915,
+      "ci95": [
+        -0.009031965638156336,
+        0.00968520406026685
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-30"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0004925590639071054,
+      "ci95": [
+        -0.0020653968680129473,
+        0.0008992120606858833
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-5"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 8.995286590329776e-05,
+      "ci95": [
+        -0.010174284863118999,
+        0.008390623254634022
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-5"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0005042556876810877,
+      "ci95": [
+        -0.0015116376423662814,
+        0.000565148584166827
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-stair"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.07275923183153621,
+      "ci95": [
+        -0.1290075578937766,
+        -0.022419331566582452
+      ]
+    },
+    {
+      "set": "E-MM",
+      "cell": [
+        "M_MM",
+        "harmonic",
+        "MM-stair"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.017201043189436493,
+      "ci95": [
+        -0.03972561466732307,
+        0.003867182635411987
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.007647858076734515,
+      "ci95": [
+        -0.019150781392309767,
+        0.004939419916148324
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.00015337781119750815,
+      "ci95": [
+        -0.0009372365768620661,
+        0.0004376522477680389
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.006811426626993189,
+      "ci95": [
+        -0.017441650762011207,
+        0.0020475756352036356
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 4.486542859449827e-05,
+      "ci95": [
+        -0.001175725368858238,
+        0.001138907629806063
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.11767762250502267,
+      "ci95": [
+        -0.17751604052805892,
+        -0.05233399399806425
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.03927077412571345,
+      "ci95": [
+        -0.05401413563901036,
+        -0.02401112859413601
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.10758509065954103,
+      "ci95": [
+        -0.163389553874433,
+        -0.04102941961679729
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.04168595848533796,
+      "ci95": [
+        -0.061496352949318656,
+        -0.03235620178672738
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.010564259706622892,
+      "ci95": [
+        -0.015568390393011023,
+        -0.005246757483844178
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.00021342714762528914,
+      "ci95": [
+        -0.0012310014512735279,
+        0.0008583060476645699
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.000109601288980965,
+      "ci95": [
+        -0.005210162689997411,
+        0.005326342022843988
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.00039910528611386553,
+      "ci95": [
+        -0.0012887771538068193,
+        0.0005948564916513632
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.23285898249592085,
+      "ci95": [
+        -0.28306040091689333,
+        -0.17783160561601097
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.09297855546225708,
+      "ci95": [
+        -0.11529773766074596,
+        -0.07087942086548263
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.2291875046010059,
+      "ci95": [
+        -0.30797102619664113,
+        -0.16838259936474384
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.12479959456030709,
+      "ci95": [
+        -0.1675050372600446,
+        -0.08418574119684816
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary",
+        0.1
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary",
+        0.1
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary",
+        0.31622776601683794
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SE",
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary",
+        0.31622776601683794
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 0.125mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.03777062500656925,
+      "ci95": [
+        -0.06386294218322412,
+        -0.010259333045721242
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 0.125mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.013106434018199664,
+      "ci95": [
+        -0.03006566093176488,
+        -0.0006319878039580118
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 0.25mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.079373444730797,
+      "ci95": [
+        -0.19497977186521182,
+        -0.03463473508866334
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 0.25mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.031544552081110844,
+      "ci95": [
+        -0.045351766203555854,
+        -0.017688919185445684
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 1mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.005399078826604509,
+      "ci95": [
+        -0.0150161739050656,
+        0.0019022144309701616
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SP 1mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.05437555913923653,
+      "ci95": [
+        -0.08079075254578044,
+        -0.026317128001720924
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 0.125mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.036854628260212685,
+      "ci95": [
+        -0.07420593849173862,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 0.125mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.023719321815923067,
+      "ci95": [
+        -0.040732366207349435,
+        -4.336561637430236e-05
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 0.25mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.21505210983289968,
+      "ci95": [
+        -0.27628640522220027,
+        -0.15046396382739502
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 0.25mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.04485401853298043,
+      "ci95": [
+        -0.06854297237505946,
+        -0.03051967433941785
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 1mps"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.0971949449420868,
+      "ci95": [
+        -0.16611317466384978,
+        -0.04708294215974673
+      ]
+    },
+    {
+      "set": "E-SP",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SP 1mps"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.17702439595026576,
+      "ci95": [
+        -0.21846127431947335,
+        -0.1418344359571826
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 02cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 02cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 05cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.006472630573153282,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 05cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        -0.00019882873404419854,
+        0.00019284655405016338
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 20cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.008224925925465865,
+      "ci95": [
+        -0.022369921294197036,
+        0.0022278677202145765
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 20cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.000320648201849405,
+      "ci95": [
+        -0.0013616756828565002,
+        0.00015339879159714798
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 60cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.00015130601771495833,
+      "ci95": [
+        -0.011684098381406827,
+        0.011302938242587324
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "ar1",
+        "E-SW 60cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0004684213228238754,
+      "ci95": [
+        0.0001001334404602261,
+        0.0010422157581695402
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 02cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 02cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 05cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.00105070362733084,
+      "ci95": [
+        -0.003908208710626582,
+        0.002306217721164281
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 05cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": 0.00018216173161178517,
+      "ci95": [
+        -0.0004529585238390865,
+        0.0008308888170951434
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 20cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.009077767760722555,
+      "ci95": [
+        -0.014267891404021071,
+        -0.004804723897618324
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 20cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0008734801552101601,
+      "ci95": [
+        -0.0019161084266535954,
+        0.00018588843841764411
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 60cm"
+      ],
+      "metric": "A_early",
+      "n": 40,
+      "hl": -0.011629257476864385,
+      "ci95": [
+        -0.01766261492288823,
+        -0.0054434524968653974
+      ]
+    },
+    {
+      "set": "E-SW",
+      "cell": [
+        "A",
+        "harmonic",
+        "E-SW 60cm"
+      ],
+      "metric": "A_late",
+      "n": 40,
+      "hl": -0.0009895315985373188,
+      "ci95": [
+        -0.0019544029237461126,
+        -7.549297059838977e-05
+      ]
+    }
+  ],
+  "groups": {
+    "E-A": {
+      "conditions": 15,
+      "pairs": 600,
+      "costs": {
+        "proposed": {
+          "mean": 2438647.4547168803,
+          "max": 25428301.0,
+          "hops": 187200,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2420802.6358760684,
+          "max": 25428301.0,
+          "hops": 187200,
+          "failures": 0,
+          "mean_ratio": 0.9926824934017026,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.008377361437664987,
+        "ci_above_zero": 0,
+        "ci_below_zero": 9,
+        "distribution": {
+          "n": 520,
+          "median": -0.011160970583777186,
+          "p05": -0.39084970353032994,
+          "p95": 0.031110963388520894,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.025
+        }
+      },
+      "A_late": {
+        "hl_median": -0.0009261250777905516,
+        "ci_above_zero": 0,
+        "ci_below_zero": 8,
+        "distribution": {
+          "n": 520,
+          "median": -0.0012652604732501516,
+          "p05": -0.15856040464362822,
+          "p95": 0.003387686481182858,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "recovery": {
+        "eligible": 360,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.088,
+            "unrecovered": 6,
+            "runs": 360,
+            "conditions": 9,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.088,
+            "unrecovered": 6,
+            "runs": 360,
+            "conditions": 9,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          }
+        }
+      }
+    },
+    "E-SW": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2124289.0676682694,
+          "max": 25428301.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2114585.6310496796,
+          "max": 25428301.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 0.995432148681516,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.0006010048225228992,
+        "ci_above_zero": 0,
+        "ci_below_zero": 2,
+        "distribution": {
+          "n": 320,
+          "median": 0.0,
+          "p05": -0.040451530537864315,
+          "p95": 0.02638063177371409,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.00625
+        }
+      },
+      "A_late": {
+        "hl_median": 0.0,
+        "ci_above_zero": 1,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 320,
+          "median": 0.0,
+          "p05": -0.00499422382859187,
+          "p95": 0.0038460311536367094,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "recovery": {
+        "eligible": 320,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.084,
+            "pooled_quartiles": [
+              0.012,
+              0.08,
+              0.096
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.08,
+            "pooled_quartiles": [
+              0.016,
+              0.08,
+              0.096
+            ]
+          }
+        }
+      }
+    },
+    "E-SP": {
+      "conditions": 6,
+      "pairs": 240,
+      "costs": {
+        "proposed": {
+          "mean": 3697515.620606303,
+          "max": 25562616.0,
+          "hops": 74880,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 3666434.912139423,
+          "max": 25562616.0,
+          "hops": 74880,
+          "failures": 0,
+          "mean_ratio": 0.9915941643914452,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.05857203486868312,
+        "ci_above_zero": 0,
+        "ci_below_zero": 4,
+        "distribution": {
+          "n": 240,
+          "median": -0.02531052401251177,
+          "p05": -0.4902806092898227,
+          "p95": 0.030973877683953325,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.04583333333333333
+        }
+      },
+      "A_late": {
+        "hl_median": -0.03819928530704564,
+        "ci_above_zero": 0,
+        "ci_below_zero": 6,
+        "distribution": {
+          "n": 240,
+          "median": -0.029919280138217985,
+          "p05": -0.2959783706018921,
+          "p95": 0.004219250712137316,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.016666666666666666
+        }
+      },
+      "recovery": {
+        "eligible": 0,
+        "no_target": 0,
+        "methods": {
+          "proposed": null,
+          "abl_anchor_prev": null
+        }
+      }
+    },
+    "E-B": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2063229.7295199945,
+          "max": 25523533.0,
+          "hops": 99353,
+          "failures": 22,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2054185.3259189178,
+          "max": 25523533.0,
+          "hops": 99356,
+          "failures": 22,
+          "mean_ratio": 0.9956163855766169,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.05896204624164092,
+          "p95": 0.05627963942917205,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.016021257319080634,
+          "p95": 0.01622010075006618,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.008333333333333333
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 11,
+        "methods": {
+          "proposed": {
+            "median": 0.28,
+            "unrecovered": 19,
+            "runs": 149,
+            "conditions": 4,
+            "pooled_iqr": 0.592,
+            "pooled_quartiles": [
+              0.112,
+              0.304,
+              0.704
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.28,
+            "unrecovered": 19,
+            "runs": 149,
+            "conditions": 4,
+            "pooled_iqr": 0.592,
+            "pooled_quartiles": [
+              0.112,
+              0.304,
+              0.704
+            ]
+          }
+        }
+      }
+    },
+    "E-C": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2382102.7555208933,
+          "max": 25719117.0,
+          "hops": 97448,
+          "failures": 72,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2378604.421526274,
+          "max": 25719117.0,
+          "hops": 97453,
+          "failures": 72,
+          "mean_ratio": 0.9985314092826134,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.042123570313004066,
+          "p95": 0.039312779677986,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 0,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.007617881610356125,
+          "p95": 0.00668122283906408,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 42,
+        "methods": {
+          "proposed": {
+            "median": 2.084,
+            "unrecovered": 31,
+            "runs": 118,
+            "conditions": 4,
+            "pooled_iqr": 3.82,
+            "pooled_quartiles": [
+              0.148,
+              0.288,
+              3.968
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 2.084,
+            "unrecovered": 31,
+            "runs": 118,
+            "conditions": 4,
+            "pooled_iqr": 3.82,
+            "pooled_quartiles": [
+              0.148,
+              0.296,
+              3.968
+            ]
+          }
+        }
+      }
+    },
+    "E-MM": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2560216.1170172277,
+          "max": 25523533.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2540874.873267228,
+          "max": 25523533.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 0.9924454644194126,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0033178139786257613,
+        "ci_above_zero": 2,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 320,
+          "median": 0.0035624231901572045,
+          "p05": -0.15027523970589513,
+          "p95": 0.09041454462251639,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": -0.0004984073757940966,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 320,
+          "median": -4.7344023418993686e-05,
+          "p05": -0.047657003720381126,
+          "p95": 0.010789927446213023,
+          "fraction_gt_1db": 0.00625,
+          "fraction_lt_minus_0_5db": 0.003125
+        }
+      },
+      "recovery": {
+        "eligible": 320,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.196,
+            "unrecovered": 1,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.5279999999999999,
+            "pooled_quartiles": [
+              0.16,
+              0.224,
+              0.688
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.20400000000000001,
+            "unrecovered": 1,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.516,
+            "pooled_quartiles": [
+              0.16,
+              0.224,
+              0.676
+            ]
+          }
+        }
+      }
+    },
+    "E-SE": {
+      "conditions": 12,
+      "pairs": 480,
+      "costs": {
+        "proposed": {
+          "mean": 2285679.563294605,
+          "max": 25428301.0,
+          "hops": 149760,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2275551.1565638357,
+          "max": 25428301.0,
+          "hops": 149760,
+          "failures": 0,
+          "mean_ratio": 0.995568754739982,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.007229642351863852,
+        "ci_above_zero": 0,
+        "ci_below_zero": 5,
+        "distribution": {
+          "n": 320,
+          "median": -0.01947343148562819,
+          "p05": -0.45829932279020874,
+          "p95": 0.03281268940065066,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.040625
+        }
+      },
+      "A_late": {
+        "hl_median": -0.00018340247941139864,
+        "ci_above_zero": 0,
+        "ci_below_zero": 4,
+        "distribution": {
+          "n": 320,
+          "median": -0.0031837832417913603,
+          "p05": -0.2027495563594366,
+          "p95": 0.004853271167153046,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.01875
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 160,
+            "conditions": 4,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 160,
+            "conditions": 4,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          }
+        }
+      }
+    },
+    "A": {
+      "conditions": 29,
+      "pairs": 1160,
+      "costs": {
+        "proposed": {
+          "mean": 2612383.3822667995,
+          "max": 25562616.0,
+          "hops": 361920,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2594046.002047414,
+          "max": 25562616.0,
+          "hops": 361920,
+          "failures": 0,
+          "mean_ratio": 0.9929805937582278,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.008377361437664987,
+        "ci_above_zero": 0,
+        "ci_below_zero": 15,
+        "distribution": {
+          "n": 1080,
+          "median": -0.007737173710910206,
+          "p05": -0.37496058164381996,
+          "p95": 0.03097623439131798,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.024074074074074074
+        }
+      },
+      "A_late": {
+        "hl_median": -0.0009261250777905516,
+        "ci_above_zero": 1,
+        "ci_below_zero": 15,
+        "distribution": {
+          "n": 1080,
+          "median": -0.0007263529322667495,
+          "p05": -0.16816408744522615,
+          "p95": 0.0036853759087697364,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.003703703703703704
+        }
+      },
+      "recovery": {
+        "eligible": 680,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.08,
+            "unrecovered": 6,
+            "runs": 680,
+            "conditions": 17,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.064,
+              0.08,
+              0.112
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.08,
+            "unrecovered": 6,
+            "runs": 680,
+            "conditions": 17,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.064,
+              0.08,
+              0.112
+            ]
+          }
+        }
+      }
+    },
+    "B": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2063229.7295199945,
+          "max": 25523533.0,
+          "hops": 99353,
+          "failures": 22,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2054185.3259189178,
+          "max": 25523533.0,
+          "hops": 99356,
+          "failures": 22,
+          "mean_ratio": 0.9956163855766169,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.05896204624164092,
+          "p95": 0.05627963942917205,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.016021257319080634,
+          "p95": 0.01622010075006618,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.008333333333333333
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 11,
+        "methods": {
+          "proposed": {
+            "median": 0.28,
+            "unrecovered": 19,
+            "runs": 149,
+            "conditions": 4,
+            "pooled_iqr": 0.592,
+            "pooled_quartiles": [
+              0.112,
+              0.304,
+              0.704
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.28,
+            "unrecovered": 19,
+            "runs": 149,
+            "conditions": 4,
+            "pooled_iqr": 0.592,
+            "pooled_quartiles": [
+              0.112,
+              0.304,
+              0.704
+            ]
+          }
+        }
+      }
+    },
+    "C": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2382102.7555208933,
+          "max": 25719117.0,
+          "hops": 97448,
+          "failures": 72,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2378604.421526274,
+          "max": 25719117.0,
+          "hops": 97453,
+          "failures": 72,
+          "mean_ratio": 0.9985314092826134,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.042123570313004066,
+          "p95": 0.039312779677986,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": 0.0,
+        "ci_above_zero": 0,
+        "ci_below_zero": 0,
+        "distribution": {
+          "n": 240,
+          "median": 0.0,
+          "p05": -0.007617881610356125,
+          "p95": 0.00668122283906408,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 42,
+        "methods": {
+          "proposed": {
+            "median": 2.084,
+            "unrecovered": 31,
+            "runs": 118,
+            "conditions": 4,
+            "pooled_iqr": 3.82,
+            "pooled_quartiles": [
+              0.148,
+              0.288,
+              3.968
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 2.084,
+            "unrecovered": 31,
+            "runs": 118,
+            "conditions": 4,
+            "pooled_iqr": 3.82,
+            "pooled_quartiles": [
+              0.148,
+              0.296,
+              3.968
+            ]
+          }
+        }
+      }
+    },
+    "MM": {
+      "conditions": 8,
+      "pairs": 320,
+      "costs": {
+        "proposed": {
+          "mean": 2560216.1170172277,
+          "max": 25523533.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2540874.873267228,
+          "max": 25523533.0,
+          "hops": 99840,
+          "failures": 0,
+          "mean_ratio": 0.9924454644194126,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": 0.0033178139786257613,
+        "ci_above_zero": 2,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 320,
+          "median": 0.0035624231901572045,
+          "p05": -0.15027523970589513,
+          "p95": 0.09041454462251639,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.0
+        }
+      },
+      "A_late": {
+        "hl_median": -0.0004984073757940966,
+        "ci_above_zero": 0,
+        "ci_below_zero": 1,
+        "distribution": {
+          "n": 320,
+          "median": -4.7344023418993686e-05,
+          "p05": -0.047657003720381126,
+          "p95": 0.010789927446213023,
+          "fraction_gt_1db": 0.00625,
+          "fraction_lt_minus_0_5db": 0.003125
+        }
+      },
+      "recovery": {
+        "eligible": 320,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.196,
+            "unrecovered": 1,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.5279999999999999,
+            "pooled_quartiles": [
+              0.16,
+              0.224,
+              0.688
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.20400000000000001,
+            "unrecovered": 1,
+            "runs": 320,
+            "conditions": 8,
+            "pooled_iqr": 0.516,
+            "pooled_quartiles": [
+              0.16,
+              0.224,
+              0.676
+            ]
+          }
+        }
+      }
+    },
+    "SE": {
+      "conditions": 12,
+      "pairs": 480,
+      "costs": {
+        "proposed": {
+          "mean": 2285679.563294605,
+          "max": 25428301.0,
+          "hops": 149760,
+          "failures": 0,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2275551.1565638357,
+          "max": 25428301.0,
+          "hops": 149760,
+          "failures": 0,
+          "mean_ratio": 0.995568754739982,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.007229642351863852,
+        "ci_above_zero": 0,
+        "ci_below_zero": 5,
+        "distribution": {
+          "n": 320,
+          "median": -0.01947343148562819,
+          "p05": -0.45829932279020874,
+          "p95": 0.03281268940065066,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.040625
+        }
+      },
+      "A_late": {
+        "hl_median": -0.00018340247941139864,
+        "ci_above_zero": 0,
+        "ci_below_zero": 4,
+        "distribution": {
+          "n": 320,
+          "median": -0.0031837832417913603,
+          "p05": -0.2027495563594366,
+          "p95": 0.004853271167153046,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.01875
+        }
+      },
+      "recovery": {
+        "eligible": 160,
+        "no_target": 0,
+        "methods": {
+          "proposed": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 160,
+            "conditions": 4,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.08,
+            "unrecovered": 0,
+            "runs": 160,
+            "conditions": 4,
+            "pooled_iqr": 0.048,
+            "pooled_quartiles": [
+              0.08,
+              0.08,
+              0.128
+            ]
+          }
+        }
+      }
+    },
+    "65 \u6761\u4ef6": {
+      "conditions": 65,
+      "pairs": 2600,
+      "costs": {
+        "proposed": {
+          "mean": 2450150.8124482725,
+          "max": 25719117.0,
+          "hops": 808321,
+          "failures": 94,
+          "mean_ratio": 1.0,
+          "max_ratio": 1.0
+        },
+        "abl_anchor_prev": {
+          "mean": 2436139.7296744273,
+          "max": 25719117.0,
+          "hops": 808329,
+          "failures": 94,
+          "mean_ratio": 0.9942815427104894,
+          "max_ratio": 1.0
+        }
+      },
+      "A_early": {
+        "hl_median": -0.002110663381755362,
+        "ci_above_zero": 2,
+        "ci_below_zero": 23,
+        "distribution": {
+          "n": 2200,
+          "median": -0.002607066335271746,
+          "p05": -0.3349375539939065,
+          "p95": 0.04944105984594828,
+          "fraction_gt_1db": 0.0,
+          "fraction_lt_minus_0_5db": 0.017727272727272727
+        }
+      },
+      "A_late": {
+        "hl_median": -0.00021342714762528914,
+        "ci_above_zero": 1,
+        "ci_below_zero": 21,
+        "distribution": {
+          "n": 2200,
+          "median": -0.00015773196556612135,
+          "p05": -0.1435197329558159,
+          "p95": 0.005832480945961376,
+          "fraction_gt_1db": 0.0009090909090909091,
+          "fraction_lt_minus_0_5db": 0.005909090909090909
+        }
+      },
+      "recovery": {
+        "eligible": 1480,
+        "no_target": 53,
+        "methods": {
+          "proposed": {
+            "median": 0.112,
+            "unrecovered": 57,
+            "runs": 1427,
+            "conditions": 37,
+            "pooled_iqr": 0.15999999999999998,
+            "pooled_quartiles": [
+              0.08,
+              0.112,
+              0.24
+            ]
+          },
+          "abl_anchor_prev": {
+            "median": 0.112,
+            "unrecovered": 57,
+            "runs": 1427,
+            "conditions": 37,
+            "pooled_iqr": 0.15999999999999998,
+            "pooled_quartiles": [
+              0.08,
+              0.112,
+              0.24
+            ]
+          }
+        }
+      }
+    }
+  }
+}

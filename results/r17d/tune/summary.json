@@ -1,0 +1,2123 @@
+{
+  "reproduction": {
+    "FD-FxNLMS": {
+      "params": {
+        "mu": 0.3
+      },
+      "prior_db": -13.58172410147908,
+      "reproduced_db": -13.58172410147908,
+      "delta_db": 0.0,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "MFBLMS": {
+      "params": {
+        "mu": 0.05,
+        "mod": true
+      },
+      "prior_db": -10.034810748778249,
+      "reproduced_db": -10.034810748778249,
+      "delta_db": 0.0,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "convex FD-FxNLMS": {
+      "params": {
+        "mu_fast": 0.5,
+        "mu_slow": 0.2,
+        "mu_a": 1.0
+      },
+      "prior_db": -14.010765024749082,
+      "reproduced_db": -14.01076502474908,
+      "delta_db": 1.7763568394002505e-15,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "FDKF": {
+      "params": {
+        "P0": 10.0,
+        "gain_scale": 4.0,
+        "A": 0.9995
+      },
+      "prior_db": -12.031483207186037,
+      "reproduced_db": -12.031483207186039,
+      "delta_db": -1.7763568394002505e-15,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "RLS": {
+      "params": {
+        "lam": 0.9995,
+        "delta": 0.01
+      },
+      "prior_db": -13.8633325479465,
+      "reproduced_db": -13.863332568925188,
+      "delta_db": -2.0978687231831827e-08,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "VFF-RLS": {
+      "params": {
+        "N0": 500.0,
+        "lam_min": 0.9995,
+        "delta": 0.001
+      },
+      "prior_db": -13.436468437082036,
+      "reproduced_db": -13.436468439084004,
+      "delta_db": -2.0019683688587975e-09,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "2",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    },
+    "RLS + CUSUM": {
+      "params": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "cusum_h": 5,
+        "cusum_k": 32
+      },
+      "prior_db": -14.693186295224526,
+      "reproduced_db": -14.693186295224262,
+      "delta_db": 2.646771690706373e-13,
+      "failures": 0,
+      "runs": 450,
+      "passed": true,
+      "provenance": {
+        "python": "3.13.5",
+        "modules": {
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "pyroomacoustics": "0.10.1",
+          "numba": "0.68.1",
+          "llvmlite": "0.50.0"
+        },
+        "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "blas": {
+          "numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+              "pc file directory": "/project/.openblas"
+            }
+          },
+          "scipy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false,
+              "cython blas ilp64": false
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.31.dev",
+              "detection method": "pkgconfig",
+              "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+              "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+              "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+              "pc file directory": "/project/.openblas",
+              "has ilp64": false
+            },
+            "pybind11": {
+              "name": "pybind11",
+              "version": "3.0.4",
+              "detection method": "config-tool",
+              "include directory": "unknown"
+            }
+          }
+        },
+        "threads": {
+          "PRA_NUM_THREADS": "3",
+          "RLS_FAST": "1",
+          "RLS_NUMBA": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "commit": "6efabb6806567d7f01e79dcfe1133bbc88c4bf9a",
+        "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+      }
+    }
+  },
+  "methods": {
+    "FD-FxNLMS": {
+      "old": {
+        "mu": 0.3
+      },
+      "selected": {
+        "mu": 0.3
+      },
+      "changed": false,
+      "old_score_db": -13.58172410147908,
+      "new_score_db": -13.58172410147908,
+      "delta_db": 0.0,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "mu": 0.3
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.58172410147908
+        },
+        {
+          "params": {
+            "mu": 0.35
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        }
+      ],
+      "kind": "fixed_binwise"
+    },
+    "MFBLMS": {
+      "old": {
+        "mu": 0.05,
+        "mod": true
+      },
+      "selected": {
+        "mu": 0.05,
+        "mod": true
+      },
+      "changed": false,
+      "old_score_db": -10.034810748778249,
+      "new_score_db": -10.034810748778249,
+      "delta_db": 0.0,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "mu": 0.05,
+            "mod": true
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -10.034810748778249
+        }
+      ],
+      "kind": "fixed_binwise"
+    },
+    "convex FD-FxNLMS": {
+      "old": {
+        "mu_fast": 0.5,
+        "mu_slow": 0.2,
+        "mu_a": 1.0
+      },
+      "selected": {
+        "mu_fast": 0.65,
+        "mu_slow": 0.2,
+        "mu_a": 1.0
+      },
+      "changed": true,
+      "old_score_db": -14.01076502474908,
+      "new_score_db": -14.062631519820046,
+      "delta_db": -0.05186649507096597,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "mu_fast": 0.5,
+            "mu_slow": 0.2,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.01076502474908
+        },
+        {
+          "params": {
+            "mu_fast": 0.9,
+            "mu_slow": 0.35,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.908784033947866
+        },
+        {
+          "params": {
+            "mu_fast": 0.8,
+            "mu_slow": 0.1,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.729208170249775
+        },
+        {
+          "params": {
+            "mu_fast": 0.5,
+            "mu_slow": 0.1,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.969072976454857
+        },
+        {
+          "params": {
+            "mu_fast": 0.35,
+            "mu_slow": 0.05,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.742338119149814
+        },
+        {
+          "params": {
+            "mu_fast": 0.35,
+            "mu_slow": 0.1,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.795707631368412
+        },
+        {
+          "params": {
+            "mu_fast": 0.5,
+            "mu_slow": 0.3,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.982099165838722
+        },
+        {
+          "params": {
+            "mu_fast": 0.65,
+            "mu_slow": 0.2,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.062631519820046
+        },
+        {
+          "params": {
+            "mu_fast": 0.65,
+            "mu_slow": 0.3,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.059070900590397
+        },
+        {
+          "params": {
+            "mu_fast": 0.35,
+            "mu_slow": 0.2,
+            "mu_a": 1.0
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.814502283621767
+        }
+      ],
+      "kind": "convex_binwise"
+    },
+    "FDKF": {
+      "old": {
+        "P0": 10.0,
+        "gain_scale": 4.0,
+        "A": 0.9995
+      },
+      "selected": {
+        "P0": 2.5,
+        "gain_scale": 4.0,
+        "A": 0.9995
+      },
+      "changed": true,
+      "old_score_db": -12.031483207186039,
+      "new_score_db": -12.221454209337928,
+      "delta_db": -0.18997100215188922,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "P0": 10.0,
+            "gain_scale": 4.0,
+            "A": 0.9995
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -12.031483207186039
+        },
+        {
+          "params": {
+            "P0": 5.0,
+            "gain_scale": 4.0,
+            "A": 0.9995
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -12.17510150301299
+        },
+        {
+          "params": {
+            "P0": 2.5,
+            "gain_scale": 4.0,
+            "A": 0.9995
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -12.221454209337928
+        },
+        {
+          "params": {
+            "P0": 1.25,
+            "gain_scale": 4.0,
+            "A": 0.9995
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -12.192059563912563
+        }
+      ],
+      "kind": "C-FDKF"
+    },
+    "RLS": {
+      "old": {
+        "lam": 0.9995,
+        "delta": 0.01
+      },
+      "selected": {
+        "lam": 0.9995,
+        "delta": 0.01
+      },
+      "changed": false,
+      "old_score_db": -13.863332568925188,
+      "new_score_db": -13.863332568925188,
+      "delta_db": 0.0,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "lam": 0.9995,
+            "delta": 0.01
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.863332568925188
+        },
+        {
+          "params": {
+            "lam": 0.999,
+            "delta": 0.01
+          },
+          "failures": 450,
+          "runs": 450,
+          "score_db": null
+        }
+      ],
+      "kind": "R-RLS"
+    },
+    "VFF-RLS": {
+      "old": {
+        "N0": 500.0,
+        "lam_min": 0.9995,
+        "delta": 0.001
+      },
+      "selected": {
+        "N0": 125.0,
+        "lam_min": 0.9995,
+        "delta": 0.001
+      },
+      "changed": true,
+      "old_score_db": -13.436468439084004,
+      "new_score_db": -13.509359071027648,
+      "delta_db": -0.07289063194364331,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "N0": 500.0,
+            "lam_min": 0.9995,
+            "delta": 0.001
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.436468439084004
+        },
+        {
+          "params": {
+            "N0": 250.0,
+            "lam_min": 0.9995,
+            "delta": 0.001
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.480503059804978
+        },
+        {
+          "params": {
+            "N0": 125.0,
+            "lam_min": 0.9995,
+            "delta": 0.001
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.509359071027648
+        },
+        {
+          "params": {
+            "N0": 62.5,
+            "lam_min": 0.9995,
+            "delta": 0.001
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.528446754933343
+        }
+      ],
+      "kind": "R-VFF"
+    },
+    "RLS + CUSUM": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "cusum_h": 5,
+        "cusum_k": 32
+      },
+      "selected": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "cusum_h": 5,
+        "cusum_k": 64
+      },
+      "changed": true,
+      "old_score_db": -14.693186285976765,
+      "new_score_db": -14.768071547056104,
+      "delta_db": -0.07488526107933957,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.01,
+            "cusum_h": 5,
+            "cusum_k": 32
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.693186285976765
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.01,
+            "cusum_h": 5,
+            "cusum_k": 64
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.768071547056104
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.01,
+            "cusum_h": 5,
+            "cusum_k": 128
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -12.260209298972898
+        }
+      ],
+      "kind": "R-RLS"
+    },
+    "RLS + det": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "det_reset_w": false
+      },
+      "selected": {
+        "lam": 0.9999,
+        "delta": 0.03,
+        "det_reset_w": false
+      },
+      "changed": true,
+      "old_score_db": -14.975434853355699,
+      "new_score_db": -15.090349272059562,
+      "delta_db": -0.11491441870386332,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.01,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.975434853355699
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.001,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.526702639958376
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.003,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.767175694706705
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.090349272059562
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.1,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.102066012343252
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.001,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.520165850725324
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.003,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.760273444198367
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.01,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.966526860027004
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.03,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.07538787842211
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.1,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.064946713163467
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.03,
+            "det_reset_w": false
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.068603298960744
+        }
+      ],
+      "kind": "R-RLS"
+    },
+    "D1 FD-FxNLMS + det": {
+      "old": {
+        "K": 8,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 1
+      },
+      "selected": {
+        "K": 8,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 1
+      },
+      "changed": false,
+      "old_score_db": -13.849166106834163,
+      "new_score_db": -13.849166106834163,
+      "delta_db": 0.0,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.849166106834163
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.694505611668713
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.781562696533571
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.85302576303456
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 1
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 1
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.74002357612335
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 1
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 1
+          },
+          "failures": 2,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 1
+          },
+          "failures": 6,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.63766717891359
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 1
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 1
+          },
+          "failures": 4,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 1
+          },
+          "failures": 11,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 1
+          },
+          "failures": 25,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 1
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.239341243483048
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 1
+          },
+          "failures": 3,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 1
+          },
+          "failures": 22,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 1
+          },
+          "failures": 44,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 1
+          },
+          "failures": 139,
+          "runs": 450,
+          "score_db": null
+        }
+      ],
+      "kind": "fixed_binwise"
+    },
+    "D2 switching FD-FxNLMS + det": {
+      "old": {
+        "K": 32,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 2
+      },
+      "selected": {
+        "K": 16,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 2
+      },
+      "changed": true,
+      "old_score_db": -13.954355283573701,
+      "new_score_db": -13.997416653512166,
+      "delta_db": -0.04306136993846543,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.954355283573701
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.776967529984365
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.854884115298574
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.920294361594914
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.936476288012972
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.44999999999999996,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.91609740252233
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.839330238660702
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.938407259003236
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.997416653512166
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.6,
+            "r16b_d": 2
+          },
+          "failures": 2,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.451890430323418
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 2
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -13.388719376942502
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 2
+          },
+          "failures": 1,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 2
+          },
+          "failures": 5,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 0.8999999999999999,
+            "r16b_d": 2
+          },
+          "failures": 11,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 4,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 2
+          },
+          "failures": 33,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 8,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 2
+          },
+          "failures": 45,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 16,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 2
+          },
+          "failures": 59,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 32,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 2
+          },
+          "failures": 101,
+          "runs": 450,
+          "score_db": null
+        },
+        {
+          "params": {
+            "K": 64,
+            "mu": 0.3,
+            "mu_hi": 1.2,
+            "r16b_d": 2
+          },
+          "failures": 152,
+          "runs": 450,
+          "score_db": null
+        }
+      ],
+      "kind": "fixed_binwise"
+    },
+    "D3 FDKF + det": {
+      "old": {
+        "A": 0.9995,
+        "P0": 10.0,
+        "gain_scale": 4.0,
+        "r16b_d": 3
+      },
+      "selected": {
+        "A": 0.9995,
+        "P0": 2.5,
+        "gain_scale": 4.0,
+        "r16b_d": 3
+      },
+      "changed": true,
+      "old_score_db": -8.605649789149412,
+      "new_score_db": -11.423552672831407,
+      "delta_db": -2.8179028836819953,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "A": 0.9995,
+            "P0": 10.0,
+            "gain_scale": 4.0,
+            "r16b_d": 3
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -8.605649789149412
+        },
+        {
+          "params": {
+            "A": 0.9995,
+            "P0": 2.5,
+            "gain_scale": 4.0,
+            "r16b_d": 3
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -11.423552672831407
+        }
+      ],
+      "kind": "C-FDKF"
+    },
+    "SFTF-H + det": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "det_reset_w": false,
+        "hybrid": 2048
+      },
+      "selected": {
+        "lam": 0.9999,
+        "delta": 0.03,
+        "det_reset_w": false,
+        "hybrid": 2048
+      },
+      "changed": true,
+      "old_score_db": -14.974633542724156,
+      "new_score_db": -15.088091239284019,
+      "delta_db": -0.1134576965598626,
+      "boundary_axes": [],
+      "candidates": [
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.01,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.974633542724156
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.001,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.506460636097183
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.003,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.74510947530873
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.01,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.952603139376002
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.068940044472642
+        },
+        {
+          "params": {
+            "lam": 0.9998,
+            "delta": 0.1,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.08718460453993
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.001,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.527721482659205
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.003,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.767316379138757
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.088091239284019
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.1,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.096280351353734
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.001,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.515506173107728
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.003,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.755768772520371
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.01,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -14.961921354172029
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.069255100996584
+        },
+        {
+          "params": {
+            "lam": 1.0,
+            "delta": 0.1,
+            "det_reset_w": false,
+            "hybrid": 2048
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.053582192655623
+        },
+        {
+          "params": {
+            "lam": 0.9999,
+            "delta": 0.03,
+            "det_reset_w": false,
+            "hybrid": 4096
+          },
+          "failures": 0,
+          "runs": 450,
+          "score_db": -15.091325678435789
+        }
+      ],
+      "kind": "R-SFTF"
+    }
+  },
+  "complete": true,
+  "provenance": {
+    "tune": {
+      "python": "3.13.5",
+      "modules": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pyroomacoustics": "0.10.1",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0"
+      },
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "blas": {
+        "numpy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false,
+            "cython blas ilp64": false
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false
+          },
+          "pybind11": {
+            "name": "pybind11",
+            "version": "3.0.4",
+            "detection method": "config-tool",
+            "include directory": "unknown"
+          }
+        }
+      },
+      "threads": {
+        "PRA_NUM_THREADS": "2",
+        "RLS_FAST": "1",
+        "RLS_NUMBA": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "commit": "980a36f11452075e42bc2320018d856d2f89e58b",
+      "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+    },
+    "tune-sftf": {
+      "python": "3.13.5",
+      "modules": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pyroomacoustics": "0.10.1",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0"
+      },
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "blas": {
+        "numpy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false,
+            "cython blas ilp64": false
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false
+          },
+          "pybind11": {
+            "name": "pybind11",
+            "version": "3.0.4",
+            "detection method": "config-tool",
+            "include directory": "unknown"
+          }
+        }
+      },
+      "threads": {
+        "PRA_NUM_THREADS": "2",
+        "RLS_FAST": "1",
+        "RLS_NUMBA": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "commit": "fb64a9ef75796ab214546e168806c1df9a8e5bcb",
+      "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+    },
+    "tune-d": {
+      "python": "3.13.5",
+      "modules": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "pyroomacoustics": "0.10.1",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0"
+      },
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+      "blas": {
+        "numpy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.34.106.0",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+            "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+            "pc file directory": "/project/.openblas"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false,
+            "cython blas ilp64": false
+          },
+          "lapack": {
+            "name": "scipy-openblas",
+            "found": true,
+            "version": "0.3.31.dev",
+            "detection method": "pkgconfig",
+            "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+            "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+            "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+            "pc file directory": "/project/.openblas",
+            "has ilp64": false
+          },
+          "pybind11": {
+            "name": "pybind11",
+            "version": "3.0.4",
+            "detection method": "config-tool",
+            "include directory": "unknown"
+          }
+        }
+      },
+      "threads": {
+        "PRA_NUM_THREADS": "2",
+        "RLS_FAST": "1",
+        "RLS_NUMBA": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "commit": "fb64a9ef75796ab214546e168806c1df9a8e5bcb",
+      "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+    }
+  }
+}

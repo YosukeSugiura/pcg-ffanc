@@ -1,0 +1,21 @@
+axis,x,noise,source_set,cell,detected,runs
+distance_cm,2.0,ar1,E-SW,E-SW 02cm,7,40
+distance_cm,2.0,harmonic,E-SW,E-SW 02cm,10,40
+distance_cm,5.0,ar1,E-SW,E-SW 05cm,21,40
+distance_cm,5.0,harmonic,E-SW,E-SW 05cm,37,40
+distance_cm,10.0,ar1,E-A,S1 src 10cm,31,40
+distance_cm,10.0,harmonic,E-A,S1 src 10cm,40,40
+distance_cm,20.0,ar1,E-SW,E-SW 20cm,39,40
+distance_cm,20.0,harmonic,E-SW,E-SW 20cm,40,40
+distance_cm,30.0,ar1,E-A,S2 src 30cm,40,40
+distance_cm,30.0,harmonic,E-A,S2 src 30cm,40,40
+distance_cm,60.0,ar1,E-SW,E-SW 60cm,40,40
+distance_cm,60.0,harmonic,E-SW,E-SW 60cm,40,40
+speed_mps,0.125,ar1,E-SP,E-SP 0.125mps,34,40
+speed_mps,0.125,harmonic,E-SP,E-SP 0.125mps,21,40
+speed_mps,0.25,ar1,E-SP,E-SP 0.25mps,39,40
+speed_mps,0.25,harmonic,E-SP,E-SP 0.25mps,37,40
+speed_mps,0.5,ar1,E-A,S5 src 30cm cont,39,40
+speed_mps,0.5,harmonic,E-A,S5 src 30cm cont,40,40
+speed_mps,1.0,ar1,E-SP,E-SP 1mps,39,40
+speed_mps,1.0,harmonic,E-SP,E-SP 1mps,40,40

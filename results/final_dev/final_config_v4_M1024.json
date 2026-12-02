@@ -1,0 +1,47 @@
+{
+ "name": "E-PCG-M v4 (M=1024)",
+ "decided": "2026-10-20, on tuning seeds 300-309 (results/m1024_dev): best mean NR over S2/S4/S5/S6/S8 among 4 window scalings",
+ "base": "E-PCG v2 light (selected cfg); flags override its window lengths",
+ "cfg": {
+  "controller_length": 1024,
+  "fft_length": 2048
+ },
+ "flags": {
+  "mem_bank": [
+   16,
+   64
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_lrt": 6.63,
+  "sid_chow": 6.63,
+  "sid_wchow": 0.01,
+  "sid_edge": true,
+  "sid_retry": 8,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 8,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "L_hops": 64,
+  "J": 12,
+  "k_hops": 32,
+  "k_first_hops": 8,
+  "loc_step": 16,
+  "sid_T": 0.5
+ },
+ "scaling": "L window, bank windows, iteration schedule, localization step x2; detection window J x3 (n_J = 1536 > M); sid window 0.5 s (half 2000 samples > Lg = M + 35)"
+}

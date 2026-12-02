@@ -1,0 +1,36 @@
+{
+ "name": "E-PCG-M v2 (cost-reduced final)",
+ "decided": "2026-10-20, on tuning seeds 300-304 only (results/final_dev/summary.md, candidate 'F7 nogate'); supersedes final_config.json (kept)",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "flags": {
+  "mem_bank": [
+   8,
+   32
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_lrt": 6.63,
+  "sid_chow": 6.63,
+  "sid_wchow": 0.01,
+  "sid_edge": true,
+  "sid_retry": 8,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 8,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true
+ },
+ "changes_vs_v1": "PCG statistical early stopping (tol 0.1), exact minimal FFT + shared one-step residual for bank scoring, u-relevant x-lag regression length, batch rebuild after sid, short-member doze (Bayes factor < log 3); exact cost accounting. Rejected: retry gating (-0.4 dB under continuous movement).",
+ "constants_by_theory": "test levels 1 %, p = 0.025, D = 10 cm, CG tolerance 0.1 (optimization excess <= 10 % of the LS estimation excess), doze threshold log 3 (Jeffreys)"
+}

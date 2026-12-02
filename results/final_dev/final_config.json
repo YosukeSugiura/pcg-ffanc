@@ -1,0 +1,13 @@
+{
+  "name": "E-PCG-M (final: memory bank + sid v2 + xreg)",
+  "decided": "2026-10-19, on tuning seeds 300-304 only (results/final_dev/summary.md); candidate F4s",
+  "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+  "flags": {
+    "mem_bank": [8, 32], "mem_cheap": ["share", "nodetect"],
+    "reg_gate": "after_event", "sid": true, "sid_lrt": 6.63, "sid_chow": 6.63, "sid_wchow": 0.01,
+    "sid_edge": true, "sid_retry": 8, "sid_rearm": true, "sid_c2f": 0.02, "sid_spread": 8,
+    "sid_Dres": "crb", "sid_res_split": true, "sid_xreg": "auto"
+  },
+  "constants_by_theory": "test levels 1 % (F critical values), p = 0.025 chance constraint (as Prop. 13), D = 10 cm design spec",
+  "constants_set_without_tuning": "mem_bank {8, 32} hops, fixed share 0.02, sid_T 0.25 s, retry 8, c2f 2 cm, spread 8 hops"
+}

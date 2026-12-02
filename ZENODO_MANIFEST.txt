@@ -1,454 +1,278 @@
-# Candidate archive contents, repository-relative paths and bytes.
-# Entries before the line "#@ section v1.2.0" form section v1.0.0 (make_zenodo_archive.py --section).
-# Archived at https://doi.org/10.5281/zenodo.23965831 as pcg-ffanc-results-part1.tar and pcg-ffanc-results-part2.tar (logs sanitized by make_zenodo_archive.py).
-# Rejected preflight outputs are excluded.
-results/band_epcg_M512_a.log	1258
-results/band_epcg_M512_b.log	500
-results/band_epcg_ablation_cabin.log	2258
-results/band_epcg_ablation_rd.log	2258
-results/band_epcg_bigroom_partial.log	792
-results/band_epcg_cabin_baselines_a2.log	1518
-results/band_epcg_cabin_baselines_a_part1.log	375
-results/band_epcg_cabin_baselines_b2.log	759
-results/band_epcg_cabin_baselines_b_part1.log	375
-results/band_epcg_cabin_baselines_c.log	375
-results/band_epcg_cabin_baselines_partial_noearly.log	198
-results/band_epcg_cabin_mic.log	1877
-results/band_epcg_cabin_robust.log	2832
-results/band_epcg_cabin_source.log	1089
-results/band_epcg_heldout_a.log	1152
-results/band_epcg_heldout_b.log	1125
-results/band_epcg_largemove.log	1799
-results/band_epcg_largemove1m.log	755
-results/band_epcg_newbase_a.log	1512
-results/band_epcg_newbase_b.log	756
-results/band_epcg_osp_tuned_a.log	252
-results/band_epcg_osp_tuned_b.log	126
-results/band_epcg_rd.log	891
-results/band_epcg_screen.log	777
-results/band_epcg_specfx.log	784
-results/band_epcg_stationary.log	750
-results/band_partition.log	740
-results/band_partition_ar1_v2.log	871
-results/band_partition_ar1_v3.log	871
-results/band_partition_ar1_v4.log	871
-results/band_partition_highpass.log	755
-results/band_partition_highpass_v2.log	880
-results/band_partition_highpass_v3.log	880
-results/band_partition_highpass_v4.log	880
-results/band_partition_resonant.log	755
-results/band_partition_resonant_v2.log	876
-results/band_partition_resonant_v3.log	876
-results/band_partition_resonant_v4.log	876
-results/band_sure.log	1260
-results/band_sure_sequential.log	496
-results/band_tree_theory_ar1.log	1484
-results/band_tree_theory_ar1_M256.log	2791
-results/band_tree_theory_ar1_M64.log	1859
-results/band_tree_theory_highpass.log	1489
-results/band_tree_theory_highpass_M256.log	2796
-results/band_tree_theory_highpass_M64.log	1864
-results/band_tree_theory_resonant.log	1489
-results/band_tree_theory_resonant_M256.log	2796
-results/band_tree_theory_resonant_M64.log	1864
-results/band_weights.log	1190
-results/conventional_limit_benchmark/run.log	41886
-results/cost_scaling.log	845
-results/epcg_fast_nonplant_oracle_2s.log	498
-results/epcg_fast_nonplant_oracle_2s_v2.log	664
-results/epcg_fast_nonplant_oracle_2s_v3.log	880
-results/epcg_fast_nonplant_oracle_2s_weight.log	352
-results/epcg_fast_nonplant_random_decay.log	498
-results/epcg_fast_nonplant_random_decay_v2.log	664
-results/epcg_fast_nonplant_random_decay_v3.log	880
-results/epcg_fast_nonplant_random_decay_weight.log	352
-results/epcg_fast_oracle_2s.log	1794
-results/epcg_fast_oracle_2s_branch.log	1114
-results/epcg_fast_oracle_2s_sandwich.log	1528
-results/epcg_fast_oracle_2s_sandwich2.log	1529
-results/epcg_fast_oracle_2s_sandwich3.log	1933
-results/epcg_fast_oracle_2s_sandwich4.log	1121
-results/epcg_fast_oracle_2s_screen.log	2756
-results/epcg_fast_oracle_2s_weight.log	1120
-results/epcg_fast_random_decay.log	1794
-results/epcg_fast_random_decay_branch.log	1114
-results/epcg_fast_random_decay_sandwich.log	1529
-results/epcg_fast_random_decay_sandwich2.log	1526
-results/epcg_fast_random_decay_sandwich3.log	1933
-results/epcg_fast_random_decay_sandwich4.log	1121
-results/epcg_fast_random_decay_screen.log	2756
-results/epcg_fast_random_decay_weight.log	1120
-results/eval_roomB/curves.npz	1017336
-results/eval_roomB/runs_a.jsonl	18332799
-results/eval_roomB/runs_x1.jsonl	9169125
-results/eval_roomB/runs_x3.jsonl	9142996
-results/eval_roomB/runs_y0.jsonl	2044118
-results/eval_roomB/runs_y1.jsonl	2044310
-results/eval_roomB_x/job.log	707
-results/eval_roomB_x/worker_0.log	4200
-results/eval_roomB_x/worker_1.log	4200
-results/eval_roomB_x2/curves.npz	1220096
-results/eval_roomB_x2/job.log	955
-results/eval_roomB_x2/runs_added_0.jsonl	4094232
-results/eval_roomB_x2/runs_added_1.jsonl	4093224
-results/eval_roomB_x2/runs_combined.jsonl	40733348
-results/eval_roomB_x2/worker_0.log	4200
-results/eval_roomB_x2/worker_1.log	4200
-results/eval_roomC/curves.npz	1017336
-results/eval_roomC/runs_a.jsonl	17736476
-results/eval_roomC/runs_x1.jsonl	8885934
-results/eval_roomC/runs_x3.jsonl	8867419
-results/eval_roomC/runs_y0.jsonl	1996513
-results/eval_roomC/runs_y1.jsonl	2003062
-results/eval_roomC_x2/curves.npz	1220096
-results/eval_roomC_x2/job.log	955
-results/eval_roomC_x2/runs_added_0.jsonl	4011344
-results/eval_roomC_x2/runs_added_1.jsonl	3998905
-results/eval_roomC_x2/runs_combined.jsonl	39489404
-results/eval_roomC_x2/worker_0.log	4200
-results/eval_roomC_x2/worker_1.log	4200
-results/eval_snr10/curves.npz	510816
-results/eval_snr10/runs_a.jsonl	9324622
-results/eval_snr10/runs_x1.jsonl	4663186
-results/eval_snr10/runs_x3.jsonl	4662722
-results/eval_snr10/runs_y0.jsonl	1028760
-results/eval_snr10/runs_y1.jsonl	1028727
-results/eval_snr10/runs_z.jsonl	9325871
-results/eval_snr10_x2/curves.npz	612136
-results/eval_snr10_x2/job.log	955
-results/eval_snr10_x2/runs_added_0.jsonl	2059431
-results/eval_snr10_x2/runs_added_1.jsonl	2060546
-results/eval_snr10_x2/runs_combined.jsonl	20708017
-results/eval_snr10_x2/worker_0.log	2040
-results/eval_snr10_x2/worker_1.log	2040
-results/final_dev/runs_ar1.jsonl	254094
-results/final_dev/runs_ar1b.jsonl	24941
-results/final_dev/runs_harm.jsonl	256170
-results/final_eval_holdout/curves.npz	2854146
-results/final_eval_holdout/job.log	23
-results/final_eval_holdout/job_interrupted.log	0
-results/final_eval_holdout/regression_f24fafa.log	228
-results/final_eval_holdout/runs_0.jsonl	55279723
-results/final_eval_holdout/runs_1.jsonl	55301884
-results/final_eval_holdout/runs_cusum_0.jsonl	3950071
-results/final_eval_holdout/runs_cusum_1.jsonl	3953135
-results/final_eval_holdout/worker_0.log	7800
-results/final_eval_holdout/worker_0_interrupted.log	1923
-results/final_eval_holdout/worker_1.log	7800
-results/final_eval_holdout/worker_1_interrupted.log	1873
-results/final_eval_meas_p/curves.npz	359036
-results/final_eval_meas_p/job.log	890
-results/final_eval_meas_p_8a/curves.npz	359036
-results/final_eval_meas_p_8a/job.log	896
-results/final_eval_meas_p_8a/runs_full.jsonl	15329934
-results/final_eval_meas_ps/curves.npz	359036
-results/final_eval_meas_ps/job.log	892
-results/final_eval_meas_ps_8a/curves.npz	359036
-results/final_eval_meas_ps_8a/job.log	898
-results/final_eval_meas_ps_8a/runs_full.jsonl	9962163
-results/final_eval_meas_s_8a/curves.npz	359596
-results/final_eval_meas_s_8a/job.log	685
-results/final_eval_meas_s_8a/runs_0.jsonl	7692164
-results/final_eval_meas_s_8a/runs_1.jsonl	7672986
-results/final_eval_meas_s_8a/worker_0.log	500
-results/final_eval_meas_s_8a/worker_1.log	500
-results/final_eval_v2e/curves.npz	2664096
-results/final_eval_v2e/runs_n0.jsonl	3926568
-results/final_eval_v2e/runs_n1.jsonl	3937975
-results/final_eval_v2e/runs_reuse.jsonl	102574183
-results/gap_check2/curves.npz	22206
-results/gap_check3/curves.npz	27892
-results/gap_check4/curves.npz	22250
-results/gap_check4a/curves.npz	52038
-results/kebv_heldout_T0.5.log	2822
-results/motion_coherence_M256_mic.log	2940
-results/motion_coherence_M256_source.log	2940
-results/motion_coherence_M64.log	4442
-results/partial_drift_oracle_2s.log	2679
-results/partial_drift_oracle_2s_weight.log	1454
-results/partial_drift_random_decay.log	2678
-results/partial_drift_random_decay_weight.log	1452
-results/prequential_train12.log	2067
-results/protocol_final_sel/runs_a.jsonl	566118
-results/protocol_final_sel/runs_b.jsonl	671799
-results/protocol_final_sel/runs_reuse.jsonl	1112709
-results/protocol_v2_sel/runs_a.jsonl	1888111
-results/protocol_v2_sel/runs_b.jsonl	1942965
-results/protocol_v2_sel/runs_c.jsonl	85088
-results/protocol_v2_sel/runs_e0.jsonl	234636
-results/protocol_v2_sel/runs_e1.jsonl	233632
-results/protocol_v2_sel/runs_h0.jsonl	239998
-results/protocol_v2_sel/runs_h1.jsonl	120232
-results/protocol_v2_sel/runs_m0.jsonl	234749
-results/protocol_v2_sel/runs_m1.jsonl	338963
-results/protocol_v2_sel/runs_m2.jsonl	337170
-results/protocol_v2_sel/runs_m3.jsonl	150450
-results/protocol_v2_sel/runs_n0.jsonl	15126
-results/protocol_v2_sel/runs_n1.jsonl	14664
-results/protocol_v2_sel/runs_p2.jsonl	245413
-results/protocol_v2_sel/runs_p3.jsonl	57294
-results/protocol_v2_sel/runs_s0.jsonl	221733
-results/protocol_v2_sel/runs_s1.jsonl	222643
-results/protocol_v2_sel_cusum/eval_logs/job.log	316
-results/protocol_v2_sel_cusum/eval_logs/worker_0.log	7800
-results/protocol_v2_sel_cusum/eval_logs/worker_1.log	7800
-results/protocol_v2_sel_cusum/job.log	666
-results/protocol_v2_sel_cusum/runs_0.jsonl	12509990
-results/protocol_v2_sel_cusum/runs_1.jsonl	12718740
-results/protocol_v2_sel_cusum/worker_0.log	37
-results/protocol_v2_sel_cusum/worker_1.log	37
-results/revision3_diag/run.log	10
-results/revision5_diag/run_0.log	12
-results/revision5_diag/run_1.log	12
-results/revision5_diag/runs_0.jsonl	5472
-results/revision5_diag/runs_1.jsonl	5460
-results/ringbuf_history_access_run.log	8982
-results/ringbuf_isf_profile_run.log	3650
-results/risk_decomposition.log	2405
-results/risk_decomposition_M128.log	2415
-results/risk_decomposition_resonant.log	2405
-results/shat_range_oracle_2s.log	2538
-results/shat_range_oracle_2s_robust.log	483
-results/shat_range_oracle_2s_robust2.log	716
-results/shat_range_oracle_2s_weight.log	834
-results/shat_range_random_decay.log	2530
-results/shat_range_random_decay_robust.log	512
-results/shat_range_random_decay_robust2.log	753
-results/shat_range_random_decay_weight.log	848
-results/shat_robustness.log	2813
-results/shrink_theory.log	7540
-results/sid/runs_ar1.jsonl	363512
-results/sid/runs_harm.jsonl	369407
-results/structured_drift_dsig0_partial.log	370
-results/structured_drift_dsig2.log	740
-results/structured_drift_preq_a.log	422
-results/structured_drift_preq_b.log	424
-results/structured_shrinkage.log	6886
-results/weight_selection.log	2329
-results/weight_selection_aligned.log	411
-results/ringbuf_history_access/access/bank_ar1_R1_300.jsonl.gz	37986
-results/ringbuf_history_access/access/bank_ar1_R1_301.jsonl.gz	37303
-results/ringbuf_history_access/access/bank_ar1_R1_302.jsonl.gz	38206
-results/ringbuf_history_access/access/bank_ar1_R1_303.jsonl.gz	33326
-results/ringbuf_history_access/access/bank_ar1_R1_304.jsonl.gz	37975
-results/ringbuf_history_access/access/bank_ar1_R2_300.jsonl.gz	37986
-results/ringbuf_history_access/access/bank_ar1_R2_301.jsonl.gz	37303
-results/ringbuf_history_access/access/bank_ar1_R2_302.jsonl.gz	37578
-results/ringbuf_history_access/access/bank_ar1_R2_303.jsonl.gz	37151
-results/ringbuf_history_access/access/bank_ar1_R2_304.jsonl.gz	38124
-results/ringbuf_history_access/access/bank_ar1_R3_300.jsonl.gz	38498
-results/ringbuf_history_access/access/bank_ar1_R3_301.jsonl.gz	37023
-results/ringbuf_history_access/access/bank_ar1_R3_302.jsonl.gz	38184
-results/ringbuf_history_access/access/bank_ar1_R3_303.jsonl.gz	36893
-results/ringbuf_history_access/access/bank_ar1_R3_304.jsonl.gz	38045
-results/ringbuf_history_access/access/bank_ar1_S1_300.jsonl.gz	37771
-results/ringbuf_history_access/access/bank_ar1_S1_301.jsonl.gz	37173
-results/ringbuf_history_access/access/bank_ar1_S1_302.jsonl.gz	38254
-results/ringbuf_history_access/access/bank_ar1_S1_303.jsonl.gz	33326
-results/ringbuf_history_access/access/bank_ar1_S1_304.jsonl.gz	38085
-results/ringbuf_history_access/access/bank_ar1_S2_300.jsonl.gz	37969
-results/ringbuf_history_access/access/bank_ar1_S2_301.jsonl.gz	37116
-results/ringbuf_history_access/access/bank_ar1_S2_302.jsonl.gz	38192
-results/ringbuf_history_access/access/bank_ar1_S2_303.jsonl.gz	33326
-results/ringbuf_history_access/access/bank_ar1_S2_304.jsonl.gz	37392
-results/ringbuf_history_access/access/bank_ar1_S5_300.jsonl.gz	38585
-results/ringbuf_history_access/access/bank_ar1_S5_301.jsonl.gz	37879
-results/ringbuf_history_access/access/bank_ar1_S5_302.jsonl.gz	37832
-results/ringbuf_history_access/access/bank_ar1_S5_303.jsonl.gz	33643
-results/ringbuf_history_access/access/bank_ar1_S5_304.jsonl.gz	38150
-results/ringbuf_history_access/access/bank_ar1_S7_300.jsonl.gz	37232
-results/ringbuf_history_access/access/bank_ar1_S7_301.jsonl.gz	38559
-results/ringbuf_history_access/access/bank_ar1_S7_302.jsonl.gz	37650
-results/ringbuf_history_access/access/bank_ar1_S7_303.jsonl.gz	38625
-results/ringbuf_history_access/access/bank_ar1_S7_304.jsonl.gz	38908
-results/ringbuf_history_access/access/bank_ar1_S8_300.jsonl.gz	33906
-results/ringbuf_history_access/access/bank_ar1_S8_301.jsonl.gz	33739
-results/ringbuf_history_access/access/bank_ar1_S8_302.jsonl.gz	33909
-results/ringbuf_history_access/access/bank_ar1_S8_303.jsonl.gz	33326
-results/ringbuf_history_access/access/bank_ar1_S8_304.jsonl.gz	33899
-results/ringbuf_history_access/access/bank_harmonic_R1_300.jsonl.gz	36952
-results/ringbuf_history_access/access/bank_harmonic_R1_301.jsonl.gz	36583
-results/ringbuf_history_access/access/bank_harmonic_R1_302.jsonl.gz	38130
-results/ringbuf_history_access/access/bank_harmonic_R1_303.jsonl.gz	37881
-results/ringbuf_history_access/access/bank_harmonic_R1_304.jsonl.gz	36845
-results/ringbuf_history_access/access/bank_harmonic_R2_300.jsonl.gz	36952
-results/ringbuf_history_access/access/bank_harmonic_R2_301.jsonl.gz	36583
-results/ringbuf_history_access/access/bank_harmonic_R2_302.jsonl.gz	37842
-results/ringbuf_history_access/access/bank_harmonic_R2_303.jsonl.gz	37328
-results/ringbuf_history_access/access/bank_harmonic_R2_304.jsonl.gz	37229
-results/ringbuf_history_access/access/bank_harmonic_R3_300.jsonl.gz	38945
-results/ringbuf_history_access/access/bank_harmonic_R3_301.jsonl.gz	39102
-results/ringbuf_history_access/access/bank_harmonic_R3_302.jsonl.gz	38495
-results/ringbuf_history_access/access/bank_harmonic_R3_303.jsonl.gz	37865
-results/ringbuf_history_access/access/bank_harmonic_R3_304.jsonl.gz	38180
-results/ringbuf_history_access/access/bank_harmonic_S1_300.jsonl.gz	36645
-results/ringbuf_history_access/access/bank_harmonic_S1_301.jsonl.gz	37267
-results/ringbuf_history_access/access/bank_harmonic_S1_302.jsonl.gz	38186
-results/ringbuf_history_access/access/bank_harmonic_S1_303.jsonl.gz	37757
-results/ringbuf_history_access/access/bank_harmonic_S1_304.jsonl.gz	36871
-results/ringbuf_history_access/access/bank_harmonic_S2_300.jsonl.gz	36592
-results/ringbuf_history_access/access/bank_harmonic_S2_301.jsonl.gz	37323
-results/ringbuf_history_access/access/bank_harmonic_S2_302.jsonl.gz	37607
-results/ringbuf_history_access/access/bank_harmonic_S2_303.jsonl.gz	37680
-results/ringbuf_history_access/access/bank_harmonic_S2_304.jsonl.gz	37580
-results/ringbuf_history_access/access/bank_harmonic_S5_300.jsonl.gz	38843
-results/ringbuf_history_access/access/bank_harmonic_S5_301.jsonl.gz	38818
-results/ringbuf_history_access/access/bank_harmonic_S5_302.jsonl.gz	37877
-results/ringbuf_history_access/access/bank_harmonic_S5_303.jsonl.gz	38192
-results/ringbuf_history_access/access/bank_harmonic_S5_304.jsonl.gz	38453
-results/ringbuf_history_access/access/bank_harmonic_S8_300.jsonl.gz	32340
-results/ringbuf_history_access/access/bank_harmonic_S8_301.jsonl.gz	33072
-results/ringbuf_history_access/access/bank_harmonic_S8_302.jsonl.gz	33661
-results/ringbuf_history_access/access/bank_harmonic_S8_303.jsonl.gz	33381
-results/ringbuf_history_access/access/bank_harmonic_S8_304.jsonl.gz	33421
-results/ringbuf_history_access/access/main_ar1_R1_300.jsonl.gz	25349
-results/ringbuf_history_access/access/main_ar1_R1_301.jsonl.gz	25004
-results/ringbuf_history_access/access/main_ar1_R1_302.jsonl.gz	25341
-results/ringbuf_history_access/access/main_ar1_R1_303.jsonl.gz	24292
-results/ringbuf_history_access/access/main_ar1_R1_304.jsonl.gz	25208
-results/ringbuf_history_access/access/main_ar1_R2_300.jsonl.gz	25230
-results/ringbuf_history_access/access/main_ar1_R2_301.jsonl.gz	25004
-results/ringbuf_history_access/access/main_ar1_R2_302.jsonl.gz	25224
-results/ringbuf_history_access/access/main_ar1_R2_303.jsonl.gz	25265
-results/ringbuf_history_access/access/main_ar1_R2_304.jsonl.gz	25254
-results/ringbuf_history_access/access/main_ar1_R3_300.jsonl.gz	25748
-results/ringbuf_history_access/access/main_ar1_R3_301.jsonl.gz	25679
-results/ringbuf_history_access/access/main_ar1_R3_302.jsonl.gz	25894
-results/ringbuf_history_access/access/main_ar1_R3_303.jsonl.gz	25810
-results/ringbuf_history_access/access/main_ar1_R3_304.jsonl.gz	25228
-results/ringbuf_history_access/access/main_ar1_S1_300.jsonl.gz	25349
-results/ringbuf_history_access/access/main_ar1_S1_301.jsonl.gz	24964
-results/ringbuf_history_access/access/main_ar1_S1_302.jsonl.gz	25348
-results/ringbuf_history_access/access/main_ar1_S1_303.jsonl.gz	24292
-results/ringbuf_history_access/access/main_ar1_S1_304.jsonl.gz	25258
-results/ringbuf_history_access/access/main_ar1_S2_300.jsonl.gz	25230
-results/ringbuf_history_access/access/main_ar1_S2_301.jsonl.gz	24964
-results/ringbuf_history_access/access/main_ar1_S2_302.jsonl.gz	25345
-results/ringbuf_history_access/access/main_ar1_S2_303.jsonl.gz	24292
-results/ringbuf_history_access/access/main_ar1_S2_304.jsonl.gz	25252
-results/ringbuf_history_access/access/main_ar1_S5_300.jsonl.gz	25544
-results/ringbuf_history_access/access/main_ar1_S5_301.jsonl.gz	25668
-results/ringbuf_history_access/access/main_ar1_S5_302.jsonl.gz	25313
-results/ringbuf_history_access/access/main_ar1_S5_303.jsonl.gz	24292
-results/ringbuf_history_access/access/main_ar1_S5_304.jsonl.gz	25228
-results/ringbuf_history_access/access/main_ar1_S7_300.jsonl.gz	24967
-results/ringbuf_history_access/access/main_ar1_S7_301.jsonl.gz	25400
-results/ringbuf_history_access/access/main_ar1_S7_302.jsonl.gz	25244
-results/ringbuf_history_access/access/main_ar1_S7_303.jsonl.gz	25454
-results/ringbuf_history_access/access/main_ar1_S7_304.jsonl.gz	25536
-results/ringbuf_history_access/access/main_ar1_S8_300.jsonl.gz	24325
-results/ringbuf_history_access/access/main_ar1_S8_301.jsonl.gz	24207
-results/ringbuf_history_access/access/main_ar1_S8_302.jsonl.gz	24419
-results/ringbuf_history_access/access/main_ar1_S8_303.jsonl.gz	24292
-results/ringbuf_history_access/access/main_ar1_S8_304.jsonl.gz	24355
-results/ringbuf_history_access/access/main_harmonic_R1_300.jsonl.gz	24854
-results/ringbuf_history_access/access/main_harmonic_R1_301.jsonl.gz	24967
-results/ringbuf_history_access/access/main_harmonic_R1_302.jsonl.gz	25435
-results/ringbuf_history_access/access/main_harmonic_R1_303.jsonl.gz	25328
-results/ringbuf_history_access/access/main_harmonic_R1_304.jsonl.gz	25080
-results/ringbuf_history_access/access/main_harmonic_R2_300.jsonl.gz	24966
-results/ringbuf_history_access/access/main_harmonic_R2_301.jsonl.gz	24968
-results/ringbuf_history_access/access/main_harmonic_R2_302.jsonl.gz	25237
-results/ringbuf_history_access/access/main_harmonic_R2_303.jsonl.gz	25138
-results/ringbuf_history_access/access/main_harmonic_R2_304.jsonl.gz	25082
-results/ringbuf_history_access/access/main_harmonic_R3_300.jsonl.gz	26252
-results/ringbuf_history_access/access/main_harmonic_R3_301.jsonl.gz	26223
-results/ringbuf_history_access/access/main_harmonic_R3_302.jsonl.gz	26474
-results/ringbuf_history_access/access/main_harmonic_R3_303.jsonl.gz	26341
-results/ringbuf_history_access/access/main_harmonic_R3_304.jsonl.gz	25464
-results/ringbuf_history_access/access/main_harmonic_S1_300.jsonl.gz	24905
-results/ringbuf_history_access/access/main_harmonic_S1_301.jsonl.gz	25076
-results/ringbuf_history_access/access/main_harmonic_S1_302.jsonl.gz	25326
-results/ringbuf_history_access/access/main_harmonic_S1_303.jsonl.gz	25326
-results/ringbuf_history_access/access/main_harmonic_S1_304.jsonl.gz	25080
-results/ringbuf_history_access/access/main_harmonic_S2_300.jsonl.gz	24854
-results/ringbuf_history_access/access/main_harmonic_S2_301.jsonl.gz	25122
-results/ringbuf_history_access/access/main_harmonic_S2_302.jsonl.gz	25216
-results/ringbuf_history_access/access/main_harmonic_S2_303.jsonl.gz	25251
-results/ringbuf_history_access/access/main_harmonic_S2_304.jsonl.gz	25082
-results/ringbuf_history_access/access/main_harmonic_S5_300.jsonl.gz	26341
-results/ringbuf_history_access/access/main_harmonic_S5_301.jsonl.gz	25932
-results/ringbuf_history_access/access/main_harmonic_S5_302.jsonl.gz	25108
-results/ringbuf_history_access/access/main_harmonic_S5_303.jsonl.gz	26142
-results/ringbuf_history_access/access/main_harmonic_S5_304.jsonl.gz	26174
-results/ringbuf_history_access/access/main_harmonic_S8_300.jsonl.gz	23807
-results/ringbuf_history_access/access/main_harmonic_S8_301.jsonl.gz	24042
-results/ringbuf_history_access/access/main_harmonic_S8_302.jsonl.gz	24214
-results/ringbuf_history_access/access/main_harmonic_S8_303.jsonl.gz	24172
-results/ringbuf_history_access/access/main_harmonic_S8_304.jsonl.gz	24219
-
-#@ section v1.2.0
-# Revision 11 records added in v1.2.0 (code release v1.2.0). Archived in Zenodo version v1.2.0 as
-# pcg-ffanc-results-v1.2.0-part1.tar and pcg-ffanc-results-v1.2.0-part2.tar (logs sanitized by make_zenodo_archive.py;
-# create them with: python make_zenodo_archive.py SOURCE_ROOT pcg-ffanc-results-v1.2.0.tar --section v1.2.0 --max-mib 300).
-# The v1.0.0 files above are unchanged and are carried over into Zenodo version v1.2.0.
-# Zenodo version v1.2.0 also holds the source zip of code release v1.2.0 (the repository at tag v1.2.0, e.g.
-# git archive --format=zip --prefix=pcg-ffanc-v1.2.0/ -o pcg-ffanc-v1.2.0.zip v1.2.0), which contains the summaries,
-# metrics and provenance under results/; the tar archives hold only the run-level records and logs listed below.
-# Version DOI of Zenodo v1.2.0: 10.5281/zenodo.24103221
-results/r11_ablation_holdout/job_hold_ablation.log	0
-results/r11_ablation_holdout/runs_0.jsonl	20405488
-results/r11_ablation_holdout/runs_1.jsonl	20402917
-results/r11_ablation_holdout/worker_hold_ablation_0.log	196
-results/r11_ablation_holdout/worker_hold_ablation_1.log	196
-results/protocol_r11_sel/job_sel_B1_0.log	0
-results/protocol_r11_sel/job_sel_B1_1.log	0
-results/protocol_r11_sel/job_sel_B2_0.log	0
-results/protocol_r11_sel/job_sel_B2_1.log	0
-results/protocol_r11_sel/job_sel_C_0.log	0
-results/protocol_r11_sel/job_sel_C_1.log	0
-results/protocol_r11_sel/job_sel_E0_B2.log	0
-results/protocol_r11_sel/job_sel_E0_C.log	0
-results/protocol_r11_sel/runs_B1_0.jsonl	315989
-results/protocol_r11_sel/runs_B1_1.jsonl	77937
-results/protocol_r11_sel/runs_B2_0.jsonl	1253668
-results/protocol_r11_sel/runs_B2_1.jsonl	1316294
-results/protocol_r11_sel/runs_C_0.jsonl	1755655
-results/protocol_r11_sel/runs_C_1.jsonl	788075
-results/protocol_r11_sel/worker_sel_B1_0_0.log	88
-results/protocol_r11_sel/worker_sel_B1_0_1.log	63
-results/protocol_r11_sel/worker_sel_B1_1_0.log	19
-results/protocol_r11_sel/worker_sel_B1_1_1.log	19
-results/protocol_r11_sel/worker_sel_B2_0_0.log	358
-results/protocol_r11_sel/worker_sel_B2_0_1.log	329
-results/protocol_r11_sel/worker_sel_B2_1_0.log	19
-results/protocol_r11_sel/worker_sel_B2_1_1.log	19
-results/protocol_r11_sel/worker_sel_C_0_0.log	462
-results/protocol_r11_sel/worker_sel_C_0_1.log	218
-results/protocol_r11_sel/worker_sel_C_1_0.log	18
-results/protocol_r11_sel/worker_sel_C_1_1.log	45
-results/protocol_r11_sel/worker_sel_E0_B2_0.log	57
-results/protocol_r11_sel/worker_sel_E0_B2_1.log	57
-results/protocol_r11_sel/worker_sel_E0_C_0.log	114
-results/protocol_r11_sel/worker_sel_E0_C_1.log	114
-results/final_eval_holdout_r11/job_hold_new.log	0
-results/final_eval_holdout_r11/runs_0.jsonl	51388503
-results/final_eval_holdout_r11/runs_1.jsonl	51392819
-results/final_eval_holdout_r11/worker_hold_new_0.log	433
-results/final_eval_holdout_r11/worker_hold_new_1.log	433
-results/eval_roomB_h/job_rooms_roomB.log	0
-results/eval_roomB_h/runs_0.jsonl	56639109
-results/eval_roomB_h/runs_1.jsonl	56729284
-results/eval_roomB_h/worker_rooms_roomB_0.log	4200
-results/eval_roomB_h/worker_rooms_roomB_1.log	4200
-results/eval_roomC_h/job_rooms_roomC.log	0
-results/eval_roomC_h/runs_0.jsonl	55083129
-results/eval_roomC_h/runs_1.jsonl	55117657
-results/eval_roomC_h/worker_rooms_roomC_0.log	4200
-results/eval_roomC_h/worker_rooms_roomC_1.log	4200
-results/eval_snr10_h/job_rooms_snr10.log	0
-results/eval_snr10_h/runs_0.jsonl	29020110
-results/eval_snr10_h/runs_1.jsonl	29014735
-results/eval_snr10_h/worker_rooms_snr10_0.log	2040
-results/eval_snr10_h/worker_rooms_snr10_1.log	2040
-results/final_eval_meas_s_h/job_meas_meas_s.log	0
-results/final_eval_meas_s_h/runs_0.jsonl	15399998
-results/final_eval_meas_s_h/runs_1.jsonl	15478944
-results/final_eval_meas_s_h/worker_meas_meas_s_0.log	1060
-results/final_eval_meas_s_h/worker_meas_meas_s_1.log	1060
-results/final_eval_meas_p_h/job_meas_meas_p.log	0
-results/final_eval_meas_p_h/runs_0.jsonl	15397643
-results/final_eval_meas_p_h/runs_1.jsonl	15379931
-results/final_eval_meas_p_h/worker_meas_meas_p_0.log	980
-results/final_eval_meas_p_h/worker_meas_meas_p_1.log	980
-results/r11_preflight/ref_localize_roomB_ar1_S8_480.npz	635994
+# Files of the Zenodo archives of v2.0.0: archive, path, bytes, SHA-256.
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/c4_numba/c4_off.jsonl	7072	73ec5df1c5a5c7b064a66c43caf7a46456d932b9ef9ca7307ef08cd17da4358d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/c4_numba/c4_on.jsonl	7075	3d169989a6dc52fb889f7be2cb83ba49f01bac97b7707eae03f65c3fc385586c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/c4_numba/c4_ref_pra2.jsonl	7069	f314b76080ad858a65fb6b0e907e198a2131299e44e24a21507a3a0cf8f8a175
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shard_plans.jsonl	2392	b088976bcb66744ea9baf4ab887502fe3904b924f2b941a91cb5a278181afb46
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-0-of-8.jsonl	25397323	9f252622eb50a0724363da175c3db6508871d4e58b89cf4cf764cff531ec6546
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-1-of-8.jsonl	25413839	18b63f9ee7ef07278da70fef685382d172688551d59c3264a533655858148feb
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-2-of-8.jsonl	25417999	89641d45ae4436b85abd75fcbfff4e7fa73195c475a01a3aef00c33f03759e19
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-3-of-8.jsonl	25391268	2a288948ff20f89be0363a6a512d74563c4a54ed668bd95a12fbeb993d69167a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-4-of-8.jsonl	25344433	3718fa99bcdf407636308cb5d9d59b710687694b5e4f105cd4e5bce55d275b4a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-5-of-8.jsonl	25429741	423ef2ff11b421dffe6f7503519d0446a5b4ea27bb021c23c44891f5b38e32c1
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-6-of-8.jsonl	25387598	1080b6f56b556cabd9f9273f44c315d1b9e9f533317cd7116a9e2ace26095fae
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-A/part-7-of-8.jsonl	25418554	289a938d7caf682e77cab984aa689f588a5c27ab0cf215655e20a2575901ef6d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-0-of-8.jsonl	13205520	8ab29c8ed6bb6fabad15f77564b7bfb9412b876a59ad3b5b748365477853440d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-1-of-8.jsonl	13009547	13181cdcc97fd92f648cea8f9ff22f5f9a972b9f0fc04d5f119df60b034fe731
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-2-of-8.jsonl	13247122	b2d033ed4205600191e3c7b7a43846ec077d738735a4770eb31227d5d595ff03
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-3-of-8.jsonl	13091284	40491a06852f5e485a97d6ef4b6812142919ba3008364eae6ad50a2c0a45806f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-4-of-8.jsonl	13197844	ae6a1ef8b8fc6649ceeb461aeb71ec9b65b0f782d6a6ed50d31b8d8d7cacd997
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-5-of-8.jsonl	13124524	2759c96c7ed0966ed7e36ec6a5a9863af6efc4de2ccc34fe8cb17558d5444dd0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-6-of-8.jsonl	13083736	9b72139f1c1a3758dbfdf84fda6977dbc8e788050a998d72aa428d4b8304d205
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-B/part-7-of-8.jsonl	13092672	fd07bcf7066b11a09a30e58f79361e5fcbda0dd04a6d1a37934adff96673615e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-0-of-8.jsonl	12888518	6c52b0bdd936bb3406121d43fdd8416407532383d0bfc323abf25be05b4fe274
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-1-of-8.jsonl	12577147	8a2f46148406e8eaacec83e5dd72fdd6ce5dfc31506bdc14c2f81e22d8ed0a77
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-2-of-8.jsonl	12972531	b6a5ffb5de7d054c802de62a17e90629fd53d3b3739b0d96f74b4aa02f1dc77c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-3-of-8.jsonl	12763406	e84f8ee6a93918b6f7ab2f92ae65056b5422951db1921eb26724451ef309cc9c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-4-of-8.jsonl	12713168	e54f55a594bf7edbc462ebdc670ec439a3dbc72962cc13c5fc56314c27e017ca
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-5-of-8.jsonl	12778028	335debfd610db96baf0ba645a800dcb189adc484414b19033c6536050a52a8b5
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-6-of-8.jsonl	12787225	2d291fc5e565ebd177b1628cb9488ae2ff9141c52ab826c1ee1d2ef16b4d4244
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-C/part-7-of-8.jsonl	12802527	717c123e56b0afdec55734801adf825ad1fd88791dd44eb2428f5d8808ef617e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-0-of-8.jsonl	10505908	1f9f25a32d60efc403c2adb46ba072846945e941b9655ac58bdba7505e017bf2
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-1-of-8.jsonl	10518504	06e66487fe3f2bdccaf3a5baf5df0a4af1aa4418bcf797f513c16eba6c35ad3d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-2-of-8.jsonl	10513481	c54acdbe1694a3701cc87ef3b8f6ffe01b204de770865e2710a50f3915a31865
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-3-of-8.jsonl	10496447	4dec3885e0869157998addc8270c5e43a13880bfbd841b11894a2eed31be82f4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-4-of-8.jsonl	10502857	3c1b0f63f9365359a4bbce886b8bec74cc65744e627982a839efff35cdba0389
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-5-of-8.jsonl	10555433	4ec72f1260a3e75748107169a8f24d14d40c0358e8e73f17537b066d7048b945
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-6-of-8.jsonl	10519642	79b93e4a70c1b018c9ef3b01f72884cda6a441b8d6834a6d93d58162f23f0697
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-MM/part-7-of-8.jsonl	10538398	fada98ea8a98ee2fcf829de5bea5b96f3db62e2db052231da9a0ff645fc514fe
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-0-of-8.jsonl	15468411	0a442c96c9e022488bedac4ffd52885bb4f5107f0e4723cb5f21861009044434
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-1-of-8.jsonl	15471944	eff08ef5ae25df9b59326341710ace8b6c0573b4d890ffc64fc962c3d431fc8d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-2-of-8.jsonl	15480556	0977771f366955fb073bc9240079ff83f12c67babd0759d310122d3affcd362d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-3-of-8.jsonl	15475833	53a01b1682c7da5da44b4b26cffb878c51e15dbe71482154a551f8f106b773cd
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-4-of-8.jsonl	15439505	6c4885795eee5bc0c9e73d3f286ead8949fb6870e97256f41817755b82ce8fb8
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-5-of-8.jsonl	15481814	986c364e1540bda77895a6d5234886e4aa80441ce3bc37dfe829d4f469e4f7e4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-6-of-8.jsonl	15469018	715b590cff66864f7870a46602459a80ac6ef25e363bbed5c7300645d16aa3fd
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SE/part-7-of-8.jsonl	15484274	1ddbb7ac144cbe024184ae717b1ca32b7b9c1b7a16ef8cd18b52288c855ab379
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-0-of-8.jsonl	7738364	6f5039ea81e946f8998b191f0eb8aba6867c244aa804347834e02c561d99f3ea
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-1-of-8.jsonl	7740266	a3b7d34021db25d35d4bb11e3b109b63f1d3706482e1a3951f117c1313a085fa
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-2-of-8.jsonl	7738853	b5e63a8fbbea04771f4e4d8880afdbb255d76abde43ff6fd7f6785c30d34a866
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-3-of-8.jsonl	7736530	aaf298ebc1f8e9526eb1a2440f2f6186071375125c3ed31fde6c86000dea23f1
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-4-of-8.jsonl	7721077	2159b653a46b93a232235ecbdc00f89546ab1f2348e59bbe4b9d74ac42b8a8c5
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-5-of-8.jsonl	7743612	fd794a64d9779b7a6183cb9c4c897a4f45bd28f03f5d1fb1b286d7380e452257
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-6-of-8.jsonl	7734646	4289ff68f6d065470e1b2d8bf87ed3e27015a5d2a446eaab7d244d56e9d56de0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SP/part-7-of-8.jsonl	7744385	04b0f1fb689c38ffc51f90fa24295ce5251f150e69cd67a7fae6d750469ffaff
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-0-of-8.jsonl	13539674	f819fe6e1d9f7f1a55b1caebcd08b0080005d9c870817e5dd48b8b3751ec691c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-1-of-8.jsonl	13541700	853bf0f891f855f3228b5ca29c7408d464cec8ee661bda937ed88d2a064526f6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-2-of-8.jsonl	13542249	4c8ded7a5c6667517cdc309e0cfea262ca8a1c2c3598d5f1182b62db2690d24f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-3-of-8.jsonl	13537446	be3e121b7fa11b99b8a2c976466ae06dfdcc93f77ba64f98ead3758f8552ee67
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-4-of-8.jsonl	13511316	e356f7f32964c2fc2910f0e7beade7f9b46325b055441dd461c7cedabfb54780
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-5-of-8.jsonl	13560224	77ea2df66c42269192fc6941be125ba1d5fdb94f94d2e460519aeece442009a6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-6-of-8.jsonl	13539404	ec2a9ae3b61fb76c922f1fcfa7887fb8cd8faa229f486c4f8fe50b7c333c00a2
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/shards/E-SW/part-7-of-8.jsonl	13551331	e1c3ddf26554601e379cbe03ad489fb9111abb88a10364095b5464232e5ad9b0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-A/seed-300.jsonl	338192	1171be670b973439e467f5a351d1e541e49a159803482174047ba74ecb0d3b60
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-B/seed-300.jsonl	332662	5b2877ea77c3a6187ef0245870cc892e620644e09f0feed07b8f72a63015faa8
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-C/seed-300.jsonl	333289	9e9f6a98f01969d4eb62c669ea9dd84ed5ca7a9ba35ea939d46ab2bc9b59a0d8
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-MM/seed-300.jsonl	260966	2877fd793a8b312637fe3b5c39e7bfe72f844d4353f66398df152ff3a6c2554f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-SE/seed-300.jsonl	257760	94fa73fe0a02206426b9151997ae1a4ae08b7b290f644fe3a52bcef479f60d70
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-SP/seed-300.jsonl	257788	46161e4213a5d7c2d87e15004c67609ceb7ea0065379589c5a3175a9e6f87fc3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/smoke/E-SW/seed-300.jsonl	338553	1c67a7a71459d23aba1f3e4169670fb83af967fbd5e9e782bc446feea23bf860
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/theory/v12_a.jsonl	217668	dd315443050b8b9eb8f7d5999d0f9c5e83aecc73d4ae0261e89b3744e8bd463b
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17/theory/v12_b.jsonl	213915	d2d69fc82704d0843272f037cf8886fa0c2a52ee740fe43499f89cf5f5656f24
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17b/abl_a.jsonl	19018847	3c48bf5e55ec25b6447ac7a309a0014ffda32489922a0963fd878cf94308c25d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17b/abl_b.jsonl	19027647	aee281c78525c7312face6bc903735f561f87a9410a3dc98babbbe15c5ec0713
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17c/eval_1000_1019.jsonl	14169655	3d2938651a9f66d8a86614d2d2f61c69b1c67e7325f6631b86ef9770cabc9cef
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17c/eval_1020_1039.jsonl	14175310	1a16669f975eba0ea6c69ae8262b078c0aae810b34fb1a8a81e0677e27c75417
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17c/smoke/seed1000.jsonl	30624	54b16a1c7a52beac60185423970bb0df7205362ccfb62801758eec397ab5c2da
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17c/tune.jsonl	595551	61efaf131f4fc1deaacb58b9eeed1f05654924ac702c385bccc53cf02dd213a5
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part0.jsonl	12201427	13b33ba81d537521d47e72ed1dae6a32558e9c5029cd8422740a16d62480b74c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part1.jsonl	12209341	26ecba0e6da3ac9c40b78ae5e1b6af8540aff4586663323a777d7c41f7f5b6d9
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part2.jsonl	12212688	693b881b794a99a3206191542dfeb217429caebb936f7ce05144719d0201b841
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part3.jsonl	12197949	63006d6f5e78fadd8747f8edaa765847f1d40a443b34c79ae91385e46aa58a56
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part4.jsonl	12176303	e4138aa76654e67827f34c747d78924411563873bc2d1b3ebded9aa7c145bee9
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part5.jsonl	12213660	c8cd0aa2fe561481816f0f7acecdc4855d41f1dd508dc2345066bc05fcc31525
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part6.jsonl	12194191	21f079b70f834561dc788d53f5b0b01027d7a0c3d558e9cbcb1d7ccb28fa1866
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-A/part7.jsonl	12209676	e48d98388cab5d511d7eca5ea0e0a998abbf6eb7627fb5cc5c8bb9390802e795
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part0.jsonl	6294052	7fed5ea00902249ad4f7543621b168918e2f0ee943c0c8f6b14750494439bb43
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part1.jsonl	6222728	3e4a05df9845ec955dad0acfe680c28b20806f12b5132728c9c70c3416712fc3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part2.jsonl	6329938	c96a269b901b52cdc20c96fbc56a0fabcacf0de911ef3d621bb53aa6e5b320ac
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part3.jsonl	6245394	95f5b55b116f7535942060fae7623e859b0fe6889939ad28451b3a4353181685
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part4.jsonl	6311543	e48d67ae3b00eb7b83d2940515267f38a296eb5e651f4ba935b2b204530d2e70
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part5.jsonl	6253257	48fa638e3d6ff6d40612b1c441d2ee5f5c915c82c231c16bc70423e0ff361c9f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part6.jsonl	6270112	a012cc6743314a03517b12bb15645b1faa303723b7f63cca34557ab52e7be02a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-B/part7.jsonl	6247468	1ea0f87987e577e8a30972533789a53823528ff4a2ab6ba8aafc84c6895916ac
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part0.jsonl	6141521	02c21db9fb60ae5c9bbd9f0e811ea67c121fb8256133d89af2396ab371d24906
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part1.jsonl	6039786	5da332d6c16d29006c949775ce0479cdffca4ac7fc4404a480adf0dc995f06fa
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part2.jsonl	6185796	777df85e71a137a255a04584365854ca6c232553bcc16e87bb47b21b8d3cda01
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part3.jsonl	6107447	045d357ff05c84cd91e6c6cc2e46be2ac739039db32acd764a8a03f85d74acd6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part4.jsonl	6069257	81cf97698aaad38c28121ed6e07ee7f19308ab7061756e61c7ee563d801ea4c2
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part5.jsonl	6108575	a35ae833e779623b6ebf8a31ad7e2ee410e5ed37fd1a79020217ab0182bd9ee3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part6.jsonl	6115140	9d916821d98f3cca4e34dbc8906a1ab3f1fc04a47b80dc88da106f72cecd16a4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-C/part7.jsonl	6132938	2734b8dd8e96b44a994020a529bb8019dfabee4d991a24164dfcfc54c8d41e53
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part0.jsonl	6622941	6b48951f3d197b5a022a1897052a1812a5138b27fe95147caf240bdaa0a2350a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part1.jsonl	6629219	84c90fe404d09b13498cdbe324ffad971767bb080901ab4700af98215238ed1e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part2.jsonl	6626113	02b90e9917bf677412f9b307a9c1f69a8b999a3a224d17871ad7ddaee9655750
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part3.jsonl	6614231	b838572c01695c16352dde9b1164c56b8bb7b7888b76f84c991b86a22f4e70e0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part4.jsonl	6620011	7c80c0521a98370c16809d538ecaeee57a2fe1e9e302e8d365891e44c5b0b81f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part5.jsonl	6651749	e75198ba58c655f59923358ce7b01db1bb5057f5d5d09eca98177cec60c56d06
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part6.jsonl	6630196	784e414eb108a7c1979a572d411b050b112e21c1cc40f8a210d0e3c8345fc642
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-MM/part7.jsonl	6641956	6c9ea19e5f6243a72aace07ec496e2254c3113869289d59d46bd082bf563bc2b
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part0.jsonl	9752563	ae0e25fde1fdb334f9a7e2489966bc6ba4075f6aca5f9526c57e00f15e017fc9
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part1.jsonl	9755992	8b82c9b249ba9212e70a8187d27b87f8759243e5f188d755fc8e02663f3c4e4f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part2.jsonl	9760736	b802ea541499cb04835752849626e514a0b379fc69d1a90b23b047d2e37e61c1
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part3.jsonl	9756084	7e4bf637d0a80487601baf5e4b2210a070aa4e4ca8cf101e62852961cf4ceb7b
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part4.jsonl	9734684	411d02679d6d26ccf3bee8f693369d2747f67f743ed12774186ed7bc6fe6ead7
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part5.jsonl	9761618	42e1958e7502037a40715080494e65ae79a3f21d94aacf1735981e127a4c6cf7
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part6.jsonl	9751663	b4b3a35286b0bb0af260f3e8bdb86f59c810566cfae40e41eacca323eba76922
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SE/part7.jsonl	9761761	2bf1fd2b9fd9ff8c29cd95116f8053a36f82150931483f3de4314aeb50416e70
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part0.jsonl	4878044	cc6fe182cc7ca02da78bbc04351bd6c1ee3566ac2919615162fcfc7725d1b2d2
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part1.jsonl	4878851	239ef81e544814349d87aca2428c982be41f60db68453dffbcfbb2ac5c1cef83
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part2.jsonl	4880129	d172c255f62588a64e87f1a44c750d7fec682d8b31e0389ee14357c3060ec7f6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part3.jsonl	4877442	45d76a59ee8fdece3ce5f9be1e51a55a3f7038e61757e106fc0612dc61ab6621
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part4.jsonl	4867253	7faefc637c452dffbd3f08b7f355e84a121fb17f6fdf57de00a9b9278c204332
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part5.jsonl	4881206	e8d3f9a46248c5fa3827562eaa84186907142157f5011fbf3bcb4987c086fb92
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part6.jsonl	4875978	098153bcd1c40fd7a986b4d44e9b46d440f32103d4f92fdcc67c780684f71fa9
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SP/part7.jsonl	4882046	d99b31848c0dabcda2f1e7b37969b0107251e20537d9fa27099039f64a52c4b2
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part0.jsonl	6504962	4bedfbdd94b674fe8c166c170495e11d401b681ec98d508b418728e8cfac78f7
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part1.jsonl	6505417	fdff6ad0ca330736ddbf65c136414e8b21c7564af5b44bf7ecf5103ff6ae3ae3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part2.jsonl	6505405	fffc0b2f1747ac1bb0c950338ae3e7d2117350be402076e94c7cf7beaf870e88
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part3.jsonl	6502501	38c7357c8d8e1a291644dfd2553ebadb6d2e434b7a5d74926111692aa2ffcad6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part4.jsonl	6490768	3bee00bc22b210235ef3b711917cbc700d1df608d14ae15fc471caaf9be44d98
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part5.jsonl	6511903	ecf1d9d45295bfd65438c06c39704b5f9a0a47c0a0a22d7011fcd3fc25332b62
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part6.jsonl	6503799	7e63ca5c08f23caa7be21d18f87fe2fcb53bc9e99381d389e4a1eb197b49e1e1
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/eval/E-SW/part7.jsonl	6509723	ddf828221df15c1ffc8193d66cc1fa842ee35de96bf9a793c9612e6aee403f6e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/full_ridge/eval_1000_1039.jsonl	41194970	c1a155d88038bcb74e515a533c2cfdcb508ca15d859414f00bc31673f31c0417
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/full_ridge/tune.jsonl	532640	55c61c8c1ecc21c554f1a081c4811cb46edfb33daad1c16bcded9098a0030965
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part0.jsonl	5085436	d29ae2e79cbdc343afdc6ac0b555544f148eac8dbc5acf12c8fbcc679c772871
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part1.jsonl	4890263	23331394e9323056dcfc37507e92f081bc160bb4d7f9593ec23d16d5819d0b16
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part2.jsonl	5132880	9dacb54a22334ed8ece206afe1b2054723760c80827fb8ce5fc09ac4be98f7e7
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part3.jsonl	4988317	1d2c45e3ab2900e633f793d30df3b563c28b9f9d27a1ce43741020851b3b65fd
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part4.jsonl	5007416	84df621aa987483cf02f1858e589fe6711b4a6e77c77d9aff75adce469cb721a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part5.jsonl	5007770	ea4b431fcb8a317c34e234d4d87e6d2a358f4331e9972cc091e71443e05e34b3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part6.jsonl	5017118	78451a62863d035d22860e6394b99147eb02f7d70d8d0485e85079d8dc69498e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/part7.jsonl	5012386	1596264dd1fea066bd89fa8ba542520c47e9b5d782fda4722fd5d5dd75a62913
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part0.jsonl	4937012	7a6a1cc2e93e710245cd507d57981d49c9503bbf83ddd4547c8a5a09cb032944
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part1.jsonl	4743647	7fe4b3904c8c35ca7e17ea4b8e444f1f6831fa00764a902492cfbb524df3c7b3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part2.jsonl	4985109	37a4dd99237822b8bb1d507d0f36e1212d2a35ae70443193f3561ae72044da19
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part3.jsonl	4841197	c3d4b75891021e36c72479b2a09ea25148081a8ab62fd3626d67166fe3570c9a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part4.jsonl	4859869	b26275a154fae766583893ce58f7f06a0ed800d0fc3d6174f9bd7772062bf746
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part5.jsonl	4859953	46edca4dc20d4377fe4de8f6fb805b278210afa944271af3fc09d9e82c856d85
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part6.jsonl	4869117	eb3b952cfcfd4b676cd8f9f2831ceb26a49630df1046443d71720fbbc7a205df
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/oracle/superseded/part7.jsonl	4865957	7ac6ffdf333268333108128826eb4e3e8a4718d1d3fdcef4e53978b63d972645
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/smoke/eval.jsonl	161735	70e7707c34f42ed1f7c045d7b010a8874f6816eedf42f3fd17f19d0321db15aa
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/smoke/oracle.jsonl	101777	0ffabd455c42ae7eccad27a4eb06e251418890688b6dfde6c5fbc58508ac1281
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/tune/records.jsonl	4066021	c1978269a671b54752e54e99074b3a7b90f6d1a509c384ee5f15706463179e03
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/tune/records_d.jsonl	5493082	5daf02a6d9cca12a48101f0f965ff0f6420cfdd538a10449530b99aa9815b4e6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/tune/records_rls_det.jsonl	881625	0efb662cf96542a2646eca9d877b1fe9967b72be68530e3e452750f1cc6a270b
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17d/tune/records_sftf.jsonl	2109443	cd683fec69fc5baad68619958c965f7ca67015ee44e9769dd9f739fa7a357e14
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e/eval_1000_1019.jsonl	14086522	b61908dc5006319d378ac875bef12f4764fe9367096f75ac790a7c9c4f65547e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e/eval_1020_1039.jsonl	14092170	b278909b4d74ad3b0aa5f9e90ce8382eb9b2c43c4a68f3d25769b91fb3206678
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part0.jsonl	1201511	8fa2f2b9851daed7c40a9593b9aa4534ade801b4b235a3563e89fbe50c88e4c4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part1.jsonl	1183682	6ed289e00f14db27489be0e6934af97b87f6be3fccd2743a752e471939e146ab
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part2.jsonl	1199744	c7acdeb32618cf60010eefb5e547055761dd7453762a4d3e5e28bee23a6d5acf
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part3.jsonl	1189276	232cdb20471dabc4d9e6118ebe4047a25fb4bccc7d17f48ee44b3f8188083ea3
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part4.jsonl	1197128	10dade7da7b26f22ed45004a880a52802c5161c250225665a65c5ff3dc559270
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part5.jsonl	1201064	12107def2cf5af3650fc0e4f8e4b63521e47de2d75d15086c20d4591101f2af6
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part6.jsonl	1193424	dc8799e96a77d32cb0f39a8bb491c3479db02007340a680c5391394ca4fc538e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-B/part7.jsonl	1193380	f474473b9e206e90f59efaca1fbdda4efa40e19e89240b470ed0fd649dc10ecb
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part0.jsonl	1189557	6556363443de8f187df2b1cdc22b7c19a187677adc9d762a67515a45288945ea
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part1.jsonl	1146050	cd5dd0c1a859e2a48b2f8866a80b8d5f6eaea9b7654dfe8ea798ce3eefc1f170
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part2.jsonl	1189497	72cb167fc2f6abb8a2d095e9ade5fb59c32cc1701d45fc0c9cff115e5ba71c60
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part3.jsonl	1166961	03c2980f44ab09bdff4a976562a536f959e032a7a147190460e8c05a5568e3f8
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part4.jsonl	1159496	8b781288619a774d67166154cb1eac220690c7e955ae440ab2b219a06b412a6d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part5.jsonl	1172310	4b7763299e907eb2447245a8ab2cd0f19456c1d774ab59b9fa379e3a06b1bbbb
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part6.jsonl	1174824	5bc4e473f60da0d849203fed1d0c10d0649846a65a42d1286c6642a235997f77
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-C/part7.jsonl	1171756	14400915b5b8794f3eb42896a0b9863fdb05b91e4567a8ce57ec32c208fe8b91
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part0.jsonl	1257887	77328a672c8efb16414015bf653ab4525b49da806e9f6609b440b8a667bd2d4c
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part1.jsonl	1259762	17355179bd8ab918cab03c99f1769c3069d15dd070e53d027626daa70c3c291f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part2.jsonl	1258540	df9862512381a419743b14345c4206df379bb83cea511d4271ad6425eedaa76a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part3.jsonl	1255798	ba457b7cf2d1ff81d83b4cefbf0fbe9468193de0644b120052b0fa5c1a187431
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part4.jsonl	1256546	23e6e6ed6759b2e13dc02fc46182069f11de13d7218b4a154f2d1074fd09a171
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part5.jsonl	1265678	460cef3a0a7ab15a04410c88584d821423cfb5d16d240bdbe90a2fab208dde04
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part6.jsonl	1259156	519e7cf86bc1f0ef310726f3c48d63d8c2ca27bd909a0a1ee818855ecc789c73
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-MM/part7.jsonl	1262833	2681afca9b4935e5142d5e5c69181293812791b55b76aabd4857d0581c52adca
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part0.jsonl	1844436	a5bed2dca7852695a7b9852250a2a6a3975783c05f2102fe9209b173f13b24ff
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part1.jsonl	1844518	ea86626eafdd1ceae386a0e2f50658195c03c8b0add299bc778d4dd6667d4ee4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part2.jsonl	1844734	f1b5ec5e9646f7d0515d59fe81f168eb52278e3fa06a5e395f5f206045ef97dd
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part3.jsonl	1843282	dbe1ce7de0c0577d7949e7680aec79dc0c4746e5c629d8cf6dd0725c97e029a0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part4.jsonl	1838458	f1a39190f24b907997d9f22085ea0567fa77fe6949473734f00de1aae52ae611
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part5.jsonl	1845955	97edea7858dd24a55473accfed949bef647ae35ba742e44a644b211e47c805d7
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part6.jsonl	1843241	b1c5ea2e4ff6536407cf9c71ee91bbfe663c82cd84d90a1a9cf5a0a503ae8973
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SE/part7.jsonl	1845701	66168827847221c75146ca99c52ca9d8254beec254a44b33c6d50e81444e171d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part0.jsonl	922223	6dfd857b512d7b3f5555dba362e05be404cd19869789c7b6e46bcd9c9a839c15
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part1.jsonl	922588	59f99f75fc4544a4ea86e091c426c2c7c92c8365906c01efcb5c56daeee4ec14
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part2.jsonl	923067	19b7b8b31706351c0fcd7b81ac8685ca03bbcf952c20265fbc83ea601f92ec6e
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part3.jsonl	921668	06a8411fbc02aa7f4e9e2dfd9a8276d903514c2949940e56c57aa41e99cc5686
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part4.jsonl	920253	2bc3fe130d629441559430bc6b72c98a4d723fa7bf54abb393250d6545fddb64
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part5.jsonl	923022	2c9a5552820468038ba68da9bd39c974544b1902601ff4128e21deee45d06327
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part6.jsonl	922403	859851663d2dcaa7c4df16b85e01c8a3aaebb83fc6d80b8d57db181a774c1f52
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17e_ext/E-SP/part7.jsonl	923597	6ad6b7193ac0aac666f2826c6bc1c82c8ff8edde954038fc1316312345c407b4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part00.jsonl	14196902	fec1e7a136e867cd0aa1bcab69958201e30e6d57cb367851b01c9007db83122a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part01.jsonl	14197204	7dc1b3ffeaf68a3bb89025f75474ffd6aa8e99b8f789b53cad2d98d4d9130f3d
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part02.jsonl	14199898	db3110909a620a8adcf3aec626c8e2d8aa3df54bd517ef5ab152be9b3040a64f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part03.jsonl	14196495	dc1e5cc4a45a9cc11a905e7583f6f04d4c47b48c710b7a9fd1cfaa7654214be0
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part04.jsonl	14203758	cae877904869c9f7b2fd183385d586422747ae38ff975c5ae7affe0fec268cef
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part05.jsonl	14201714	fffda47e172abc825de1aaa949361d4a5b9cd6c2e69bb42f9dc232affa31d9db
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part06.jsonl	14204344	5debd6cf04ad6f0f21e88e1120ea70a59fbfaec35a2e3f90cb03dec96e3887ee
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part07.jsonl	14200360	acf901ecc6de0e7611d7b1bb119cc51e86838898607910d18ed3f5ff1c12d7ca
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part08.jsonl	9470247	1937bdadaa04bcf8a552488360b015328ba9f41622342f65ad98828bdf04918a
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part09.jsonl	9465641	1352854a77fd9192723c0abf079408f730357bdaee4db9cc789553d93e2c3566
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part10.jsonl	9462799	a0896fa8ffe6cec01d2adcd301027c9c499d0baee799f4001fe1752b75889ea4
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part11.jsonl	9468061	103f66262dae4111b5977619c840e5f4e668f9eb8dcbf4342ef12270ac8b736f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part12.jsonl	9462483	2af7da3ef635203c037aac5dc71c0f318bc052a086f4bf7a25c02c759770e31f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part13.jsonl	9463365	f0d33d45b06aa3e0736678a22c3a5efe32869f21b54931ee38c933bf23bfb7bb
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part14.jsonl	9464711	d6cb92539c6837d916a42832c02f750bdcf61e3a85dec91ca34e3ec29eb94994
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/shards/part15.jsonl	9466647	bc084ce73025efcb28cae9daf99abd39fba5e881df8748b7c724f9441833f808
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17f/smoke.jsonl	526340	592ee6c65ff89c1f0f647cb378a05319c603037f2f174eb32b0e4f2bfc9436fc
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part00.jsonl	3338050	ee188a7a3accc54aed2cca39ae2f7270a50fcb64fe8dfceff34dadee63c43b01
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part01.jsonl	3338553	134a554bd66c9b9595b3b4a9e641602d3a6b5506e741d3a975d8a29f7fa1a494
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part02.jsonl	3337905	acf2e5f85bca7272ef059820c0dcc99677598174be124c7c72ea7c306330a2df
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part03.jsonl	3338244	b2487a3925c74994bf3a04f2a96ddfc34d5d8e6cdb463fbf872adfceb97f0fb8
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part04.jsonl	3338147	fb531359250982ca8b8c2c24d1c53c790e1be65bde7d238ffaefe1b4e1011c94
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part05.jsonl	3337645	2a82b504409b8adfd0dad583f7db4c2bb32883c941df6206398ce6be4fe82250
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part06.jsonl	3337573	b17d4deb8ea87db2b9471af8a32925af7d6e46efc6515f2299a5c6b2bf1a004f
+pcg-ffanc-v2.0.0-records.tar.gz	results/r17g/shards/part07.jsonl	3338040	2641dc354ce4ca1758b805881f97154f84301e1d5a6393c77221b2f05e537609
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_1.json	696	3f22934b38872288aa2b5212cde61229c3ec69c492201961a83470acbdd92332
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_1.npz	8674921	e49017d111557b3571eabe5eb86d3c1b731f862d79eba8a0878586746c72b690
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_2.json	697	bbf6f3b53a7fade74e7adb8262f2cd8f80715426617678ec02ecff795ed76541
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_2.npz	8674962	a0c4309bdc6de472f11db841d93425e4ae6cc657f7e3e0aff65ba2cb82caeccf
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_3.json	697	2c8250fe379d9c296c28df7e8b0bbe5111fe0177a1df47dd65ee8de1e0e3c090
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_asio_3.npz	8675115	fb79eec647ed876f8f7b593fcdc9736515544f8c17f8a40c1d0fa9bb8419d8f0
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_1.json	704	3db5c8a0639b8b3620375f77455fc4b8fa6604ca52d1e79a320103b5c29c2be4
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_1.npz	6925965	429cb9dc10e1b77603ed137e14231c09d354bc28feb6eb8d19c4176b8673b55f
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_2.json	705	8e75958f227208735e9ced2942faed105dbbece95bae169b23c6bbf31977c553
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_2.npz	6926257	92e56c44b0bf31b22c975990c4891a73121cb153bcf99277f4bf2cfea0cc4ab4
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_3.json	704	f8708b995fe75000f806406478a27176ccf1134d653963262741b9cefec00947
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_3.npz	6926089	6bc8b2d0c147abd547abc24057a5e2d1d0a1b60be9c7dd0e255055f4f65c0a56
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_1.json	735	64ea68eb2c5a96b11d6c93bcceaf37f424af41462f66508f041ea13a037f0261
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_1.npz	7837469	0b94789a8b3951ee271ad68e5534cd7ae69175d6ece5711cb52c775b9a86b893
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_2.json	737	6d3ce70458b162ef8f3ca63e698b556856e055df4ac52b02576f9959ef7a6648
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_2.npz	7849785	ab320ad96c821b76f83e5b92dda0bfc45c2fb870e5dba8102fa354d44d118ad5
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_3.json	735	b3ec0e50950fa506947b00af39b70a61048d5cee0daf78b3241c07eb3d346b90
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_direct_retry_3.npz	7849497	b598d12c6a64a0d9c3f4dbf7cd76e386547d768cb3ae5adc69d4b0619935c4f2
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_end.json	693	e6d5689f9a997143b863621ed9dfa0b4d8b87141e451e4882dcf2aa8f1d86acc
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_end.npz	7896580	e19ab9a0fb763fee9ca01134e2ab4cbc9bf36891eb6054505c29e8cfbe60be73
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_start.json	719	be8c067b91e3457e350b01421c57b6d062589656cd91ad9d29c0d39f2cda961c
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_start.npz	7844333	7347d490b511d1b7c71a864f69ebcb78bab169ea8ae1f1359df597649dbfb654
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_1.json	688	4284188920a20d11258f884dfd9c5fa49b6f09527bbf2a0fe9d1b7a8e9ad8fd3
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_1.npz	5729062	7a2c91b6aa199528efca5a43eb71a9eefa9c2b68513228da22b2c8f5524b74e9
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_2.json	690	40945295f9e019440edfd1a08bdc865f5f02507084c2d0453436d0efbdcc23a0
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_2.npz	5729318	82ba3049e7a44a692fc5b5dcd380cd6b623c9b18264e1bf051126684321e2ba5
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_3.json	687	5fc924eb9e109d4f0e1313582e0f2371e5967865a5143a1fcd810e5aab094d2b
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/LB_test_3.npz	5731323	3e8174def6d78de4d530168414d0e3e8a048dc32e066fb3b82db4dee448224d7
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_1.json	712	76b010ad457b0501f77fd07eaf40616af20ca2f270854ab9e1d0ca5b7daefcfb
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_1.npz	8436390	9a4fac7c63ab0f18ec81be6d6bc5bcb1343b7627bc0019ae4c022ff217e610e5
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_2.json	689	64b662b375775b1491c21d025465381fe9b77737dd8a6cf63379a226f9f0fa35
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_2.npz	8465969	67d99f9800f4067c437cee3f4a4b85f727b0cc7a479f743181cee3f7111dfebb
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_2_retry.json	716	0b3643a342116262fd2659ec75a8a7ccd51179f7516fe9e9dd57cf40f591d6f8
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R00_2_retry.npz	8451131	7f4882c2397f6c271f5ea7faf582b1c61d5d18bbd7267ba3bbdc071b78a84468
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R02_f.json	695	975dc50485040e8b40728d331f4ac88ed9763708e7073194c72ab11bae85c82e
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R02_f.npz	8446688	ea93e1f19679d3da271e65e5eb1dd022d03255caf71ba0b6b01b561d2dfeeb52
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R02_t.json	811	2d22e79c67582386c1024cc7bfb84c94ce3ba3fd50ae4e3d2dfd640ac1c73923
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R02_t.npz	8455538	c1bce5b35809fe3027e722a874921ea5c70b9cd0bb4e55c518bb2fea472f9c6a
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R05_f.json	695	ddf83357a66e96c6e9ef1c0350a7ee2a71bee55035ff60af2b13d373b6bebff9
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R05_f.npz	8469971	58bea8f2cd1ede52ba920a1a03fcfbc6604c599bba031e29bdffa7acfa1e33ee
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R05_t.json	693	45fbf4b1ee66a868407d01c4c1be742e9de28ad423cb88f436b00396b9285dda
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R05_t.npz	8466775	ecd87ec4ef00fd724e017501b5fc5649deb5ef51976380778caf3e14c8cb3412
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R10_f.json	693	a24ddb0d1dbc48066f861d534f623daf74b37564a319304a8a47fcbfe59efa4d
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R10_f.npz	8533702	0ca73650d0d53ad7500a1a84a126de72c02c76cfba73db5fca9afdb452cf709b
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R10_t.json	695	f477831b74fe2b5a5efc0b170f4e3dccb6dba5c82f187b2dd1894a71c53c8c9e
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R10_t.npz	8468946	ec6325dcfe395a2856226ce3f2da7c97b3a08610d5df9703dbadefc8628ff777
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R20_f.json	694	c46a9bf355ef666ca610580109a8d0d9f3844ae5e081af540d2d8646f4b96caa
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R20_f.npz	8705446	74dfb4e82718272e7d03dc36058696ec73df33fdaad12d3d271df4725c3324bf
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R20_t.json	696	4de2f30e13d8ddb55e9c756efeeb1575afe8779cdbbf554c4146dfae1afc872f
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/R20_t.npz	8444198	3979b494c43b8853caa73d090a172aa85f33e83cec5582606e3a18ea8b931e29
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/S_end.json	694	ba0914fc5ea578c0aca51130693d046d6e5d16fbed1af9760f4eaa3a53f06a10
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/S_end.npz	8654621	87940229ccf35edf4eaf905d95781f68a83da075e97eb1645b4aa422ebda2f66
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/S_start.json	714	857b53e6eae8c959393fd4aae26c133d75ac3489f96fe7e66939d6826a79cdcf
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/raw/S_start.npz	8651359	f2ef983d34cb7b5f73f58aff2f196a7ef9cf1a7cf9d681139e6b4d74f2ecdfda
+pcg-ffanc-v2.0.0-lab-ir.tar.gz	data/lab_ir/README.md	3308	06eafc2ed48d7629e7115427f194e4d8dee6d1bdd9752a44ca69b6413bd77e1e

@@ -1,0 +1,731 @@
+{
+  "provenance": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "da5c97e4fde9e6d55e5149b2df338914f3569333",
+    "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+  },
+  "seed620": [
+    {
+      "cell": [
+        "A",
+        "ar1",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -9.444570019074124,
+        "A2": -16.09489152054326,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 881152.1025641026
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -9.444637405234,
+        "A2": -16.094891739800655,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 881152.1025641026
+      },
+      "delta": {
+        "A1": -6.738615987522678e-05,
+        "A2": -2.1925739446260195e-07
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -13.935689336240562,
+        "A2": -15.574536334598626,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2021277.641025641
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -13.93673581591685,
+        "A2": -15.574536294469832,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2021277.641025641
+      },
+      "delta": {
+        "A1": -0.0010464796762867934,
+        "A2": 4.0128794509541876e-08
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -13.325256235970661,
+        "A2": -15.207616164469878,
+        "det": 3,
+        "fmax": 25191578.0,
+        "fmean": 3461371.628205128
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -13.32554109630799,
+        "A2": -15.207627793442125,
+        "det": 3,
+        "fmax": 25191578.0,
+        "fmean": 3461371.628205128
+      },
+      "delta": {
+        "A1": -0.000284860337329107,
+        "A2": -1.1628972247379465e-05
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -14.943559891884671,
+        "A2": -16.842125493849537,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2018188.2243589743
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -14.943776903506036,
+        "A2": -16.842123826586764,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2018188.2243589743
+      },
+      "delta": {
+        "A1": -0.00021701162136444907,
+        "A2": 1.6672627722869038e-06
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -14.213768435934146,
+        "A2": -19.078391575261026,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1017892.5705128205
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -14.21380442163114,
+        "A2": -19.07700273074979,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1017892.5705128205
+      },
+      "delta": {
+        "A1": -3.5985696994700334e-05,
+        "A2": 0.0013888445112364423
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -16.3397194413531,
+        "A2": -18.640871530097822,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2189186.8076923075
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -16.336012083266752,
+        "A2": -18.644321030728886,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2176183.6602564105
+      },
+      "delta": {
+        "A1": 0.003707358086348478,
+        "A2": -0.003449500631063529
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -13.154260729217226,
+        "A2": -18.410831360052274,
+        "det": 4,
+        "fmax": 25191578.0,
+        "fmean": 3682833.1923076925
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -13.154384324441896,
+        "A2": -18.41216353999946,
+        "det": 4,
+        "fmax": 25191578.0,
+        "fmean": 3663992.6153846155
+      },
+      "delta": {
+        "A1": -0.00012359522466987016,
+        "A2": -0.001332179947187484
+      }
+    },
+    {
+      "cell": [
+        "A",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -17.1483659847315,
+        "A2": -19.967930654947985,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2144737.346153846
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -17.147526576126406,
+        "A2": -19.96950302418778,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2143207.564102564
+      },
+      "delta": {
+        "A1": 0.0008394086050955707,
+        "A2": -0.0015723692397955347
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "ar1",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -6.606003481531788,
+        "A2": -10.15661857771674,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 963672.3333333334
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -6.613344078502516,
+        "A2": -10.156615935991267,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 963672.3333333334
+      },
+      "delta": {
+        "A1": -0.007340596970728086,
+        "A2": 2.641725473040424e-06
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -7.471724095307115,
+        "A2": -10.65866952718177,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2067454.5128205128
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -7.472209467012845,
+        "A2": -10.658668506171875,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2067454.5128205128
+      },
+      "delta": {
+        "A1": -0.0004853717057295981,
+        "A2": 1.0210098952967428e-06
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -10.120332512187503,
+        "A2": -10.551665357982303,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2097003.8717948718
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -10.120213088261593,
+        "A2": -10.551664371356546,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2097003.8717948718
+      },
+      "delta": {
+        "A1": 0.00011942392590924555,
+        "A2": 9.866257570934067e-07
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -8.777676031206457,
+        "A2": -10.11072136522208,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2023100.5576923077
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -8.776915576752739,
+        "A2": -10.11079973100799,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2023100.5576923077
+      },
+      "delta": {
+        "A1": 0.0007604544537187508,
+        "A2": -7.836578591025045e-05
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -8.986309313193267,
+        "A2": -15.90486672895777,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1208391.5192307692
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -8.986182757501867,
+        "A2": -15.90486528611063,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1208391.5192307692
+      },
+      "delta": {
+        "A1": 0.00012655569140029854,
+        "A2": 1.442847141319703e-06
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -12.556346760584074,
+        "A2": -16.454230261105284,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2304987.7756410255
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -12.55643030228734,
+        "A2": -16.4542383924011,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2304987.7756410255
+      },
+      "delta": {
+        "A1": -8.354170326718702e-05,
+        "A2": -8.131295814450823e-06
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -10.28489330005156,
+        "A2": -14.730754701738455,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2293721.608974359
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -10.284860031459505,
+        "A2": -14.730748482942069,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2293721.608974359
+      },
+      "delta": {
+        "A1": 3.326859205543542e-05,
+        "A2": 6.218796386292524e-06
+      }
+    },
+    {
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -8.847478820935454,
+        "A2": -14.439462433829792,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2281508.769230769
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -8.846706904629158,
+        "A2": -14.415963302244354,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2288392.7884615385
+      },
+      "delta": {
+        "A1": 0.0007719163062951395,
+        "A2": 0.023499131585438704
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "ar1",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -6.598355416606702,
+        "A2": -10.482902712585773,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1064596.2243589743
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -6.598363161149344,
+        "A2": -10.482910112718598,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1064596.2243589743
+      },
+      "delta": {
+        "A1": -7.744542641852092e-06,
+        "A2": -7.400132824741945e-06
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "ar1",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -9.952615425799635,
+        "A2": -11.00340843352728,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1051874.7756410257
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -9.952620730095173,
+        "A2": -11.003417752613249,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1051874.7756410257
+      },
+      "delta": {
+        "A1": -5.30429553791123e-06,
+        "A2": -9.319085968684249e-06
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "ar1",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -10.527320318528394,
+        "A2": -10.864985847934632,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1026150.1794871795
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -10.527324474537492,
+        "A2": -10.86499503802661,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1026150.1794871795
+      },
+      "delta": {
+        "A1": -4.1560090977554864e-06,
+        "A2": -9.19009197808407e-06
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "ar1",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 1,
+        "A1": 0.0,
+        "A2": 0.0,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 2318377.826923077
+      },
+      "actual": {
+        "fail": 1,
+        "A1": 0.0,
+        "A2": 0.0,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 2318377.826923077
+      },
+      "delta": {
+        "A1": 0.0,
+        "A2": 0.0
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -7.27993879638002,
+        "A2": -14.351178504947384,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1129108.9615384615
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -7.279904331576842,
+        "A2": -14.35118615098222,
+        "det": 0,
+        "fmax": 9991652.0,
+        "fmean": 1129108.9615384615
+      },
+      "delta": {
+        "A1": 3.446480317848e-05,
+        "A2": -7.64603483638382e-06
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "harmonic",
+        "S2 src 30cm"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -9.637593858709101,
+        "A2": -14.828985407072858,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2270522.1602564105
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -9.638422173099327,
+        "A2": -14.837235082579827,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2243267.782051282
+      },
+      "delta": {
+        "A1": -0.0008283143902261259,
+        "A2": -0.008249675506968757
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "harmonic",
+        "S5 src 30cm cont"
+      ],
+      "expected": {
+        "fail": 0,
+        "A1": -8.544940885324952,
+        "A2": -13.37544914486193,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2366632.8333333335
+      },
+      "actual": {
+        "fail": 0,
+        "A1": -8.544807618770351,
+        "A2": -13.372457781483405,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 2395416.9935897435
+      },
+      "delta": {
+        "A1": 0.00013326655460055292,
+        "A2": 0.002991363378525236
+      }
+    },
+    {
+      "cell": [
+        "C",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "expected": {
+        "fail": 1,
+        "A1": 0.0,
+        "A2": 0.0,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 8045892.675862069
+      },
+      "actual": {
+        "fail": 1,
+        "A1": 0.0,
+        "A2": 0.0,
+        "det": 1,
+        "fmax": 25191578.0,
+        "fmean": 8050830.179310345
+      },
+      "delta": {
+        "A1": 0.0,
+        "A2": 0.0
+      }
+    }
+  ],
+  "no_detector": []
+}

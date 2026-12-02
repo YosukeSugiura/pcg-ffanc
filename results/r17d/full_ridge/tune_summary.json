@@ -1,0 +1,1033 @@
+{
+  "rule_sha256": "655c479a7fcbc1935b65be85e2cb2ab6d6e7a8fe1ba7fd2eb04a867a2f2c5047",
+  "method": "abl_anchor_ridge_full",
+  "provenance": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "c6b5fcbeb17c362115d8378f8f9ed5193b0f3df8",
+    "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+  },
+  "selected_gamma": 0.03,
+  "initial_selected": 0.03,
+  "expanded": [],
+  "final_boundary": false,
+  "table": [
+    {
+      "gamma": null,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 2209083.5466346154,
+          "flops_max": 25428301.0,
+          "A1": -14.495517325941718,
+          "A2": -15.484718506116003
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 2491584.81474359,
+          "flops_max": 25428301.0,
+          "A1": -13.364669023100525,
+          "A2": -15.298199031648686
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 2393843.3413461535,
+          "flops_max": 25428301.0,
+          "A1": -14.305908336959227,
+          "A2": -15.71225068307665
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 2444008.361378205,
+          "flops_max": 25428301.0,
+          "A1": -15.948976622751768,
+          "A2": -19.17857601936977
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 3425666.116185897,
+          "flops_max": 25428301.0,
+          "A1": -15.389354192917132,
+          "A2": -18.681217204622662
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 2415548.254487179,
+          "flops_max": 25428301.0,
+          "A1": -15.811566097073687,
+          "A2": -18.973302795442848
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -14.885998599790677,
+      "A2": -17.221377373379436,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 2225438.7912059296,
+      "flops_max": 25428301.0
+    },
+    {
+      "gamma": 0.01,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1265767.4971153846,
+          "flops_max": 17876770.0,
+          "A1": -12.396353697177172,
+          "A2": -15.476006820297542
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1287113.4929487181,
+          "flops_max": 16824532.0,
+          "A1": -12.392206864771694,
+          "A2": -15.285733626773549
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1288466.4259615387,
+          "flops_max": 17175294.0,
+          "A1": -11.551676545296475,
+          "A2": -15.707837912993877
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1391708.5709935897,
+          "flops_max": 19279818.0,
+          "A1": -14.378767999918068,
+          "A2": -19.163991227557215
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1723510.9310897435,
+          "flops_max": 19630556.0,
+          "A1": -14.667263854184785,
+          "A2": -18.638237848159804
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1375386.596474359,
+          "flops_max": 19630460.0,
+          "A1": -12.857560358151762,
+          "A2": -18.94051607289235
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -13.040638219916659,
+      "A2": -17.20205391811239,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1344466.176181891,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 0.03,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1265109.6173076923,
+          "flops_max": 17876770.0,
+          "A1": -12.58504133079919,
+          "A2": -15.47391068131497
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1284231.8966346155,
+          "flops_max": 16824532.0,
+          "A1": -12.501020412239445,
+          "A2": -15.288237262862301
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1286500.164583333,
+          "flops_max": 17175294.0,
+          "A1": -11.970252484962934,
+          "A2": -15.703029537923536
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1384440.7051282052,
+          "flops_max": 19279818.0,
+          "A1": -14.541092803599133,
+          "A2": -19.153477032889448
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1728021.6149038463,
+          "flops_max": 19630556.0,
+          "A1": -14.68968740114737,
+          "A2": -18.641952512646917
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1363817.569070513,
+          "flops_max": 19630460.0,
+          "A1": -13.532343934289802,
+          "A2": -18.91823033927008
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -13.303239727839646,
+      "A2": -17.196472894484543,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1341987.1828125,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 0.1,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1259172.1166666667,
+          "flops_max": 17876770.0,
+          "A1": -12.575325995469445,
+          "A2": -15.465250190735379
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1281630.658653846,
+          "flops_max": 16824532.0,
+          "A1": -12.409612608616552,
+          "A2": -15.261081178042932
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1287819.5408653845,
+          "flops_max": 18165476.0,
+          "A1": -11.684149386387208,
+          "A2": -15.67517533543221
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1367060.8597756412,
+          "flops_max": 19279818.0,
+          "A1": -14.146344069012923,
+          "A2": -19.115776430587005
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1727556.5496794872,
+          "flops_max": 19630556.0,
+          "A1": -14.902610327785844,
+          "A2": -18.583302422182825
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1357268.537820513,
+          "flops_max": 19630460.0,
+          "A1": -13.300445246310098,
+          "A2": -18.845106148053524
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -13.169747938930342,
+      "A2": -17.157615284172312,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1338035.519791667,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 0.3,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1257314.9740384615,
+          "flops_max": 17876770.0,
+          "A1": -12.029984003216912,
+          "A2": -15.432131876822176
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1273110.7349358972,
+          "flops_max": 16824532.0,
+          "A1": -12.0226721188392,
+          "A2": -15.167222745078732
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1274969.2179487182,
+          "flops_max": 17175294.0,
+          "A1": -11.24803332365838,
+          "A2": -15.585220221127322
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1362409.7525641029,
+          "flops_max": 19279818.0,
+          "A1": -13.608969325008797,
+          "A2": -19.047877901949064
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1714803.95625,
+          "flops_max": 19630556.0,
+          "A1": -14.713485975250306,
+          "A2": -18.453345045129314
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1350989.7620192305,
+          "flops_max": 19630460.0,
+          "A1": -12.81952402892179,
+          "A2": -18.73803910757772
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -12.740444795815899,
+      "A2": -17.07063948294739,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1332171.7865785256,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 1.0,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1248350.7459935897,
+          "flops_max": 17876770.0,
+          "A1": -11.221354805922187,
+          "A2": -15.332260910204784
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1272055.6730769232,
+          "flops_max": 16824532.0,
+          "A1": -11.480855010784055,
+          "A2": -15.051037393633399
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1274242.8201923077,
+          "flops_max": 18866952.0,
+          "A1": -10.218527122309707,
+          "A2": -15.374227720076595
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1353868.251923077,
+          "flops_max": 19279818.0,
+          "A1": -12.519877534854169,
+          "A2": -18.956722945070297
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1685528.7174679488,
+          "flops_max": 19630556.0,
+          "A1": -13.765490296877323,
+          "A2": -18.261887631973316
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1341614.026121795,
+          "flops_max": 19630460.0,
+          "A1": -11.773661177102177,
+          "A2": -18.616887520598883
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -11.829960991308269,
+      "A2": -16.932170686926213,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1324929.5162059297,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 3.0,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1238595.9705128206,
+          "flops_max": 17876770.0,
+          "A1": -10.194325027227885,
+          "A2": -15.16828680996194
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1291952.695512821,
+          "flops_max": 16824532.0,
+          "A1": -11.351194220260792,
+          "A2": -14.80900837979183
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1260701.4810897436,
+          "flops_max": 18866952.0,
+          "A1": -9.361706094282136,
+          "A2": -15.104811569001454
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1350987.382371795,
+          "flops_max": 19279818.0,
+          "A1": -10.67895183559211,
+          "A2": -18.890455753542447
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1654205.021794872,
+          "flops_max": 19630556.0,
+          "A1": -13.234354045556127,
+          "A2": -17.88804964308369
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1336155.9721153844,
+          "flops_max": 19630460.0,
+          "A1": -9.830862946718035,
+          "A2": -18.469562522666273
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -10.77523236160618,
+      "A2": -16.721695779674604,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1319546.8022836538,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 10.0,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1242445.5838141027,
+          "flops_max": 18384930.0,
+          "A1": -9.227175548165121,
+          "A2": -15.113040949724672
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1376693.57099359,
+          "flops_max": 18418941.0,
+          "A1": -11.961917753977753,
+          "A2": -14.91849818511409
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1253805.5198717949,
+          "flops_max": 17175294.0,
+          "A1": -8.4809521466942,
+          "A2": -14.83410252247025
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1348204.017147436,
+          "flops_max": 19279818.0,
+          "A1": -7.906762377350863,
+          "A2": -18.25240714730975
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1642759.2455128205,
+          "flops_max": 19630556.0,
+          "A1": -11.999562567777435,
+          "A2": -17.360186679408528
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1330180.2040064104,
+          "flops_max": 19630460.0,
+          "A1": -6.991031062837801,
+          "A2": -17.917594268337606
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -9.42790024280053,
+      "A2": -16.399304958727484,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1327233.0045272436,
+      "flops_max": 19630556.0
+    },
+    {
+      "gamma": 30.0,
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1242213.8368589743,
+          "flops_max": 18384930.0,
+          "A1": -8.65698207080745,
+          "A2": -14.882203985622997
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1389182.7873397437,
+          "flops_max": 17743778.0,
+          "A1": -11.878289284337004,
+          "A2": -14.879068222985467
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1253246.8778846152,
+          "flops_max": 17175294.0,
+          "A1": -7.806710228934056,
+          "A2": -14.616974837170611
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1173215.5310897434,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1344732.587179487,
+          "flops_max": 19279818.0,
+          "A1": -5.750816507402311,
+          "A2": -16.718616619342793
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S5 src 30cm cont"
+          ],
+          "failures": 0,
+          "flops_mean": 1655729.508173077,
+          "flops_max": 19630556.0,
+          "A1": -11.194686859556544,
+          "A2": -16.410598265847597
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "failures": 0,
+          "flops_mean": 1323700.9963141026,
+          "flops_max": 19630460.0,
+          "A1": -4.72149820052717,
+          "A2": -16.373508180867844
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S8 stationary"
+          ],
+          "failures": 0,
+          "flops_mean": 1250560.3637820515,
+          "flops_max": 10121267.0,
+          "alarms": 0
+        }
+      ],
+      "A1": -8.334830525260758,
+      "A2": -15.646828351972886,
+      "failures": 0,
+      "s8_alarms": 0,
+      "flops_mean": 1329072.8110777244,
+      "flops_max": 19630556.0
+    }
+  ]
+}

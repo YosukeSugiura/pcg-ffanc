@@ -1,0 +1,30 @@
+\begin{tabular}{llccccc}
+\hline
+ & & & \multicolumn{3}{c}{$\Ae$} & $\Al$\\
+Variant & Room & Cond. & Median [dB] & Range [dB] & CI $<0$ / $>0$ & Median [dB]\\
+\hline
+Earlier three-phase version & Room~A & 23 & $+0.24$ & $[-0.98,\,+0.90]$ & 1 / 17 & $+0.00$\\
+ & Room~B & 8 & $+0.00$ & $[-0.13,\,+0.86]$ & 0 / 2 & $-0.00$\\
+ & Room~C & 8 & $+0.00$ & $[+0.00,\,+0.85]$ & 0 / 1 & $+0.00$\\
+\hline
+With a gain for the tail taps & Room~A & 23 & $+0.00$ & $[-0.99,\,+0.18]$ & 5 / 7 & $+0.00$\\
+ & Room~B & 8 & $+0.00$ & $[+0.00,\,+0.20]$ & 0 / 1 & $+0.00$\\
+ & Room~C & 8 & $+0.00$ & $[+0.00,\,+0.36]$ & 0 / 2 & $+0.00$\\
+\hline
+Restart without anchor & Room~A & 23 & $+1.24$ & $[-0.74,\,+3.54]$ & 1 / 18 & $+0.01$\\
+ & Room~B & 8 & $+0.73$ & $[+0.00,\,+4.25]$ & 0 / 5 & $+0.01$\\
+ & Room~C & 8 & $+0.00$ & $[+0.00,\,+3.66]$ & 0 / 2 & $+0.00$\\
+\hline
+Without the detector & Room~A & 23 & $+4.24$ & $[-0.01,\,+11.53]$ & 0 / 19 & $+0.19$\\
+ & Room~B & 8 & $+0.00$ & $[-0.22,\,+3.46]$ & 2 / 3 & $+0.00$\\
+ & Room~C & 8 & $+0.00$ & $[-0.00,\,+1.61]$ & 0 / 2 & $+0.00$\\
+\hline
+Without the shrinkage ($\lambda_j=1$) & Room~A & 23 & $+0.39$ & $[+0.00,\,+0.87]$ & 0 / 19 & $+0.02$\\
+\hline
+Single block ($J=1$) & Room~A & 23 & $+0.35$ & $[+0.00,\,+0.66]$ & 0 / 19 & $+0.01$\\
+\hline
+Fixed ridge, leading taps ($\beta=0.01$) & Room~A & 23 & $+0.35$ & $[+0.00,\,+0.82]$ & 0 / 19 & $+0.02$\\
+Fixed ridge, all taps ($\beta=0.03$) & Room~A & 23 & $+1.18$ & $[+0.00,\,+3.61]$ & 0 / 19 & $+0.02$\\
+Running anchor & Room~A & 23 & $-0.01$ & $[-0.25,\,+0.00]$ & 11 / 0 & $-0.00$\\
+\hline
+\end{tabular}

@@ -1,0 +1,965 @@
+{
+  "definition": "revision17_summary.time_records Tr_common (common target: higher pre-change attenuation of RLS + det and SFTF-H + det, same run, main shards); Room A abrupt conditions = E-A and E-SW cells with time_records defined",
+  "validation": {
+    "main_shard_recompute": {
+      "cells_checked": 867,
+      "mismatches": 0,
+      "proposed_Tr_common_cells_in_summary_room_A": 17
+    },
+    "ablation_proposed_vs_main": {
+      "proposed_r17b_vs_main_max_abs_tp_diff": 0.20593334571938557
+    }
+  },
+  "room_A": {
+    "r17b proposed": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.08,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.064,
+        0.08,
+        0.112
+      ],
+      "pooled_iqr": 0.048,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.112
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.096
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.08,
+            0.136,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.076,
+            0.08,
+            0.08
+          ]
+        }
+      }
+    },
+    "r17b abl_no_shrink": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.112,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.08,
+        0.112,
+        0.208
+      ],
+      "pooled_iqr": 0.128,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.096,
+            0.112,
+            0.148
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.112,
+            0.164
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.116
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.092,
+            0.24,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.096,
+            0.112,
+            0.148
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.096
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.112
+          ]
+        }
+      }
+    },
+    "r17b abl_single_block": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.112,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.08,
+        0.096,
+        0.192
+      ],
+      "pooled_iqr": 0.112,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.092,
+            0.112,
+            0.144
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.112,
+            0.164
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.116
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.08,
+            0.23199999999999998,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.1
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.116
+          ]
+        }
+      }
+    },
+    "r17c proposed": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.08,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.064,
+        0.08,
+        0.112
+      ],
+      "pooled_iqr": 0.048,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.112
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.096
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.08,
+            0.136,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.076,
+            0.08,
+            0.08
+          ]
+        }
+      }
+    },
+    "r17c abl_anchor_ridge": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.112,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.08,
+        0.112,
+        0.208
+      ],
+      "pooled_iqr": 0.128,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.096,
+            0.112,
+            0.144
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.096,
+            0.112,
+            0.164
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.116
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.10400000000000001
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.108,
+            0.288,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.128
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.128
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.128
+          ]
+        }
+      }
+    },
+    "main proposed": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.08,
+      "unrecovered": 7,
+      "pooled_quartiles": [
+        0.064,
+        0.08,
+        0.112
+      ],
+      "pooled_iqr": 0.048,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.112
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.096
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 7,
+          "quartiles": [
+            0.08,
+            0.136,
+            1.3679999999999999
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.096,
+            0.112
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.076,
+            0.08,
+            0.08
+          ]
+        }
+      }
+    },
+    "main RLS + det": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.16,
+      "unrecovered": 6,
+      "pooled_quartiles": [
+        0.112,
+        0.16,
+        0.208
+      ],
+      "pooled_iqr": 0.09599999999999999,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.124,
+            0.144,
+            0.176
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.144,
+            0.16,
+            0.176
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.144,
+            0.16
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.148
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 6,
+          "quartiles": [
+            0.13999999999999999,
+            0.24,
+            1.284
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.16,
+            0.192
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.144
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.144
+          ]
+        }
+      }
+    },
+    "main SFTF-H + det": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.16,
+      "unrecovered": 6,
+      "pooled_quartiles": [
+        0.112,
+        0.16,
+        0.208
+      ],
+      "pooled_iqr": 0.09599999999999999,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.124,
+            0.144,
+            0.176
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.144,
+            0.16,
+            0.176
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.144,
+            0.16
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.148
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 6,
+          "quartiles": [
+            0.13999999999999999,
+            0.24,
+            1.284
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.08
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.16,
+            0.192
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.144
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.112,
+            0.128,
+            0.144
+          ]
+        }
+      }
+    },
+    "main RLS": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.336,
+      "unrecovered": 6,
+      "pooled_quartiles": [
+        0.192,
+        0.336,
+        0.512
+      ],
+      "pooled_iqr": 0.32,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.284,
+            0.368,
+            0.484
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.448,
+            0.536,
+            0.624
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.256,
+            0.368,
+            0.468
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.464,
+            0.544,
+            0.596
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 6,
+          "quartiles": [
+            0.548,
+            0.6799999999999999,
+            1.352
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.064
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.128,
+            0.192,
+            0.292
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.416,
+            0.48,
+            0.58
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.54,
+            0.576,
+            0.624
+          ]
+        }
+      }
+    },
+    "main FD-FxNLMS": {
+      "conditions": 17,
+      "runs": 680,
+      "median_of_cell_medians": 0.392,
+      "unrecovered": 19,
+      "pooled_quartiles": [
+        0.208,
+        0.4,
+        0.576
+      ],
+      "pooled_iqr": 0.368,
+      "cells": {
+        "E-A R1 rig 10cm": {
+          "n": 40,
+          "unrecovered": 3,
+          "quartiles": [
+            0.3,
+            0.44,
+            0.676
+          ]
+        },
+        "E-A R2 rig 30cm": {
+          "n": 40,
+          "unrecovered": 3,
+          "quartiles": [
+            0.512,
+            0.736,
+            1.076
+          ]
+        },
+        "E-A S1 src 10cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.288,
+            0.384,
+            0.468
+          ]
+        },
+        "E-A S2 src 30cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.512,
+            0.592,
+            0.66
+          ]
+        },
+        "E-A S7 rd abrupt": {
+          "n": 40,
+          "unrecovered": 13,
+          "quartiles": [
+            0.864,
+            1.144,
+            3.968
+          ]
+        },
+        "E-SW E-SW 02cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.0,
+            0.0,
+            0.068
+          ]
+        },
+        "E-SW E-SW 05cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.124,
+            0.2,
+            0.288
+          ]
+        },
+        "E-SW E-SW 20cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.488,
+            0.56,
+            0.608
+          ]
+        },
+        "E-SW E-SW 60cm": {
+          "n": 40,
+          "unrecovered": 0,
+          "quartiles": [
+            0.56,
+            0.624,
+            0.704
+          ]
+        }
+      }
+    }
+  }
+}

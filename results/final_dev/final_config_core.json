@@ -1,0 +1,51 @@
+{
+ "name": "E-PCG core",
+ "decided": "2026-10-28, Step 1 ablation (results/ablation_v6_5/stats.md, tuning seeds, rules fixed before the runs)",
+ "base": "v6.5 (final_config_v6_5.json) without sid_* and the movement ridge (robust_bound_dx, reg_gamma, reg_gate)",
+ "method": "E-PCG-F",
+ "flags": {
+  "k": 8,
+  "L_hops": 48,
+  "ridge": 0.001,
+  "detect": true,
+  "J": 6,
+  "localize": true,
+  "loc_step": 12,
+  "k_first": 16,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "det_stat": "sandwich",
+  "kd": 16,
+  "det_fa": 1e-07,
+  "branch_hops": 0,
+  "adapt": "weight",
+  "screen_fa": 0.01,
+  "score_unreg": true,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "cg_stat_tol": 0.1,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "pre_window": "bartlett_s",
+  "cg_stat_exactJ": true
+ },
+ "kept_by_rule": [
+  "memory bank (V3)",
+  "detection (V5)",
+  "Prop. 9 weighting (V6 vs V3: A1 +0.56 dB in R1 ar1 only; see note)"
+ ],
+ "note": "Prop. 9 weighting is kept by rule (iii), but restart is better in S7 ar1 (V6 vs V3 median dA -2.90 dB, V4 vs V2 -0.60 dB): open, to be investigated before claiming Thm 5 / Prop. 9 dominance over restart."
+}

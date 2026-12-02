@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "provenance": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "f8fa4193608da5680f83e5f851b52748c3b75f85",
+    "rule_sha256": {
+      "REVISION_RULE_17f.md": "52045b979004693c8f7e4d0ad1d91d75bf908d9bad6d429e950609ed237a1bd6",
+      "REVISION_RULE_17f_ADD1.md": "efc2b8a453adefecdaf771b9756505c6f080dcf8c5183d58775c1e5287bd7e45",
+      "REVISION_RULE_17g.md": "99d2a84c625fe04e630881b69ef1f1764f1795f1dbe9068dcf253b04037fd29f",
+      "REVISION_RULE_17g_ADD1.md": "b97146a02c8196eee7ed6f4005f09c6b9120522887bdbafcccf6a4166b675603"
+    }
+  },
+  "checks": [
+    {
+      "cell": [
+        "LAB",
+        "ar1",
+        "S8 stationary"
+      ],
+      "seed": 1000,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "seed": 1000,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "ar1",
+        "LAB R20_f"
+      ],
+      "seed": 1000,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "harmonic",
+        "LAB R20_f"
+      ],
+      "seed": 1000,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "ar1",
+        "S8 stationary"
+      ],
+      "seed": 1001,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "harmonic",
+        "S8 stationary"
+      ],
+      "seed": 1001,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "ar1",
+        "LAB R20_f"
+      ],
+      "seed": 1001,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    },
+    {
+      "cell": [
+        "LAB",
+        "harmonic",
+        "LAB R20_f"
+      ],
+      "seed": 1001,
+      "delta_db": {
+        "A1": 0.0,
+        "A2": 0.0
+      },
+      "bitwise": true,
+      "differences": {},
+      "same_fingerprint": false,
+      "passed": true
+    }
+  ]
+}

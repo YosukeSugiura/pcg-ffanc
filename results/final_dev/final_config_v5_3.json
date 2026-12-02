@@ -1,0 +1,37 @@
+{
+ "name": "E-PCG-M v5.3",
+ "decided": "2026-10-23: v5.2 + SHRINK window n = 3 Lg (Theorem A: latency floor 2p, v5.2 used 4 Lg) + post-acceptance confirmation checks (Lemma S: self-revealing changes; closes the A2 gap under gradual movement). Tuning seeds 300-309 (results/thm_a_dev/post3_vs_v52.md): harmonic S1-S4 -0.10..-0.13, S6 -0.75, S5 +0.21 dB; AR1 within +-0.12; stable 150/150. Frozen before any test-seed run.",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "flags": {
+  "mem_bank": [
+   8,
+   32
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof3",
+  "sid_rs_track": true,
+  "sid_post": true
+ },
+ "changes_vs_v5_2": "sid_T dof -> dof3 (n = 3 Lg); sid_post = True. Not adopted on the way: n = 2.5 / 2.2 Lg, sid_vpower, sid_bias, sid_gof, minimal centring (THEOREM_A.md sec. 7-13)."
+}

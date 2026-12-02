@@ -1,0 +1,126 @@
+{
+  "recorded_epoch": 1794528160.9472218,
+  "commit_before_gate": "3a84188a5b706821c9934757830914856a117dc5",
+  "rule_sha256": "aecac22083ff7f0c1f191e94bbdc514b3cbb514b2606c935a394106ed7948558",
+  "epcg_sha256": "14938599ebb0009f9113c934cca29596308b4d69ea9a5704747e00d43aa6a6a9",
+  "config_sha256": {
+    "v2": "aab4a80cfcddd051d5b9fdfa8240227afb42faff5d03e622289d32a7f961e814",
+    "v2T": "d2cab27783a99a2a3eabed436e02a62b534bcbdb5621104a709447235bac3f14",
+    "v2TN": "b1f439717f168f8b996969bbb838d45a3068271e6b9a0f55503d291481b7d792"
+  },
+  "seeds": [
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    658,
+    659
+  ],
+  "checks": {
+    "p1": {
+      "pass": true,
+      "detail": "seed 300、Rule 13と同じ4セルでS8はchange_at=None。32821e4と全返却値がバイト一致。",
+      "old_sha256": "fe5c0babe8b9692250c1f7ad7f2f742f1fdf518b14bb275a147746be2d257704",
+      "current_sha256": "fe5c0babe8b9692250c1f7ad7f2f742f1fdf518b14bb275a147746be2d257704",
+      "cells": [
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S2 src 30cm"
+          ],
+          "change_at": 1.0,
+          "return_values": 28,
+          "mismatched_fields": []
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "S2 src 30cm"
+          ],
+          "change_at": 1.0,
+          "return_values": 28,
+          "mismatched_fields": []
+        },
+        {
+          "cell": [
+            "A",
+            "harmonic",
+            "R2 rig 30cm"
+          ],
+          "change_at": 1.0,
+          "return_values": 28,
+          "mismatched_fields": []
+        },
+        {
+          "cell": [
+            "A",
+            "ar1",
+            "S8 stationary"
+          ],
+          "change_at": null,
+          "return_values": 28,
+          "mismatched_fields": []
+        }
+      ]
+    },
+    "p2": {
+      "pass": true,
+      "detail": "231 passed / 8 skipped。",
+      "log_sha256": "28d55eda903296bbb5c9dc47d7f6de11f803c0ecab76e9d81ac86b1a16e630f7"
+    },
+    "p3": {
+      "pass": true,
+      "detail": "v2T・v2TN各3セル、seed 300のtpが探索記録とバイト一致。",
+      "log_sha256": "117f6271eb0773c27b9ae45414e734e9211db6113b4a435afb038a8ffca1e80d"
+    },
+    "p6": {
+      "pass": true,
+      "detail": "335ファイルを走査、640–659と900–939の使用記録0、読取不能0。シード拒否検証通過。 NPZ 18件のseed配列、CSV、テキスト・ログのseed表記とrun行、ファイル名も確認。",
+      "scan_sha256": "5d0ea1924c9d79bc7b99656bc5f40381beee097a3958f6bec2f54fac34719b9a",
+      "guard_sha256": "50a7932f98eecbb54b1b932561d7d5ca39ee854c83982b1afba2882cc57e19e1"
+    },
+    "p7": {
+      "pass": true,
+      "detail": "判断役がブロッカーなしと確認済み（著者指示）。"
+    },
+    "dryrun": {
+      "pass": true,
+      "detail": "300–309の記録のみで表の見出し・列を検証。",
+      "summary_sha256": "1ef4698502a08914875b4238e34c55e9f5627aab9e65bdc5ede30ace008ca1ff",
+      "log_sha256": "68826ec1f3e11e0c4ddc0e7500362cd4ddeeb8e3230d43e2dd3a3eba3368ac28"
+    }
+  },
+  "p1_correction": {
+    "replaced_at_utc": "2026-11-13T11:34:30.558450+00:00",
+    "previous_p1": {
+      "pass": true,
+      "detail": "seed 300、4セルの全返却値が32821e4とpickleバイト一致。",
+      "old_sha256": "fe5c0babe8b9692250c1f7ad7f2f742f1fdf518b14bb275a147746be2d257704",
+      "current_sha256": "fe5c0babe8b9692250c1f7ad7f2f742f1fdf518b14bb275a147746be2d257704"
+    },
+    "previous_error": "S8にD.CH=1.0を渡した。",
+    "corrected_after_gate": true,
+    "discovered": "ゲートの両shard終了とsummary生成の後、正しいp1の開始前に発見して会話で報告。正確な発見時刻は記録されていない。",
+    "preflight_sha256_at_run": "167a9b68f288ad28214e1bc9ec758e813f4a44cff310ab5a9d0d38912db7f6ac",
+    "runs_sha256": {
+      "runs_0.jsonl.gz": "7efe3f69a6b12e681623f0e39226f2b74261ed3be787c4a21d1d32f683dfa7f6",
+      "runs_1.jsonl.gz": "7ef82c74a3c2005af6c57950a71bafcac0792ce5ec7d3c70e1f08af97226a0d8"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+\begin{tabular}{ll}
+\hline
+Method & Settings\\
+\hline
+FD-FxNLMS & $\mu=0.3$\\
+MFBLMS$^{\rm a}$ & $\mu=0.05$\\
+Convex FD-FxNLMS & $\mu=0.65$ and $0.2$, step size of the mixing parameter $1$\\
+FDKF & $A=0.9995$, $P_0=2.5$, gain factor $4$\\
+FD-FxNLMS+det & $\mu=0.3$, $\mu_{\rm hi}=0.6$ for $K=8$ frames after a detection\\
+S-FD-FxNLMS+det & two filters with $\mu=0.3$ and $\mu_{\rm hi}=0.6$, output of the second for $K=16$ frames after a detection\\
+FDKF+det & as FDKF, error covariance reset to $P_0$ at a detection\\
+\hline
+RLS & $\lambda=0.9995$, $\delta=0.01$\\
+VFF-RLS & $\lambda_{\min}=0.9995$, $N_0=125$, $\delta=0.001$\\
+RLS+CUSUM & $\lambda=0.9999$, $\delta=0.01$, CUSUM threshold $5$, reference of 64 frames\\
+\hline
+RLS+det & $\lambda=0.9999$, $\delta=0.03$, coefficients kept at a restart\\
+SFTF-H+det & $\lambda=0.9999$, $\delta=0.03$, $T_{\rm h}=2048$ samples, coefficients kept at a restart\\
+\hline
+\end{tabular}

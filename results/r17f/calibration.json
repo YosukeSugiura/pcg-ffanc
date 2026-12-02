@@ -1,0 +1,704 @@
+{
+  "set": "E-LAB",
+  "rule_sha256": {
+    "REVISION_RULE_17f.md": "52045b979004693c8f7e4d0ad1d91d75bf908d9bad6d429e950609ed237a1bd6",
+    "REVISION_RULE_17f_ADD1.md": "efc2b8a453adefecdaf771b9756505c6f080dcf8c5183d58775c1e5287bd7e45"
+  },
+  "cells": {
+    "ar1:R00_1": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.4354780706051061,
+          "xf_power": 1.5480753975000607,
+          "noise_variance": 0.004354780706051061
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.44953742151611215,
+          "xf_power": 1.430610342990845,
+          "noise_variance": 0.0044953742151611215
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.4012890815067956,
+          "xf_power": 1.5054596051929603,
+          "noise_variance": 0.004012890815067956
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.37714754086685015,
+          "xf_power": 1.1792763922364964,
+          "noise_variance": 0.0037714754086685016
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.38058290454390226,
+          "xf_power": 1.2574564109068678,
+          "noise_variance": 0.0038058290454390225
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.37664056367858717,
+          "xf_power": 1.4735706112251692,
+          "noise_variance": 0.003766405636785872
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.4456387531541095,
+          "xf_power": 1.6612080758241623,
+          "noise_variance": 0.004456387531541095
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.374488327220157,
+          "xf_power": 1.3506209483773954,
+          "noise_variance": 0.00374488327220157
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.378900981243804,
+          "xf_power": 1.2370067615033107,
+          "noise_variance": 0.00378900981243804
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.42483341982803674,
+          "xf_power": 1.2339833302095775,
+          "noise_variance": 0.004248334198280367
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.413951331919657,
+          "xf_power": 1.3085283542589572,
+          "noise_variance": 0.00413951331919657
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.42288050396741,
+          "xf_power": 1.49696105947162,
+          "noise_variance": 0.0042288050396741
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.4327259969833502,
+          "xf_power": 1.5216151451403706,
+          "noise_variance": 0.004327259969833502
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.41274609918560057,
+          "xf_power": 1.1223090037678822,
+          "noise_variance": 0.004127460991856006
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.4098966624437571,
+          "xf_power": 1.538446985814002,
+          "noise_variance": 0.004098966624437571
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.40700086256137263,
+          "xf_power": 1.4326830153688284,
+          "noise_variance": 0.004070008625613727
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.4163538431355287,
+          "xf_power": 1.178252504744907,
+          "noise_variance": 0.004163538431355287
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.42227627252165695,
+          "xf_power": 1.4942776679677117,
+          "noise_variance": 0.00422276272521657
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.3777871058287602,
+          "xf_power": 1.6876899283194848,
+          "noise_variance": 0.0037778710582876017
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.39394106175918625,
+          "xf_power": 1.4049083583524478,
+          "noise_variance": 0.003939410617591862
+        }
+      ],
+      "mean": {
+        "xf_power": 1.4031469949586528,
+        "noise_variance": 0.00407704840223487
+      }
+    },
+    "harmonic:R00_1": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.5150387403364634,
+          "xf_power": 1.1333884299693668,
+          "noise_variance": 0.0051503874033646336
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.5213061577517768,
+          "xf_power": 1.123667658297855,
+          "noise_variance": 0.005213061577517768
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.5178942669671809,
+          "xf_power": 1.1352321331890547,
+          "noise_variance": 0.005178942669671809
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.5240730647712005,
+          "xf_power": 1.1327108387599911,
+          "noise_variance": 0.005240730647712005
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.5129893675967465,
+          "xf_power": 1.1196776911766633,
+          "noise_variance": 0.005129893675967465
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.5197784795969339,
+          "xf_power": 1.1400121682804543,
+          "noise_variance": 0.0051977847959693395
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.5220422343785587,
+          "xf_power": 1.1508397456926749,
+          "noise_variance": 0.0052204223437855865
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.5147336810356071,
+          "xf_power": 1.1196182755560202,
+          "noise_variance": 0.005147336810356071
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.515046561873043,
+          "xf_power": 1.1106485774635493,
+          "noise_variance": 0.00515046561873043
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.5176623322609669,
+          "xf_power": 1.1391830703147061,
+          "noise_variance": 0.005176623322609669
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.5099591383210654,
+          "xf_power": 1.103808354829604,
+          "noise_variance": 0.005099591383210655
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.5169943950171693,
+          "xf_power": 1.1841904932509335,
+          "noise_variance": 0.005169943950171693
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.5181850453585117,
+          "xf_power": 1.1389952855640124,
+          "noise_variance": 0.005181850453585117
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.5192586664013217,
+          "xf_power": 1.1277979474190787,
+          "noise_variance": 0.005192586664013217
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.5145059836624368,
+          "xf_power": 1.1133782687325315,
+          "noise_variance": 0.005145059836624368
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.5166798231802746,
+          "xf_power": 1.1208929970313788,
+          "noise_variance": 0.0051667982318027465
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.5153733559141478,
+          "xf_power": 1.108808591006921,
+          "noise_variance": 0.005153733559141478
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.5151695152655474,
+          "xf_power": 1.1315929473599533,
+          "noise_variance": 0.005151695152655475
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.5227532033072865,
+          "xf_power": 1.129128692761207,
+          "noise_variance": 0.005227532033072865
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.5149329848069978,
+          "xf_power": 1.138305569034162,
+          "noise_variance": 0.005149329848069978
+        }
+      ],
+      "mean": {
+        "xf_power": 1.1300938867845058,
+        "noise_variance": 0.005172188498901618
+      }
+    },
+    "ar1:R00_2_retry": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.45261584296188173,
+          "xf_power": 1.423515406362623,
+          "noise_variance": 0.004526158429618818
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.4675287455950758,
+          "xf_power": 1.4838361555314006,
+          "noise_variance": 0.004675287455950758
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.41678832933668075,
+          "xf_power": 1.406881191944074,
+          "noise_variance": 0.004167883293366807
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.39147336553285267,
+          "xf_power": 1.2491677806878947,
+          "noise_variance": 0.003914733655328527
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.39506842967560263,
+          "xf_power": 1.3692357192121107,
+          "noise_variance": 0.003950684296756026
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.3911355452209245,
+          "xf_power": 1.5149695043816154,
+          "noise_variance": 0.003911355452209245
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.46293135050923995,
+          "xf_power": 2.023760092518722,
+          "noise_variance": 0.0046293135050924
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.3888276285328457,
+          "xf_power": 1.410140823076024,
+          "noise_variance": 0.003888276285328457
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.3939251031310949,
+          "xf_power": 1.2562570202546828,
+          "noise_variance": 0.003939251031310949
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.44179928412750985,
+          "xf_power": 1.4275176560552432,
+          "noise_variance": 0.004417992841275098
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.43028751637386087,
+          "xf_power": 1.3260235811011003,
+          "noise_variance": 0.004302875163738609
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.4399750123870761,
+          "xf_power": 1.6793213146643335,
+          "noise_variance": 0.004399750123870761
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.4497380585463094,
+          "xf_power": 1.7746599814898887,
+          "noise_variance": 0.004497380585463093
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.42926491251234095,
+          "xf_power": 1.2305595375692704,
+          "noise_variance": 0.00429264912512341
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.4262593697054008,
+          "xf_power": 1.7385046130094601,
+          "noise_variance": 0.004262593697054008
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.42309096237847615,
+          "xf_power": 1.3829578013068602,
+          "noise_variance": 0.004230909623784761
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.4328168790314035,
+          "xf_power": 1.1202742617124943,
+          "noise_variance": 0.004328168790314035
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.43853933786172267,
+          "xf_power": 1.9272642295219717,
+          "noise_variance": 0.0043853933786172266
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.3927182081756327,
+          "xf_power": 1.6541058639958806,
+          "noise_variance": 0.003927182081756327
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.4091002349806846,
+          "xf_power": 1.4305442105338946,
+          "noise_variance": 0.004091002349806846
+        }
+      ],
+      "mean": {
+        "xf_power": 1.4914748372464772,
+        "noise_variance": 0.004236942058288307
+      }
+    },
+    "harmonic:R00_2_retry": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.5300550958334945,
+          "xf_power": 1.1881911329011603,
+          "noise_variance": 0.0053005509583349455
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.5365017123932606,
+          "xf_power": 1.126759670129566,
+          "noise_variance": 0.005365017123932606
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.5330502858225463,
+          "xf_power": 1.1430184498900011,
+          "noise_variance": 0.005330502858225463
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.5392545755041629,
+          "xf_power": 1.147245723644334,
+          "noise_variance": 0.0053925457550416285
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.5279529057365984,
+          "xf_power": 1.1445688161839946,
+          "noise_variance": 0.005279529057365983
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.5348750112108044,
+          "xf_power": 1.145869853842457,
+          "noise_variance": 0.0053487501121080435
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.5372813902777716,
+          "xf_power": 1.137284109994979,
+          "noise_variance": 0.005372813902777715
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.529690939833521,
+          "xf_power": 1.1657574276555989,
+          "noise_variance": 0.00529690939833521
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.5300994599101021,
+          "xf_power": 1.1661022990420162,
+          "noise_variance": 0.005300994599101021
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.5326751758922248,
+          "xf_power": 1.183247656476354,
+          "noise_variance": 0.005326751758922248
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.524633405681047,
+          "xf_power": 1.0956779725729762,
+          "noise_variance": 0.00524633405681047
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.5320557092725474,
+          "xf_power": 1.2045295646196714,
+          "noise_variance": 0.005320557092725474
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.5333151780673664,
+          "xf_power": 1.154851872884888,
+          "noise_variance": 0.005333151780673664
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.5342462840943467,
+          "xf_power": 1.1212677300620097,
+          "noise_variance": 0.005342462840943467
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.5294220190435506,
+          "xf_power": 1.1281851545946304,
+          "noise_variance": 0.0052942201904355056
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.5317154457512654,
+          "xf_power": 1.1278128479783833,
+          "noise_variance": 0.005317154457512654
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.5303572500917809,
+          "xf_power": 1.1167075924917862,
+          "noise_variance": 0.005303572500917809
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.5301612700291551,
+          "xf_power": 1.1672295181395471,
+          "noise_variance": 0.005301612700291551
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.5377891709820775,
+          "xf_power": 1.1758873047524208,
+          "noise_variance": 0.005377891709820774
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.5298964231362132,
+          "xf_power": 1.1557030803811088,
+          "noise_variance": 0.005298964231362132
+        }
+      ],
+      "mean": {
+        "xf_power": 1.149794888911894,
+        "noise_variance": 0.0053225143542819185
+      }
+    }
+  },
+  "mapping": {
+    "ar1:S8 stationary": "ar1:R00_1",
+    "harmonic:S8 stationary": "harmonic:R00_1",
+    "ar1:LAB R02_f": "ar1:R00_1",
+    "harmonic:LAB R02_f": "harmonic:R00_1",
+    "ar1:LAB R05_f": "ar1:R00_1",
+    "harmonic:LAB R05_f": "harmonic:R00_1",
+    "ar1:LAB R10_f": "ar1:R00_1",
+    "harmonic:LAB R10_f": "harmonic:R00_1",
+    "ar1:LAB R20_f": "ar1:R00_1",
+    "harmonic:LAB R20_f": "harmonic:R00_1",
+    "ar1:LAB R10_t": "ar1:R00_2_retry",
+    "harmonic:LAB R10_t": "harmonic:R00_2_retry",
+    "ar1:LAB R20_t": "ar1:R00_2_retry",
+    "harmonic:LAB R20_t": "harmonic:R00_2_retry",
+    "ar1:LAB R02_t": "ar1:R00_2_retry",
+    "harmonic:LAB R02_t": "harmonic:R00_2_retry",
+    "ar1:LAB R05_t": "ar1:R00_2_retry",
+    "harmonic:LAB R05_t": "harmonic:R00_2_retry"
+  },
+  "path_provenance_sha256": "745c2302e83a78c80b3547e577c195a8c41d325e9a7ec05ee12b8e6ac48de215",
+  "provenance": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "bb2db8ef60b35dc4327ec18c1e8979923a825bb7",
+    "rule_sha256": "5c93c30f688b5cdc7256fd1513ea4be96235714a52b60a3f347df5f4af42c7a9"
+  }
+}

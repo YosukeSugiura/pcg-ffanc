@@ -1,0 +1,385 @@
+{
+  "provenance": {
+    "python": "3.13.5",
+    "modules": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyroomacoustics": "0.10.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    },
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "blas": {
+      "numpy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.34.106.0",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+          "pc file directory": "/project/.openblas"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false,
+          "cython blas ilp64": false
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.31.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/include",
+          "lib directory": "/opt/_internal/cpython-3.13.14/lib/python3.13/site-packages/scipy_openblas32/lib",
+          "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=64",
+          "pc file directory": "/project/.openblas",
+          "has ilp64": false
+        },
+        "pybind11": {
+          "name": "pybind11",
+          "version": "3.0.4",
+          "detection method": "config-tool",
+          "include directory": "unknown"
+        }
+      }
+    },
+    "threads": {
+      "PRA_NUM_THREADS": "2",
+      "RLS_FAST": "1",
+      "RLS_NUMBA": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "commit": "470ebb13589392ea9d967eb9da83ce1edd7ed285",
+    "rule_sha256": {
+      "REVISION_RULE_17f.md": "52045b979004693c8f7e4d0ad1d91d75bf908d9bad6d429e950609ed237a1bd6",
+      "REVISION_RULE_17f_ADD1.md": "efc2b8a453adefecdaf771b9756505c6f080dcf8c5183d58775c1e5287bd7e45",
+      "REVISION_RULE_17g.md": "99d2a84c625fe04e630881b69ef1f1764f1795f1dbe9068dcf253b04037fd29f",
+      "REVISION_RULE_17g_ADD1.md": "b97146a02c8196eee7ed6f4005f09c6b9120522887bdbafcccf6a4166b675603"
+    }
+  },
+  "cells": {
+    "ar1": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.4354780706051061,
+          "xf_power": 0.4126224063724505,
+          "noise_variance": 0.004354780706051061
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.44953742151611215,
+          "xf_power": 0.4704126577859326,
+          "noise_variance": 0.0044953742151611215
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.4012890815067956,
+          "xf_power": 0.4074381542561731,
+          "noise_variance": 0.004012890815067956
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.37714754086685015,
+          "xf_power": 0.3997407615315111,
+          "noise_variance": 0.0037714754086685016
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.38058290454390226,
+          "xf_power": 0.40436258853914814,
+          "noise_variance": 0.0038058290454390225
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.37664056367858717,
+          "xf_power": 0.39061521323110904,
+          "noise_variance": 0.003766405636785872
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.4456387531541095,
+          "xf_power": 0.4429472208313873,
+          "noise_variance": 0.004456387531541095
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.374488327220157,
+          "xf_power": 0.43010510766481747,
+          "noise_variance": 0.00374488327220157
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.378900981243804,
+          "xf_power": 0.38387025020375115,
+          "noise_variance": 0.00378900981243804
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.42483341982803674,
+          "xf_power": 0.4138908133275974,
+          "noise_variance": 0.004248334198280367
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.413951331919657,
+          "xf_power": 0.4903702477794252,
+          "noise_variance": 0.00413951331919657
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.42288050396741,
+          "xf_power": 0.3971147511088286,
+          "noise_variance": 0.0042288050396741
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.4327259969833502,
+          "xf_power": 0.4361015777051587,
+          "noise_variance": 0.004327259969833502
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.41274609918560057,
+          "xf_power": 0.38928624064517975,
+          "noise_variance": 0.004127460991856006
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.4098966624437571,
+          "xf_power": 0.4195122406638615,
+          "noise_variance": 0.004098966624437571
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.40700086256137263,
+          "xf_power": 0.3894813883295819,
+          "noise_variance": 0.004070008625613727
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.4163538431355287,
+          "xf_power": 0.4191540266256957,
+          "noise_variance": 0.004163538431355287
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.42227627252165695,
+          "xf_power": 0.3981668207522818,
+          "noise_variance": 0.00422276272521657
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.3777871058287602,
+          "xf_power": 0.4040861891178973,
+          "noise_variance": 0.0037778710582876017
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.39394106175918625,
+          "xf_power": 0.375962160974573,
+          "noise_variance": 0.003939410617591862
+        }
+      ],
+      "mean": {
+        "xf_power": 0.41376204087231805,
+        "noise_variance": 0.00407704840223487
+      }
+    },
+    "harmonic": {
+      "snr_db": 20.0,
+      "per_seed": [
+        {
+          "seed": 600,
+          "samples": 40000,
+          "d_power": 0.5150387403364634,
+          "xf_power": 0.626417047576903,
+          "noise_variance": 0.0051503874033646336
+        },
+        {
+          "seed": 601,
+          "samples": 40000,
+          "d_power": 0.5213061577517768,
+          "xf_power": 0.611243785272959,
+          "noise_variance": 0.005213061577517768
+        },
+        {
+          "seed": 602,
+          "samples": 40000,
+          "d_power": 0.5178942669671809,
+          "xf_power": 0.6131427222640822,
+          "noise_variance": 0.005178942669671809
+        },
+        {
+          "seed": 603,
+          "samples": 40000,
+          "d_power": 0.5240730647712005,
+          "xf_power": 0.6175057146438759,
+          "noise_variance": 0.005240730647712005
+        },
+        {
+          "seed": 604,
+          "samples": 40000,
+          "d_power": 0.5129893675967465,
+          "xf_power": 0.6227166826774336,
+          "noise_variance": 0.005129893675967465
+        },
+        {
+          "seed": 605,
+          "samples": 40000,
+          "d_power": 0.5197784795969339,
+          "xf_power": 0.6264383955759182,
+          "noise_variance": 0.0051977847959693395
+        },
+        {
+          "seed": 606,
+          "samples": 40000,
+          "d_power": 0.5220422343785587,
+          "xf_power": 0.6166953010031013,
+          "noise_variance": 0.0052204223437855865
+        },
+        {
+          "seed": 607,
+          "samples": 40000,
+          "d_power": 0.5147336810356071,
+          "xf_power": 0.6039988141557671,
+          "noise_variance": 0.005147336810356071
+        },
+        {
+          "seed": 608,
+          "samples": 40000,
+          "d_power": 0.515046561873043,
+          "xf_power": 0.6251979853111771,
+          "noise_variance": 0.00515046561873043
+        },
+        {
+          "seed": 609,
+          "samples": 40000,
+          "d_power": 0.5176623322609669,
+          "xf_power": 0.6236940662115289,
+          "noise_variance": 0.005176623322609669
+        },
+        {
+          "seed": 610,
+          "samples": 40000,
+          "d_power": 0.5099591383210654,
+          "xf_power": 0.6045488310671482,
+          "noise_variance": 0.005099591383210655
+        },
+        {
+          "seed": 611,
+          "samples": 40000,
+          "d_power": 0.5169943950171693,
+          "xf_power": 0.6310236575923154,
+          "noise_variance": 0.005169943950171693
+        },
+        {
+          "seed": 612,
+          "samples": 40000,
+          "d_power": 0.5181850453585117,
+          "xf_power": 0.6370952877423086,
+          "noise_variance": 0.005181850453585117
+        },
+        {
+          "seed": 613,
+          "samples": 40000,
+          "d_power": 0.5192586664013217,
+          "xf_power": 0.6210297846771411,
+          "noise_variance": 0.005192586664013217
+        },
+        {
+          "seed": 614,
+          "samples": 40000,
+          "d_power": 0.5145059836624368,
+          "xf_power": 0.6239813849356161,
+          "noise_variance": 0.005145059836624368
+        },
+        {
+          "seed": 615,
+          "samples": 40000,
+          "d_power": 0.5166798231802746,
+          "xf_power": 0.6050320059601303,
+          "noise_variance": 0.0051667982318027465
+        },
+        {
+          "seed": 616,
+          "samples": 40000,
+          "d_power": 0.5153733559141478,
+          "xf_power": 0.5880143593184252,
+          "noise_variance": 0.005153733559141478
+        },
+        {
+          "seed": 617,
+          "samples": 40000,
+          "d_power": 0.5151695152655474,
+          "xf_power": 0.6121377311445669,
+          "noise_variance": 0.005151695152655475
+        },
+        {
+          "seed": 618,
+          "samples": 40000,
+          "d_power": 0.5227532033072865,
+          "xf_power": 0.6352093751831811,
+          "noise_variance": 0.005227532033072865
+        },
+        {
+          "seed": 619,
+          "samples": 40000,
+          "d_power": 0.5149329848069978,
+          "xf_power": 0.6238089208947039,
+          "noise_variance": 0.005149329848069978
+        }
+      ],
+      "mean": {
+        "xf_power": 0.618446592660414,
+        "noise_variance": 0.005172188498901618
+      }
+    }
+  }
+}

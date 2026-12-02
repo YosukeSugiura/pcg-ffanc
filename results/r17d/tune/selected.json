@@ -1,0 +1,215 @@
+{
+  "FD-FxNLMS": {
+    "set": {
+      "mu": 0.3
+    },
+    "unset": []
+  },
+  "MFBLMS": {
+    "set": {
+      "mu": 0.05,
+      "mod": true
+    },
+    "unset": []
+  },
+  "convex FD-FxNLMS": {
+    "set": {
+      "mu_fast": 0.65,
+      "mu_slow": 0.2,
+      "mu_a": 1.0
+    },
+    "unset": []
+  },
+  "FDKF": {
+    "set": {
+      "P0": 2.5,
+      "gain_scale": 4.0,
+      "A": 0.9995
+    },
+    "unset": []
+  },
+  "D1 FD-FxNLMS + det": {
+    "set": {
+      "K": 8,
+      "mu": 0.3,
+      "mu_hi": 0.6,
+      "r16b_d": 1
+    },
+    "unset": []
+  },
+  "D2 switching FD-FxNLMS + det": {
+    "set": {
+      "K": 16,
+      "mu": 0.3,
+      "mu_hi": 0.6,
+      "r16b_d": 2
+    },
+    "unset": []
+  },
+  "D3 FDKF + det": {
+    "set": {
+      "A": 0.9995,
+      "P0": 2.5,
+      "gain_scale": 4.0,
+      "r16b_d": 3
+    },
+    "unset": []
+  },
+  "RLS": {
+    "set": {
+      "lam": 0.9995,
+      "delta": 0.01
+    },
+    "unset": []
+  },
+  "VFF-RLS": {
+    "set": {
+      "N0": 125.0,
+      "lam_min": 0.9995,
+      "delta": 0.001
+    },
+    "unset": []
+  },
+  "RLS + CUSUM": {
+    "set": {
+      "lam": 0.9999,
+      "delta": 0.01,
+      "cusum_h": 5,
+      "cusum_k": 64
+    },
+    "unset": []
+  },
+  "RLS + det": {
+    "set": {
+      "lam": 0.9999,
+      "delta": 0.03,
+      "det_reset_w": false
+    },
+    "unset": []
+  },
+  "SFTF-H + det": {
+    "set": {
+      "lam": 0.9999,
+      "delta": 0.03,
+      "det_reset_w": false,
+      "hybrid": 2048
+    },
+    "unset": []
+  },
+  "_changed_methods": [
+    "convex FD-FxNLMS",
+    "FDKF",
+    "D2 switching FD-FxNLMS + det",
+    "D3 FDKF + det",
+    "VFF-RLS",
+    "RLS + CUSUM",
+    "RLS + det",
+    "SFTF-H + det"
+  ],
+  "_changes": {
+    "convex FD-FxNLMS": {
+      "old": {
+        "mu_fast": 0.5,
+        "mu_slow": 0.2,
+        "mu_a": 1.0
+      },
+      "new": {
+        "mu_fast": 0.65,
+        "mu_slow": 0.2,
+        "mu_a": 1.0
+      }
+    },
+    "FDKF": {
+      "old": {
+        "P0": 10.0,
+        "gain_scale": 4.0,
+        "A": 0.9995
+      },
+      "new": {
+        "P0": 2.5,
+        "gain_scale": 4.0,
+        "A": 0.9995
+      }
+    },
+    "D2 switching FD-FxNLMS + det": {
+      "old": {
+        "K": 32,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 2
+      },
+      "new": {
+        "K": 16,
+        "mu": 0.3,
+        "mu_hi": 0.6,
+        "r16b_d": 2
+      }
+    },
+    "D3 FDKF + det": {
+      "old": {
+        "A": 0.9995,
+        "P0": 10.0,
+        "gain_scale": 4.0,
+        "r16b_d": 3
+      },
+      "new": {
+        "A": 0.9995,
+        "P0": 2.5,
+        "gain_scale": 4.0,
+        "r16b_d": 3
+      }
+    },
+    "VFF-RLS": {
+      "old": {
+        "N0": 500.0,
+        "lam_min": 0.9995,
+        "delta": 0.001
+      },
+      "new": {
+        "N0": 125.0,
+        "lam_min": 0.9995,
+        "delta": 0.001
+      }
+    },
+    "RLS + CUSUM": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "cusum_h": 5,
+        "cusum_k": 32
+      },
+      "new": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "cusum_h": 5,
+        "cusum_k": 64
+      }
+    },
+    "RLS + det": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "det_reset_w": false
+      },
+      "new": {
+        "lam": 0.9999,
+        "delta": 0.03,
+        "det_reset_w": false
+      }
+    },
+    "SFTF-H + det": {
+      "old": {
+        "lam": 0.9999,
+        "delta": 0.01,
+        "det_reset_w": false,
+        "hybrid": 2048
+      },
+      "new": {
+        "lam": 0.9999,
+        "delta": 0.03,
+        "det_reset_w": false,
+        "hybrid": 2048
+      }
+    }
+  }
+}

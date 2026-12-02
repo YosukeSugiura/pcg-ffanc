@@ -1,0 +1,13 @@
+# Hot ABS and FFT sources of prepare_sdk.py --itcm (ITCM .ram_function) and run_qemu_replay.sh --itcm.
+# Paths relative to the repository root, in the order of the -fno-lto set (--itcm --lto). The ITCM link order is the
+# third_party (CMSIS) entries first, then the src entries, both in this order (prepare_sdk.py).
+src/apcg_rfft.c
+src/apcg_fft.c
+src/apcg_operator.c
+src/apcg_pcg.c
+src/apcg_stats.c
+src/apcg_range_stats.c
+src/apcg_abs.c
+third_party/cmsis_dsp/Source/TransformFunctions/arm_cfft_f64.c
+third_party/cmsis_dsp/Source/TransformFunctions/arm_bitreversal2.c
+third_party/cmsis_dsp/Source/TransformFunctions/arm_rfft_fast_f64.c

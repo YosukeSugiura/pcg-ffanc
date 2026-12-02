@@ -1,0 +1,59 @@
+{
+ "name": "E-PCG-M v6.2",
+ "decided": "2026-10-24 on tuning seeds 300-309 (results/v6_s2pre/, experiments/dev_v6_length.py config C2Lq22f), before any run of this configuration on the evaluation seeds 360-399 (320-359 were used for v6.1). Selection: among C2Lq22 / C2Lq25 / C2Lq22f / C2Lq25f the best mean difference vs v6.1 over the six mic-move cells (-0.19 dB; harmonic S4 -0.37 dB p .010, S6 -0.36, S3 -0.15 p .039; AR1 S4 -0.09, S6 -0.20, S3 +0.04); S8 identical to v6.1 (no event). Theory: THEORY_CLOSURE.md sec. 3 (Prop. W).",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "cfg": {
+  "controller_length": 512,
+  "fft_length": 1024
+ },
+ "changes_vs_v6_1": [
+  "sid_s2pre: SHRINK statistics calibrated by the residual variance of an x-lag LS on 4 Lg pre-event samples (guard 1024), F laws with the pre-event dof (Prop. W (a): the floor 2p is attained with a known noise level)",
+  "sid_T = 'dof2.2' (window 2.2 Lg instead of 3 Lg) while the pre-event calibration is active",
+  "sid_s2pre_fb = 'dof3': once the event is 3 Lg old, fall back to the v6.1 check (in-window calibration, 3 Lg; Prop. W (b))"
+ ],
+ "not_adopted": "C2Lq22 / C2Lq25 without fallback (harmonic S6 worst seeds +1.4 / +1.8 dB: no release or a wrong acceptance during continuous movement); C2Lq25f (smaller gains)",
+ "flags": {
+  "L_hops": 48,
+  "J": 6,
+  "loc_step": 12,
+  "k_first_hops": 6,
+  "k_steady": 4,
+  "k_hops": 24,
+  "steady_every": 1,
+  "mem_bank": [
+   12,
+   48,
+   1000
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof2.2",
+  "sid_rs_track": true,
+  "sid_post": true,
+  "mem_primary": 48,
+  "cg_stat_mindof": "M",
+  "grow_len": "half",
+  "sid_s2pre": true,
+  "sid_s2pre_fb": "dof3"
+ }
+}

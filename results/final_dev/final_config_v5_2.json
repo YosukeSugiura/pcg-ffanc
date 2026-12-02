@@ -1,0 +1,36 @@
+{
+ "name": "E-PCG-M v5.2",
+ "decided": "2026-10-23: v5.1 + sid_spread 2 (shorter decision latency, Theorem C); tuning seeds 300-309: harmonic -0.07..-0.42 dB, AR1 -0.12..+0.01 dB, stable 160/160 (results/param_dev/spread2_vs_v51.md). Frozen before any test-seed run.",
+ "base": "E-PCG v2 light (verify_protocol_defs.GRID['E-PCG v2 light'], selected cfg)",
+ "flags": {
+  "mem_bank": [
+   8,
+   32
+  ],
+  "mem_cheap": [
+   "share",
+   "nodetect",
+   "fftmin",
+   "sharescore",
+   "doze"
+  ],
+  "reg_gate": "after_event",
+  "sid": true,
+  "sid_rearm": true,
+  "sid_c2f": 0.02,
+  "sid_spread": 2,
+  "sid_Dres": "crb",
+  "sid_res_split": true,
+  "sid_xreg": "direct",
+  "sid_cost_exact": true,
+  "cg_stat_tol": 0.1,
+  "sid_batch": true,
+  "sid_sig": "profile",
+  "sid_fastchol": true,
+  "sid_cs": 0.01,
+  "sid_range": "spec",
+  "sid_T": "dof",
+  "sid_rs_track": true
+ },
+ "changes_vs_v5_1": "sid_spread 8 -> 2: the profile-LS check cost is spread over 2 hops instead of 8, so the SHRINK decision is available ~6 hops earlier (price of robustness = dE x decision latency, THEOREM_C.md)."
+}

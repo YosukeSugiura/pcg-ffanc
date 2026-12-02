@@ -1,0 +1,231 @@
+{
+  "npz": [
+    {
+      "path": "results/eval_roomB/curves.npz",
+      "oid": "3f4ee682f1fca61f99c0773a7cd35b5a7714c8b2",
+      "fields": {}
+    },
+    {
+      "path": "results/eval_roomB_x2/curves.npz",
+      "oid": "34da47ca138157f0d045645ffd27d73a45ae55a5",
+      "fields": {}
+    },
+    {
+      "path": "results/eval_roomC/curves.npz",
+      "oid": "bb53083d5a0959d2ff4ba15b8c5af64a374054e6",
+      "fields": {}
+    },
+    {
+      "path": "results/eval_roomC_x2/curves.npz",
+      "oid": "1477c2874476b191a2c41e6d5c1aa84482c2ce09",
+      "fields": {}
+    },
+    {
+      "path": "results/eval_snr10/curves.npz",
+      "oid": "68f174f466dd3a96427f3bd9216b4294affab05e",
+      "fields": {}
+    },
+    {
+      "path": "results/eval_snr10_x2/curves.npz",
+      "oid": "4515a444c5deb6680938c7bbfcc040ffc1bdf77e",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_holdout/curves.npz",
+      "oid": "daf3854bfcf1aae82678e2329cc8e55ba8767be7",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_meas_p/curves.npz",
+      "oid": "7cffaea7b2ffe00b644f0be4e6db51a6aa029479",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_meas_p_8a/curves.npz",
+      "oid": "b4a361ae88a455d55bc196003be06225757a1714",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_meas_ps/curves.npz",
+      "oid": "f3c8993318ca1f40208cd93fd5a72cece726f5dd",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_meas_ps_8a/curves.npz",
+      "oid": "38bcf8ae324c28716328cf59793468146e6ec6b8",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_meas_s_8a/curves.npz",
+      "oid": "23f2901bdcf197d19c81d204542efdeaee9e668c",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_v2e/curves.npz",
+      "oid": "7178db1ff3616678e6654a6e0c63f468c6328cc4",
+      "fields": {}
+    },
+    {
+      "path": "results/gap_check2/curves.npz",
+      "oid": "5bae444a9ed0a0f5e80393a8dc89cfb998dc3980",
+      "fields": {}
+    },
+    {
+      "path": "results/gap_check3/curves.npz",
+      "oid": "12de18e1a517db833e260da4ef7af3de8e0532bb",
+      "fields": {}
+    },
+    {
+      "path": "results/gap_check4/curves.npz",
+      "oid": "11a49519789bf939229bba10996be28c3f5c2e2f",
+      "fields": {}
+    },
+    {
+      "path": "results/gap_check4a/curves.npz",
+      "oid": "e306e9c95dfae1af7ac16cec2cb350f34cea991b",
+      "fields": {}
+    },
+    {
+      "path": "results/r11_preflight/ref_localize_roomB_ar1_S8_480.npz",
+      "oid": "4da9410a8941665782454a400844dae184e711ad",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_ar1_S2_seed300_expected_c.npz",
+      "oid": "780c8296ce6ec13cfe6aa77aff1887d9fbbdb7e4",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_ar1_S2_seed300_input.npz",
+      "oid": "f515e511abec9b4d3b60c6408997af25103dde16",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_ar1_S8_seed300_expected_c.npz",
+      "oid": "271bbff0418adac3ce8ed4bb89b1601b1cbab918",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_ar1_S8_seed300_input.npz",
+      "oid": "a97cefed594b885fb8fbc3048b22784efd6fbfde",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_harmonic_S2_seed300_expected_c.npz",
+      "oid": "dd85b715de28cda9e14c28e6e941a5c2f921080d",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_harmonic_S2_seed300_input.npz",
+      "oid": "b84f92286013ee2ec6891d424ad998b511883ddb",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_harmonic_S8_seed300_expected_c.npz",
+      "oid": "6f3cc6a44c837947ee747f85b8c9cebd7bfd01be",
+      "fields": {}
+    },
+    {
+      "path": "results/r16b/mcu/continuation/A_harmonic_S8_seed300_input.npz",
+      "oid": "26240c7815bdc0d371182a5c1b41f0b5de2375f4",
+      "fields": {}
+    },
+    {
+      "path": "results/cg_repro_followup/trace301_default/arrays.npz",
+      "oid": "e6e48adcbc03b2c4e75537200017b0a099dd52db",
+      "fields": {}
+    },
+    {
+      "path": "results/cg_repro_followup/trace301_sandybridge/arrays.npz",
+      "oid": "c594c51d227ed936961ab05f2705b5a40868956c",
+      "fields": {}
+    },
+    {
+      "path": "results/cg_repro_followup/trace_default/arrays.npz",
+      "oid": "38c6bcc9085aa0a254e4688baaf0125683cb8f09",
+      "fields": {}
+    },
+    {
+      "path": "results/cg_repro_followup/trace_sandybridge/arrays.npz",
+      "oid": "6fa89c26cf5a1adfc6c5d95163ba3e6df0dbe8e1",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval/curves.npz",
+      "oid": "1ee6d94f71cf7f21f8defbde05bd388dc9ea4d20",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_v2/curves.npz",
+      "oid": "5542cc560026ca9f75602764518ce9efa47e3cf6",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_v2b/curves.npz",
+      "oid": "38d723a832705f34e320a90af759575e7eaaaab9",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_v2c/curves.npz",
+      "oid": "27136d9f9f7c38f9d6f53a2fd04c846cd8cb5694",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_v2d/curves.npz",
+      "oid": "b01e847bf8867a846f3457a61e5397d91249ae53",
+      "fields": {}
+    },
+    {
+      "path": "results/learning_curves/curves.npz",
+      "oid": "85b98c8ec8a7cc4d07b503259f47299eb82f77bd",
+      "fields": {}
+    },
+    {
+      "path": "results/learning_curves_rig/curves.npz",
+      "oid": "a20a7b87c9f97e941b20f0e339130f6f17a32b6b",
+      "fields": {}
+    },
+    {
+      "path": "results/final_eval_holdout/curves.npz",
+      "oid": "71840034e3afcdf280d8221f0b5b5df95dbcf257",
+      "fields": {}
+    }
+  ],
+  "scripts": [
+    {
+      "path": "experiments/compare_shrinkage.py",
+      "oid": "261fc425527e722bcf013740b196137d71fc50f0",
+      "lines": [
+        "ap.add_argument(\"--seed-start\", type=int, default=1000)"
+      ]
+    },
+    {
+      "path": "experiments/oracle_vss.py",
+      "oid": "d34f615de41920f1b9bc0a4f5dd878527b28632e",
+      "lines": [
+        "ap.add_argument('--seed-start', type=int, default=1000)"
+      ]
+    },
+    {
+      "path": "experiments/revision17_pipeline.py",
+      "oid": "ee2f42c596e215866afd3c1024352818d27c868e",
+      "lines": [
+        "SEEDS = range(1000, 1040)"
+      ]
+    },
+    {
+      "path": "experiments/verify_closed_loop.py",
+      "oid": "099a57981061f8d8ee45cf83c13a112f1d5ca014",
+      "lines": [
+        "Seeds 1000+ (synthetic stream; not the ANC tuning / test seeds). Output: results/closed_loop/{runs.jsonl, summary.md}."
+      ]
+    },
+    {
+      "path": "experiments/verify_closed_loop.py",
+      "oid": "5a951a83f60eaed6aaa36af11ffe366d94576050",
+      "lines": [
+        "Seeds 1000+ (synthetic stream; not the ANC tuning / test seeds). Output: results/closed_loop/{runs.jsonl, summary.md}."
+      ]
+    }
+  ]
+}

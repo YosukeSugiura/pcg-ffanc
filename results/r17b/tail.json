@@ -1,0 +1,23 @@
+{
+ "abl_no_shrink": {
+  "n": 840,
+  "median": 0.4088826952288809,
+  "p95": 1.1611988654604382,
+  "max": 3.3476458215149023,
+  "p5": 0.0,
+  "min": -0.4207882359535411,
+  "share_above_1dB": 0.09761904761904762,
+  "share_below_minus1dB": 0.0
+ },
+ "abl_single_block": {
+  "n": 840,
+  "median": 0.3525224682528778,
+  "p95": 0.8442487269995788,
+  "max": 3.0378195506482086,
+  "p5": 0.0,
+  "min": -0.4192930523612901,
+  "share_above_1dB": 0.02976190476190476,
+  "share_below_minus1dB": 0.0
+ },
+ "note": "per-run difference in early NR, ablation - proposed (positive: ablation has more residual). Runs of E-A and E-SW with a change, seeds 1000-1039."
+}

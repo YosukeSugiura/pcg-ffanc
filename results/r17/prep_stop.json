@@ -1,0 +1,104 @@
+{
+  "base": "9c47c13d2203c5f2cacff4f31e2691f60d1472c6",
+  "regression": {
+    "seed": 620,
+    "cell": [
+      "A",
+      "ar1",
+      "S8 stationary"
+    ],
+    "field": "A1",
+    "expected": -9.444570019074124,
+    "observed": -9.444637405234,
+    "flags_equal": true,
+    "source": "results/opt/dev_select2/records.jsonl",
+    "cause": "PRA_NUM_THREADS mismatch: archived records used 1; the initial check used 2",
+    "resolved_in_reference_environment": true
+  },
+  "seed300_cpu_check": {
+    "rows": 40,
+    "max_delta_db": 7.70317037535051e-06,
+    "failure_stability_and_restart_match": true
+  },
+  "main_evaluation_runs": 0,
+  "seed_history_audit_complete": false,
+  "smoke_complete": false,
+  "pytest_complete": false,
+  "mesh_download": {
+    "bytes_received": 62961560,
+    "expected_bytes": 3534777656,
+    "curl_exit_code": 28,
+    "md5_verified": false
+  },
+  "followup": {
+    "pra_threads_1": {
+      "seed620_bit_equal_cells": 24,
+      "seed300_no_detector_bit_equal_cells": 3,
+      "evidence": "results/r17/regression_pra1.json"
+    },
+    "pra_threads_2": {
+      "status": "stopped under Rule 17 §1.4 and Rule 16b §8.2",
+      "passed_before_stop": 15,
+      "attempted": 16,
+      "expected_cells": 24,
+      "full_maximum_db": null,
+      "cell": [
+        "B",
+        "harmonic",
+        "R2 rig 30cm"
+      ],
+      "delta_A1_db": 0.0007719163062951395,
+      "delta_A2_db": 0.023499131585438704,
+      "limit_db": 0.01
+    },
+    "mesh_resume": {
+      "state": "paused at regression stop",
+      "bytes_received": 3015411608,
+      "expected_bytes": 3534777656,
+      "md5_verified": false
+    },
+    "main_evaluation_runs": 0,
+    "author_resolution": {
+      "C-3": "PASS at PRA_NUM_THREADS=1 (archive environment)",
+      "PRA_2": "Cross-thread differences are disclosure only. Main evaluation remains PRA_NUM_THREADS=2.",
+      "maximum_absolute_delta_db": {
+        "A1": 0.007340596970728086,
+        "A2": 0.023499131585438704
+      },
+      "cells_over_0_01_db": [
+        [
+          "B",
+          "harmonic",
+          "R2 rig 30cm"
+        ]
+      ],
+      "failure_flags_equal": true,
+      "table": "results/r17/regression_pra2.md"
+    }
+  },
+  "completion": {
+    "status": "preparation complete; no main-evaluation runs",
+    "smoke": {
+      "sets": 7,
+      "methods_total": 107,
+      "seed": 300
+    },
+    "pytest": {
+      "passed": 266,
+      "failed": 0,
+      "skipped": 0,
+      "wall_s": 81.94
+    },
+    "cpu_check": {
+      "rows": 40,
+      "maximum_absolute_delta_db": 0.0
+    },
+    "mesh": {
+      "archive_md5": "4fcd6137bcadb6914d4170ff366c86f9",
+      "verified": true,
+      "calibration_set": "E-MM"
+    },
+    "seed_audit": "results/r17/seed_audit.md",
+    "dry_run_shards": 14
+  }
+}

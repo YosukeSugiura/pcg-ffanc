@@ -109,7 +109,7 @@ def write_provenance(out, seeds, eval_set, meshrir_d0=0):
     if meshrir_d0 not in (0, 5434):
         raise ValueError('Only the fixed Rule 8 / Rule 8a delay is permitted')
     rule_name = 'REVISION_RULE_8a.md' if meshrir_d0 else 'REVISION_RULE_8.md'
-    rule = (ROOT / 'docs/current' / rule_name).read_text()
+    rule = (ROOT / 'docs/archive/pre-2026-11-13' / rule_name).read_text()
     meta = {'dataset': 'MeshRIR', 'doi': '10.5281/zenodo.5500451', 'version': 'v1.1',
             'subset': 'S32-M441', 'license': 'Creative Commons Attribution 4.0 International (CC BY 4.0)',
             'license_url': 'https://creativecommons.org/licenses/by/4.0/',
